@@ -1,368 +1,832 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Топ машин з OTOMOTO</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Шоурум машин</title>
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#f6f5f2; --card:#ffffff; --ink:#1d1d1b; --muted:#6b6a66; --line:#e4e2dc;
-    --accent:#b4232a; --good:#1f7a3d; --mid:#b07a00; --bad:#a3352d; --chip:#efede8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --bg:#16161a; --card:#1f1f24; --ink:#ecebe7; --muted:#9b9a95; --line:#2f2f36;
-      --accent:#e5534b; --good:#4cc47a; --mid:#e0ad3a; --bad:#e5736b; --chip:#2a2a31; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);font-size:14px}
-  header{padding:20px 20px 8px;max-width:1400px;margin:0 auto}
-  h1{margin:0 0 4px;font-size:22px}
-  .sub{color:var(--muted);font-size:13px;line-height:1.4}
-  .panel{max-width:1368px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px 16px}
-  .f label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
-  .f input[type=text],.f select{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:14px}
-  .f input[type=range]{width:100%}
-  .val{font-weight:600;color:var(--ink)}
-  .bar{max-width:1400px;margin:0 auto;padding:0 16px 6px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-  .count{color:var(--muted);font-size:13px}
-  button.reset{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px}
-  .wrap{max-width:1400px;margin:0 auto 30px;padding:0 16px;overflow-x:auto}
-  table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top}
-  td.note{white-space:normal;min-width:240px;color:var(--muted);font-size:13px}
-  th{position:sticky;top:0;background:var(--chip);font-size:12px;color:var(--muted);cursor:pointer;user-select:none}
-  th:hover{color:var(--ink)}
-  th .arr{opacity:.6;margin-left:3px}
-  tr:last-child td{border-bottom:none}
-  tbody tr:hover{background:var(--chip)}
-  a.car{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--accent)}
-  a.car:hover{color:var(--accent)}
-  .score{display:inline-block;min-width:42px;text-align:center;font-weight:700;padding:3px 7px;border-radius:7px;color:#fff}
-  .sv{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}.sv0{background:#d9f2e1;color:#1d6b3a}.sv1{background:#e6eefc;color:#2a4f9a}.sv2{background:#fdebd3;color:#9a5a12}.sv3{background:#fbdada;color:#9c2323}
-  .cats{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.cat{flex:1 1 220px;padding:10px 14px;border-radius:12px;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:inherit;font:inherit;font-weight:600;cursor:pointer;text-align:left}.cat span{opacity:.6;font-weight:500}.cat.on{border-color:#2a6df4;box-shadow:0 0 0 2px #2a6df433}
-  .fuelbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:13px}.fuelbar .fbt{font-weight:600}.fuelbar label{display:flex;align-items:center;gap:6px;white-space:nowrap}.fuelbar input{width:64px;padding:4px 6px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:inherit;font:inherit}
-  .fcz{display:block;font-size:11px;color:var(--muted);white-space:nowrap}
-  .tag{display:inline-block;padding:2px 7px;border-radius:999px;background:var(--chip);font-size:12px}
-  .num{text-align:right;font-variant-numeric:tabular-nums}
-  .rank{color:var(--muted);font-variant-numeric:tabular-nums}
-  .empty{padding:30px;text-align:center;color:var(--muted)}
-  .pot{max-width:1400px;margin:14px auto 4px;padding:0 16px}
-  .pot h2{font-size:17px;margin:6px 0 2px}
-  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px;margin-top:10px}
-  .pc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-  .pc .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-  .pc .meta{color:var(--muted);font-size:12px;margin:3px 0 8px}
-  .pc .arrow{font-weight:700;white-space:nowrap}
-  .pc .ask{font-size:13px;line-height:1.45}
-  .pc .ask b{color:var(--muted);font-weight:600}
-  #mcards{display:none}
-  tr.sold td{opacity:.45} tr.sold a.car,.mc.sold a.car{text-decoration:line-through;border-bottom:none}
-  .mc.sold{opacity:.5}
-  .btns{display:flex;gap:8px;flex-wrap:wrap}
-  #check{border-color:var(--accent);color:var(--accent);font-weight:600}
-  .cpbox{max-width:1400px;margin:0 auto 10px;padding:0 16px}
-  .cpbox textarea{width:100%;height:110px;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:12px;padding:8px}
-  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;max-width:90vw;text-align:center}
-  .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
-  .mc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
-  .mc-top{display:flex;align-items:center;gap:8px}
-  .mc-top .car{flex:1;font-size:15px}
-  .mc-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin:10px 0 8px}
-  .mc-grid span{display:block;font-size:11px;color:var(--muted)}
-  .mc-grid b{font-weight:600;font-size:13px}
-  .mc-note{font-size:13px;color:var(--muted);line-height:1.4}
-  .topctl{max-width:1400px;margin:12px auto 0;padding:0 16px;box-sizing:border-box}
-  .s2{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;white-space:nowrap}
-  td.c-n,td.c-eng{white-space:normal} td.c-n{min-width:170px} td.c-eng{min-width:150px;max-width:220px}
-  td.c-eng .s2 .tag{font-size:11px;padding:1px 7px}
-  .soldb{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;background:var(--bad);color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
-  tr.sold td{opacity:.55} tr.sold td.c-n{opacity:1} tr.sold td.c-n a.car{opacity:.55}
-  .lft{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-  .sw{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;cursor:pointer;user-select:none}
-  .sw input{position:absolute;opacity:0;width:0;height:0}
-  .sw .trk{position:relative;width:34px;height:20px;border-radius:999px;background:var(--line);transition:.2s;flex:none}
-  .sw .trk::after{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0003;transition:.2s}
-  .sw input:checked+.trk{background:var(--accent)} .sw input:checked+.trk::after{left:16px}
-  .sw input:focus-visible+.trk{outline:2px solid var(--accent);outline-offset:2px}
-  @media (max-width:1180px){ .c-seller{display:none} th,td{padding:8px 7px} }
-  @media (max-width:1000px){ .c-rank,.c-sv{display:none} }
-  @media (max-width:860px){ table{display:none} #mcards{display:block} .wrap{overflow:visible} }
-  @media (max-width:600px){
-    header{padding:14px 12px 4px} h1{font-size:19px}
-    .panel{width:auto;margin:10px 12px;padding:12px;grid-template-columns:1fr 1fr;gap:10px}
-    .panel .f:first-child{grid-column:1/-1}
-    .wrap,.bar,.pot,.tabs,.topctl{padding-left:12px;padding-right:12px}
-    .tab{flex:1;padding:9px 8px;font-size:13px}
-    .cards{grid-template-columns:1fr}
-  }
-  @media (max-width:380px){ .panel{grid-template-columns:1fr} .mc-grid{grid-template-columns:1fr} }
-  .tabs{max-width:1400px;margin:10px auto 0;padding:0 16px;display:flex;gap:6px}
-  .tab{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:10px 10px 0 0;padding:9px 16px;cursor:pointer;font-size:14px;font-weight:600}
-  .tab.on{color:var(--ink);border-bottom-color:var(--card);box-shadow:inset 0 -3px 0 var(--accent)}
-  .view[hidden]{display:none}
-  details.potwrap summary{cursor:pointer;color:var(--muted);font-size:13px;margin-top:8px}
-  tr.main{cursor:pointer} .mc{cursor:pointer}
-  .chev{display:inline-block;color:var(--muted);font-size:11px;margin-right:4px;transition:transform .15s}
-  .open .chev{transform:rotate(90deg)}
-  tr.det td{white-space:normal;background:var(--bg);padding:14px 16px}
-  tbody tr.det:hover{background:transparent}
-  .dbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 22px;max-width:1100px;font-size:13px;line-height:1.45}
-  .dbox h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
-  .dbox ul{margin:0;padding-left:18px} .dbox li{margin:2px 0}
-  .dbox .pros h4{color:var(--good)} .dbox .cons h4{color:var(--bad)}
-  .dbox .sum{grid-column:1/-1;padding:9px 12px;border-left:3px solid var(--accent);background:var(--card);border-radius:6px}
-  .dbox .full{grid-column:1/-1}
-  .mc .dbox{grid-template-columns:1fr;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
-  .thumb{float:left;width:84px;height:56px;margin:0 10px 0 0;border-radius:6px;object-fit:cover;background:var(--line);display:block}
-  td.c-n{min-width:270px} td.c-n .nm{overflow:hidden}
-  .mc-img{display:block;width:calc(100% + 28px);margin:-12px -14px 10px;aspect-ratio:16/10;object-fit:cover;border-radius:12px 12px 0 0;background:var(--line)}
-  .dimg{grid-column:1/-1;display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
-  .dimg img{flex:0 0 auto;width:132px;height:88px;object-fit:cover;border-radius:8px;display:block;cursor:zoom-in;background:var(--line);transition:transform .12s,box-shadow .12s}
-  .dimg img:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.18)}
-  .mc .dimg img,.pc .dimg img{width:104px;height:70px}
-  #potCards{align-items:start}
-  .pc .pth{float:left;width:96px;height:64px;object-fit:cover;border-radius:8px;margin:0 10px 4px 0;background:var(--line);cursor:zoom-in}
-  .pc{cursor:pointer}.pc .dbox{clear:both;margin-top:10px}
-  .pc .more2{clear:both;display:block;color:var(--muted);font-size:12px;margin-top:6px}
-  .lb{position:fixed;inset:0;z-index:100;background:rgba(10,12,16,.92);display:none;align-items:center;justify-content:center;flex-direction:column;gap:10px;touch-action:pan-y}
-  .lb.on{display:flex}
-  .lb img{max-width:92vw;max-height:78vh;border-radius:8px;object-fit:contain;user-select:none}
-  .lb .lbb{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:28px;cursor:pointer;line-height:48px;padding:0}
-  .lb .lbb:hover{background:rgba(255,255,255,.28)}
-  .lb .lbp{left:16px}.lb .lbn{right:16px}
-  .lb .lbx{position:absolute;top:12px;right:14px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;line-height:1}
-  .lb .lbt{color:#fff;font-size:14px;text-align:center;padding:0 60px}
-  .lb .lbt a{color:#9cc3ff}
-  .lb .lbs{display:flex;gap:6px;overflow-x:auto;max-width:92vw}
-  .lb .lbs img{width:64px;height:44px;object-fit:cover;border-radius:4px;opacity:.5;cursor:pointer;max-height:none}
-  .lb .lbs img.on{opacity:1;outline:2px solid #fff}
-  @media (max-width:640px){.lb .lbb{width:40px;height:40px;line-height:40px;font-size:22px}.lb .lbp{left:6px}.lb .lbn{right:6px}}
-  .more{font-size:12px;color:var(--muted);margin-top:6px}
-  .pch{display:block;font-size:11px;font-weight:600;white-space:nowrap}.pch.dn{color:var(--good)}.pch.up{color:var(--bad)}
-  .clr{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;background:var(--chip);color:var(--muted);font-size:12px;font-weight:500;white-space:nowrap}
+:root{
+  --bg:#121014;--bg2:#18151a;--bg3:#211d24;--card:#1e1a21;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);
+  --ink:#f4efe8;--mut:#a59c94;--dim:#776f69;--gold:#f0c879;--gold2:#ffdf9e;--red:#d2263c;--good:#5fd08a;--ok:#a8d46f;--mid:#f0c879;--bad:#ff7a6b;--blue:#8fb3ff;
+  --r1:10px;--r2:16px;--r3:22px;--sh:0 24px 50px rgba(0,0,0,.45);
+  --disp:"Russo One",system-ui,sans-serif;--text:Manrope,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--text);overflow-x:clip;min-height:100vh}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+img{max-width:100%}
+[hidden]{display:none!important}
+.spot{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(560px circle at var(--x,65%) var(--y,25%),rgba(240,200,121,.10),transparent 62%)}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.sc{font-family:var(--disp);font-variant-numeric:tabular-nums}
+.num{font-variant-numeric:tabular-nums}
+.muted{color:var(--mut)}
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:26px;padding:16px 44px;background:linear-gradient(to bottom,rgba(18,16,20,.92),rgba(18,16,20,.75));backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.top.sc2{border-color:var(--line)}
+.logo{font:23px var(--disp);letter-spacing:.02em;white-space:nowrap;text-decoration:none}.logo em{font-style:normal;color:var(--red)}
+.tabs{display:flex;gap:2px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:4px;position:relative}
+.tabs .pill{position:absolute;top:4px;bottom:4px;border-radius:999px;background:var(--ink);transition:left .45s cubic-bezier(.3,1.3,.5,1),width .45s cubic-bezier(.3,1.3,.5,1);z-index:0}
+.tabs button{position:relative;z-index:1;border:0;background:none;padding:8px 16px;border-radius:999px;color:var(--mut);font-weight:700;font-size:14px;white-space:nowrap;transition:color .3s}
+.tabs button.on{color:#121014}
+.tabs button .ct{font-size:11px;opacity:.7;margin-left:4px}
+.hr{margin-left:auto;display:flex;align-items:center;gap:10px}
+.hbtn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);background:rgba(255,255,255,.04);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;white-space:nowrap;transition:background .2s,border-color .2s,transform .2s}
+.hbtn:hover{background:rgba(255,255,255,.08);border-color:rgba(240,200,121,.4)}
+.hbtn.gold{background:var(--gold);border-color:var(--gold);color:#121014}
+.hbtn.gold:hover{background:var(--gold2)}
+.hstat{color:var(--mut);font-size:13px;white-space:nowrap}
+main{position:relative;z-index:1}
+.view{animation:vin .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes vin{from{opacity:0;transform:translateY(14px)}}
+.wrap{padding:0 44px}
+h2.h{font:30px/1.1 var(--disp);margin:0}
+.sub{color:var(--mut)}
+/* ---------- showroom ---------- */
+.stage{position:relative;height:600px;overflow:hidden;touch-action:pan-y}
+.cone{position:absolute;left:58%;top:-80px;width:760px;height:660px;margin-left:-380px;background:conic-gradient(from 180deg at 50% 0%,transparent 158deg,rgba(255,236,190,.10) 171deg,rgba(255,236,190,.17) 180deg,rgba(255,236,190,.10) 189deg,transparent 202deg);filter:blur(10px);animation:flick 7s ease-in-out infinite;pointer-events:none}
+@keyframes flick{50%{opacity:.7}}
+.floor{position:absolute;left:0;right:0;bottom:0;height:230px;background:linear-gradient(to bottom,transparent,rgba(240,200,121,.045));border-top:1px solid rgba(240,200,121,.12);pointer-events:none}
+.bignum{position:absolute;left:44px;top:34px;font:230px/1 var(--disp);color:transparent;-webkit-text-stroke:1.5px rgba(240,200,121,.38);letter-spacing:-.02em;white-space:nowrap;pointer-events:none;user-select:none}
+.bignum.anim{animation:numIn .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes numIn{from{opacity:0;transform:translateY(30px);filter:blur(6px)}}
+.flow{position:absolute;left:0;right:0;top:64px;height:360px;perspective:1100px}
+.it{position:absolute;left:58%;top:0;width:520px;margin-left:-260px;transition:transform .85s cubic-bezier(.2,.8,.2,1),opacity .85s,filter .85s;transform-style:preserve-3d;cursor:pointer}
+.it .ph{position:relative;border-radius:var(--r2);overflow:hidden;box-shadow:0 40px 70px rgba(0,0,0,.65);background:var(--bg3);aspect-ratio:16/10}
+.it .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.it .ph:after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.14) 50%,transparent 60%);transform:translateX(-100%);transition:transform 1.1s}
+.it.cur .ph:after{transform:translateX(100%)}
+.it .ref{height:80px;overflow:hidden;opacity:.22;transform:scaleY(-1);-webkit-mask-image:linear-gradient(to top,#000,transparent);mask-image:linear-gradient(to top,#000,transparent);margin-top:4px;border-radius:var(--r2)}
+.it .ref img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.it .tag{position:absolute;left:14px;top:14px;display:flex;gap:6px}
+.sinfo{position:absolute;z-index:4;left:44px;bottom:46px;max-width:430px}
+.sinfo .k{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.02em}
+.sinfo h1{font:46px/1.04 var(--disp);margin:8px 0 10px}
+.sinfo .m{color:var(--mut)}
+.sinfo .acts{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.sprice{position:absolute;z-index:4;right:44px;bottom:46px;text-align:right}
+.sprice b{display:block;font:42px var(--disp)}
+.sprice span{color:var(--mut)}
+.sarr{position:absolute;z-index:4;right:44px;top:18px;display:flex;gap:10px}
+.cbtn{width:50px;height:50px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.04);font-size:22px;backdrop-filter:blur(10px);transition:background .2s,transform .2s}
+.cbtn:hover{background:rgba(255,255,255,.1);transform:scale(1.06)}
+.sdots{position:absolute;z-index:4;left:58%;bottom:16px;transform:translateX(-50%);display:flex;gap:6px}
+.sdots button{width:22px;height:4px;border:0;border-radius:2px;background:var(--line2);padding:0;transition:width .5s,background .5s}
+.sdots button.on{background:var(--gold);width:42px}
+.rowsec{padding:34px 44px 10px}
+.rowh{display:flex;align-items:baseline;gap:14px;margin-bottom:16px}
+.rowh .more{margin-left:auto;color:var(--gold);font-weight:700;background:none;border:0;font-size:14px}
+.hscroll{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:16px;overflow-x:auto;padding-bottom:10px;scrollbar-width:thin;scroll-snap-type:x mandatory}
+.hscroll>*{scroll-snap-align:start}
+.mini{background:linear-gradient(160deg,#241f27,#18151a);border:1px solid var(--line);border-radius:var(--r2);padding:10px;cursor:pointer;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s;position:relative}
+.mini:hover{transform:translateY(-5px);box-shadow:var(--sh);border-color:rgba(240,200,121,.35)}
+.mini .im{position:relative;border-radius:var(--r1);overflow:hidden;aspect-ratio:16/9.5;background:var(--bg3)}
+.mini .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.mini:hover .im img{transform:scale(1.06)}
+.mini .t{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-top:10px}
+.mini .n{font-weight:800;line-height:1.25}
+.mini .m{color:var(--mut);font-size:12.5px;margin-top:2px}
+.mini .s{font:21px var(--disp)}
+.mini .badges{position:absolute;left:8px;top:8px;display:flex;gap:5px;flex-wrap:wrap}
+/* ---------- chips / badges ---------- */
+.bd{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 9px;font-size:11.5px;font-weight:800;white-space:nowrap;line-height:1.6}
+.bd.new{background:var(--gold);color:#121014}
+.bd.sold{background:var(--red);color:#fff}
+.bd.dn{background:rgba(95,208,138,.16);color:var(--good)}
+.bd.up{background:rgba(255,122,107,.16);color:var(--bad)}
+.bd.st{background:rgba(143,179,255,.16);color:var(--blue)}
+.bd.st3{background:rgba(240,200,121,.18);color:var(--gold)}
+.bd.st4{background:rgba(95,208,138,.16);color:var(--good)}
+.bd.st5{background:rgba(255,255,255,.08);color:var(--dim)}
+.bd.fv{background:rgba(240,200,121,.18);color:var(--gold)}
+.bd.dark{background:rgba(18,16,20,.75);color:var(--ink);backdrop-filter:blur(6px)}
+.eqi{display:inline-flex;gap:3px;font-size:13px;letter-spacing:1px}
+/* ---------- table view ---------- */
+.tv{padding:28px 44px 120px}
+.tvh{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:18px}
+.seg{display:inline-flex;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:4px;position:relative}
+.seg .pill{position:absolute;top:4px;bottom:4px;border-radius:10px;background:var(--gold);transition:left .45s cubic-bezier(.3,1.3,.5,1),width .45s cubic-bezier(.3,1.3,.5,1);box-shadow:0 6px 18px rgba(240,200,121,.25)}
+.seg button{position:relative;z-index:1;border:0;background:none;padding:9px 16px;border-radius:10px;color:var(--mut);font-weight:700;font-size:14px;white-space:nowrap;transition:color .3s}
+.seg button.on{color:#121014}
+.seg button span{opacity:.65;font-weight:600;margin-left:4px}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.search{flex:1 1 260px;max-width:420px;position:relative}
+.search input{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:12px;padding:11px 14px 11px 38px;outline:none;transition:border-color .2s,background .2s}
+.search input:focus{border-color:var(--gold);background:rgba(255,255,255,.06)}
+.search svg{position:absolute;left:12px;top:50%;margin-top:-8px;opacity:.5}
+.sel{background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:12px;padding:10px 12px;outline:none}
+.sel option{background:#1e1a21}
+.fbtn{position:relative}
+.fbtn .n{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;border-radius:10px;background:var(--gold);color:#121014;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.count{color:var(--mut);font-size:13px;margin-left:auto;white-space:nowrap}
+.fpanel{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px 18px;background:linear-gradient(160deg,rgba(36,31,39,.85),rgba(24,21,26,.85));border:1px solid var(--line);border-radius:var(--r3);padding:18px;margin-bottom:16px;transform-origin:top;animation:fold .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes fold{from{opacity:0;transform:perspective(900px) rotateX(-18deg) translateY(-10px)}}
+.fpanel label.l{display:block;font-size:12.5px;color:var(--mut);margin-bottom:6px;font-weight:600}
+.fpanel label.l b{float:right;color:var(--ink)}
+.fpanel select,.fpanel input[type=number]{width:100%;background:rgba(0,0,0,.25);border:1px solid var(--line2);border-radius:10px;padding:8px 10px}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.fpanel .full{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1px solid var(--line2);background:rgba(255,255,255,.03);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;transition:all .2s}
+.chip:hover{border-color:rgba(240,200,121,.5)}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#121014}
+.sw{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:700;cursor:pointer;user-select:none;position:relative}
+.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.sw .trk{width:38px;height:22px;border-radius:999px;background:var(--line2);position:relative;transition:background .25s;flex:none}
+.sw .trk:after{content:'';position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .3s cubic-bezier(.3,1.5,.5,1)}
+.sw input:checked+.trk{background:var(--gold)}.sw input:checked+.trk:after{left:19px}
+.sw input:focus-visible+.trk{outline:2px solid var(--gold);outline-offset:2px}
+.fuelp{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.fuelp input{width:72px!important}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;background:rgba(255,255,255,.015);border:1px solid var(--line);border-radius:var(--r3);overflow:hidden}
+.tbl th{position:sticky;top:73px;z-index:5;background:#1a171c;color:var(--mut);font-size:12.5px;font-weight:600;text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;white-space:nowrap}
+.tbl th:hover{color:var(--ink)}
+.tbl th .ar{color:var(--gold);margin-left:4px}
+.tbl td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.tbl tbody tr{cursor:pointer;transition:background .2s;animation:rowIn .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rowIn{from{opacity:0;transform:translateX(-16px)}}
+.tbl tbody tr:hover{background:rgba(240,200,121,.045)}
+.tbl tbody tr.sold{opacity:.5}
+.tbl tbody tr.nope{opacity:.4}
+.tbl tbody tr.act{background:rgba(240,200,121,.08)}
+.tbl .rk{color:var(--dim);font-variant-numeric:tabular-nums;width:40px}
+.carcell{display:flex;gap:14px;align-items:center;min-width:250px}
+.carcell .th{width:100px;height:64px;border-radius:10px;object-fit:cover;background:var(--bg3);flex:none}
+.carcell .n{font-weight:800}
+.carcell .n a{text-decoration:none}
+.carcell .n a:hover{color:var(--gold)}
+.carcell .bds{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.s2{display:block;color:var(--mut);font-size:12.5px}
+.scb{display:flex;flex-direction:column;gap:5px;width:70px}
+.scb .sc{font-size:21px;line-height:1}
+.scb .bar{height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.scb .bar i{display:block;height:100%;border-radius:2px;transform-origin:left;animation:grow 1s .2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.r{text-align:right}
+.pr{font:17px var(--disp)}
+.svb{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}
+.sv0{background:rgba(95,208,138,.14);color:var(--good)}.sv1{background:rgba(143,179,255,.14);color:var(--blue)}.sv2{background:rgba(240,200,121,.16);color:var(--gold)}.sv3{background:rgba(255,122,107,.16);color:var(--bad)}
+.ib{border:0;background:none;color:var(--dim);font-size:18px;padding:4px 6px;border-radius:8px;transition:color .2s,transform .2s,background .2s;line-height:1}
+.ib:hover{color:var(--ink);background:rgba(255,255,255,.06);transform:scale(1.1)}
+.ib.on{color:var(--gold)}
+.ib.cmp.on{color:var(--blue)}
+.empty{padding:50px 20px;text-align:center;color:var(--mut)}
+.empty b{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}
+.mlist{display:none}
+.mc{background:linear-gradient(160deg,#241f27,#18151a);border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;margin-bottom:12px;animation:rowIn .5s both}
+.mc .im{position:relative;aspect-ratio:16/9.5;background:var(--bg3)}
+.mc .im img{width:100%;height:100%;object-fit:cover;display:block}
+.mc .im .bds{position:absolute;left:10px;top:10px;display:flex;gap:5px;flex-wrap:wrap}
+.mc .im .scp{position:absolute;right:10px;bottom:10px;background:rgba(18,16,20,.8);backdrop-filter:blur(6px);border-radius:12px;padding:4px 10px;font:22px var(--disp)}
+.mc .b{padding:12px 14px 14px}
+.mc .t{display:flex;align-items:flex-start;gap:8px}
+.mc .t .n{flex:1;font-weight:800;font-size:16px}
+.mc .g{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin-top:10px;font-size:13px}
+.mc .g span{display:block;color:var(--mut);font-size:11.5px}
+.mc .g b{font-weight:700}
+.mc.sold,.mc.nope{opacity:.5}
+/* potential */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.pc{background:linear-gradient(160deg,#241f27,#18151a);border:1px solid var(--line);border-radius:var(--r2);padding:12px;cursor:pointer;transition:transform .3s,border-color .3s,box-shadow .3s;animation:rowIn .5s both}
+.pc:hover{transform:translateY(-4px);border-color:rgba(240,200,121,.35);box-shadow:var(--sh)}
+.pc .h{display:flex;gap:12px}
+.pc .h img{width:120px;height:80px;border-radius:10px;object-fit:cover;background:var(--bg3);flex:none}
+.pc .n{font-weight:800}
+.pc .arrow{display:flex;align-items:center;gap:8px;margin-top:6px}
+.pc .arrow .sc{font-size:20px}
+.pc .ask{margin-top:10px;font-size:13.5px;color:#d9d0c6;line-height:1.5}
+.pc .ask b{color:var(--gold)}
+/* ---------- drawer ---------- */
+.scrim{position:fixed;inset:0;z-index:80;background:rgba(8,7,9,.55);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .35s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;z-index:81;top:0;right:0;bottom:0;width:min(640px,100%);background:#17141a;border-left:1px solid var(--line);box-shadow:-30px 0 80px rgba(0,0,0,.6);transform:translateX(104%);transition:transform .5s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dhead{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.dhead .x{margin-left:auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:none;font-size:22px}
+.dbody{overflow-y:auto;padding:20px 22px 40px;flex:1;overscroll-behavior:contain}
+.dbody>*{animation:din .6s cubic-bezier(.2,.8,.2,1) both}
+.dbody>*:nth-child(2){animation-delay:.05s}.dbody>*:nth-child(3){animation-delay:.1s}.dbody>*:nth-child(4){animation-delay:.15s}.dbody>*:nth-child(5){animation-delay:.2s}.dbody>*:nth-child(n+6){animation-delay:.25s}
+@keyframes din{from{opacity:0;transform:translateY(18px)}}
+.fan{position:relative;height:300px;margin:4px 0 18px;cursor:pointer}
+.fan .fi{position:absolute;left:50%;top:10px;width:390px;max-width:84%;aspect-ratio:16/10.5;margin-left:calc(min(390px,84%) / -2);border-radius:14px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.55);border:3px solid #2a252d;background:var(--bg3);transition:transform .7s cubic-bezier(.2,.8,.2,1);transform:rotate(var(--r)) translate(var(--x),var(--y))}
+.fan .fi img{width:100%;height:100%;object-fit:cover;display:block}
+.fan.open .fi{transform:rotate(var(--ro)) translate(var(--xo),var(--yo))}
+.fan .hint{position:absolute;left:0;right:0;bottom:-2px;text-align:center;color:var(--dim);font-size:12px;transition:opacity .3s}
+.fan.open .hint{opacity:0}
+.fan .stamp{position:absolute;z-index:9;left:50%;top:44%;font:30px var(--disp);padding:4px 18px;border:4px solid;border-radius:12px;transform:translate(-50%,-50%) rotate(-12deg);white-space:nowrap;pointer-events:none;mix-blend-mode:screen;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.6'/%3E%3C/filter%3E%3Crect width='120' height='60' filter='url(%23n)'/%3E%3C/svg%3E");mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.6'/%3E%3C/filter%3E%3Crect width='120' height='60' filter='url(%23n)'/%3E%3C/svg%3E")}
+.stamp.in{animation:stampIn .55s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes stampIn{from{transform:translate(-50%,-50%) rotate(-32deg) scale(2.6);opacity:0}}
+.dtitle{display:flex;align-items:flex-start;gap:14px}
+.dtitle h3{font:30px/1.08 var(--disp);margin:0;flex:1}
+.dtitle .big{font:46px/1 var(--disp)}
+.dmeta{color:var(--mut);margin:6px 0 14px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;margin:16px 0}
+.facts div{background:#1b181e;padding:10px 12px}
+.facts span{display:block;font-size:11.5px;color:var(--mut)}
+.facts b{font-weight:800}
+.dacts{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line2);background:rgba(255,255,255,.04);border-radius:12px;padding:11px 16px;font-weight:700;font-size:14px;text-decoration:none;transition:background .2s,border-color .2s,transform .15s;position:relative;overflow:hidden;white-space:nowrap}
+.btn:hover{background:rgba(255,255,255,.08);border-color:rgba(240,200,121,.45)}
+.btn:active{transform:scale(.97)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#121014}
+.btn.gold:hover{background:var(--gold2)}
+.btn.on{border-color:var(--gold);color:var(--gold)}
+/* film peel fav */
+.btn.fav .film{position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.05) 50%,rgba(255,255,255,.18));border-radius:inherit;transform-origin:100% 0;pointer-events:none}
+.btn.fav .film:after{content:'';position:absolute;right:0;top:0;width:14px;height:14px;background:linear-gradient(225deg,#17141a 50%,rgba(255,255,255,.6) 50%);border-radius:0 0 0 4px}
+.btn.fav.peel .film{animation:peel .7s cubic-bezier(.5,0,.3,1) forwards}
+@keyframes peel{40%{transform:rotate(-14deg) translate(-6px,-4px);opacity:1}100%{transform:rotate(-40deg) translate(-60px,-50px);opacity:0}}
+.btn.fav.on .film{display:none}
+.sect{margin-top:20px}
+.sect h4{font:17px var(--disp);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.sect h4 .c{margin-left:auto;font:600 12.5px var(--text);color:var(--mut)}
+.pros li::marker{color:var(--good)}.cons li::marker{color:var(--bad)}
+.sect ul{margin:0;padding-left:20px}.sect li{margin:5px 0;line-height:1.5}
+.sumbox{border-left:3px solid var(--gold);background:rgba(240,200,121,.06);border-radius:0 var(--r1) var(--r1) 0;padding:12px 14px;line-height:1.55}
+.eqc{display:flex;flex-wrap:wrap;gap:6px}
+.eqc span{border-radius:999px;padding:4px 11px;font-size:12.5px;background:rgba(255,255,255,.06);font-weight:600}
+.eqc span.no{opacity:.35;text-decoration:line-through}
+.stsel{display:flex;flex-wrap:wrap;gap:6px}
+.stsel button{border:1px solid var(--line2);background:rgba(255,255,255,.03);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;transition:all .25s}
+.stsel button.on{background:var(--ink);color:#121014;border-color:var(--ink)}
+textarea.note{width:100%;min-height:74px;margin-top:10px;background:rgba(0,0,0,.25);border:1px solid var(--line2);border-radius:12px;padding:10px 12px;resize:vertical;outline:none}
+textarea.note:focus{border-color:var(--gold)}
+.route{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:var(--r2);padding:12px 14px}
+.route svg{flex:none}
+.route .t{flex:1}
+.route .t b{display:block}
+.ck{list-style:none;padding:0!important;margin:0}
+.ck li{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:10px;cursor:pointer;transition:background .2s;margin:2px 0!important}
+.ck li:hover{background:rgba(255,255,255,.04)}
+.ck .bx{width:22px;height:22px;border-radius:7px;border:2px solid var(--line2);flex:none;display:flex;align-items:center;justify-content:center;transition:all .3s cubic-bezier(.3,1.6,.5,1);margin-top:1px}
+.ck li.on .bx{background:var(--good);border-color:var(--good);transform:rotate(-8deg)}
+.ck li.on .bx:after{content:'✓';color:#121014;font-weight:900;font-size:14px}
+.ck li.on span{color:var(--mut);text-decoration:line-through}
+.ring{transform:rotate(-90deg)}
+.ring circle{transition:stroke-dasharray .6s cubic-bezier(.2,.8,.2,1)}
+/* ---------- board ---------- */
+.bv{padding:28px 44px 120px}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(220px,1fr));gap:16px;margin-top:20px;overflow-x:auto;padding-bottom:10px}
+.col{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:var(--r3);padding:12px;min-height:420px;transition:background .25s,border-color .25s}
+.col.over{background:rgba(240,200,121,.06);border-color:rgba(240,200,121,.5)}
+.col h3{display:flex;align-items:center;gap:9px;font:700 15px var(--text);margin:2px 4px 12px}
+.col h3 i{width:10px;height:10px;border-radius:50%}
+.col h3 em{margin-left:auto;font-style:normal;color:var(--mut)}
+.bc{position:relative;background:linear-gradient(160deg,#241f27,#18151a);border:1px solid var(--line);border-radius:var(--r2);padding:9px;margin-bottom:10px;cursor:grab;touch-action:none;transition:transform .25s,box-shadow .25s,border-color .25s,opacity .25s;user-select:none}
+.bc:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.5);border-color:rgba(240,200,121,.35)}
+.bc.ghost{opacity:.25}
+.bc img{width:100%;aspect-ratio:16/8.5;object-fit:cover;border-radius:10px;display:block;pointer-events:none;background:var(--bg3)}
+.bc .t{display:flex;justify-content:space-between;gap:8px;margin-top:8px}
+.bc .n{font-weight:800;font-size:14px;line-height:1.25}
+.bc .m{color:var(--mut);font-size:12px}
+.bc .s{font:19px var(--disp)}
+.bc .nt{margin-top:7px;font-size:12px;color:#e9d8b4;background:rgba(240,200,121,.08);border-radius:8px;padding:5px 8px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.dragc{position:fixed;z-index:150;pointer-events:none;width:240px;transform:rotate(-4deg) scale(1.04);box-shadow:0 30px 60px rgba(0,0,0,.7);border-color:var(--gold)!important}
+.cdrop{border:1.5px dashed var(--line2);border-radius:var(--r2);padding:16px 10px;text-align:center;color:var(--dim);font-size:13px}
+/* ---------- map ---------- */
+.mv{padding:28px 44px 40px}
+.mapbox{position:relative;margin-top:18px;height:calc(100vh - 210px);min-height:460px;border-radius:var(--r3);overflow:hidden;border:1px solid var(--line);background:#151217;animation:unfold .8s cubic-bezier(.2,.8,.2,1)}
+@keyframes unfold{from{clip-path:inset(0 0 100% 0 round 22px);transform:perspective(1200px) rotateX(10deg)}}
+#map{position:absolute;inset:0}
+.maplg{position:absolute;z-index:500;left:14px;bottom:14px;display:flex;gap:6px;flex-wrap:wrap}
+.maplg span{background:rgba(18,16,20,.85);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:700}
+.maplg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.mapmsg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--mut);text-align:center;padding:20px}
+/* leaflet core (inline, бо зовнішні стилі дозволені лише з Google Fonts) */
+.leaflet-pane,.leaflet-tile,.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-tile-container,.leaflet-pane>svg,.leaflet-pane>canvas,.leaflet-zoom-box,.leaflet-image-layer,.leaflet-layer{position:absolute;left:0;top:0}
+.leaflet-container{overflow:hidden;-webkit-tap-highlight-color:transparent;background:#151217;outline:0;font:inherit}
+.leaflet-tile,.leaflet-marker-icon,.leaflet-marker-shadow{user-select:none;-webkit-user-drag:none}
+.leaflet-container img.leaflet-tile{max-width:none!important;max-height:none!important;mix-blend-mode:normal}
+.leaflet-container.leaflet-touch-zoom{touch-action:pan-x pan-y}.leaflet-container.leaflet-touch-drag{touch-action:none}
+.leaflet-tile{filter:inherit;visibility:hidden}.leaflet-tile-loaded{visibility:inherit}
+.leaflet-pane{z-index:400}.leaflet-tile-pane{z-index:200}.leaflet-overlay-pane{z-index:400}.leaflet-shadow-pane{z-index:500}.leaflet-marker-pane{z-index:600}.leaflet-tooltip-pane{z-index:650}.leaflet-popup-pane{z-index:700}
+.leaflet-pane>svg path,.leaflet-tile-container{pointer-events:none}
+.leaflet-pane>svg path.leaflet-interactive,svg.leaflet-image-layer.leaflet-interactive path{pointer-events:auto;cursor:pointer}
+.leaflet-zoom-animated{transform-origin:0 0}
+.leaflet-zoom-anim .leaflet-zoom-animated{transition:transform .25s cubic-bezier(0,0,.25,1)}
+.leaflet-zoom-anim .leaflet-tile,.leaflet-pan-anim .leaflet-tile{transition:none}
+.leaflet-fade-anim .leaflet-popup{opacity:0;transition:opacity .2s linear}.leaflet-fade-anim .leaflet-map-pane .leaflet-popup{opacity:1}
+.leaflet-control{position:relative;z-index:800;pointer-events:auto;float:left;clear:both}
+.leaflet-top,.leaflet-bottom{position:absolute;z-index:1000;pointer-events:none}.leaflet-top{top:0}.leaflet-right{right:0}.leaflet-bottom{bottom:0}.leaflet-left{left:0}
+.leaflet-right .leaflet-control{float:right;margin-right:12px}.leaflet-top .leaflet-control{margin-top:12px}.leaflet-bottom .leaflet-control{margin-bottom:8px}.leaflet-left .leaflet-control{margin-left:12px}
+.leaflet-bar{border-radius:12px;overflow:hidden;border:1px solid var(--line2)}
+.leaflet-bar a{display:block;width:36px;height:36px;line-height:36px;text-align:center;text-decoration:none;background:rgba(24,21,26,.92);color:var(--ink);font-size:18px}
+.leaflet-bar a+a{border-top:1px solid var(--line)}
+.leaflet-control-attribution{background:rgba(18,16,20,.7);color:var(--dim);font-size:10px;padding:2px 6px;border-radius:6px}.leaflet-control-attribution a{color:var(--mut)}
+.leaflet-popup{position:absolute;text-align:left;margin-bottom:18px}
+.leaflet-popup-content-wrapper{background:#1e1a21;color:var(--ink);border:1px solid var(--line2);border-radius:16px;box-shadow:var(--sh);padding:0;overflow:hidden}
+.leaflet-popup-content{margin:0;width:250px!important}
+.leaflet-popup-tip-container{width:40px;height:20px;position:absolute;left:50%;margin-top:-1px;margin-left:-20px;overflow:hidden;pointer-events:none}
+.leaflet-popup-tip{width:17px;height:17px;padding:1px;margin:-10px auto 0;transform:rotate(45deg);background:#1e1a21;border:1px solid var(--line2)}
+.leaflet-popup-close-button{position:absolute;top:6px;right:8px;z-index:2;color:#fff;text-decoration:none;font-size:20px;text-shadow:0 1px 4px #000}
+.mpop img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--bg3)}
+.mpop .b{padding:10px 12px 12px}.mpop .n{font-weight:800}.mpop .m{color:var(--mut);font-size:12.5px}
+.mpop button{margin-top:8px;width:100%}
+.pulse{animation:pulseM 2s infinite}
+@keyframes pulseM{50%{stroke-opacity:.15;stroke-width:14}}
+/* ---------- swipe ---------- */
+.swv{position:fixed;inset:0;z-index:120;background:radial-gradient(800px 600px at 50% 30%,#2a2330,#110f13 70%);display:flex;flex-direction:column;align-items:center;animation:vin .4s}
+.swh{display:flex;align-items:center;width:100%;max-width:560px;padding:16px 18px}
+.swh b{font:20px var(--disp)}.swh span{color:var(--mut);margin-left:10px;font-size:13px}
+.swh .x{margin-left:auto}
+.deck{position:relative;flex:1;width:100%;max-width:460px;margin:0 auto}
+.card{position:absolute;left:18px;right:18px;top:6px;bottom:6px;max-height:660px;background:#1e1a21;border:1px solid var(--line2);border-radius:26px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.6);touch-action:none;user-select:none;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s;display:flex;flex-direction:column}
+.card .im{position:relative;flex:1;min-height:200px;background:var(--bg3)}
+.card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.card .im .dots{position:absolute;top:10px;left:12px;right:12px;display:flex;gap:4px}
+.card .im .dots i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35)}.card .im .dots i.on{background:#fff}
+.card .im .tapL,.card .im .tapR{position:absolute;top:0;bottom:0;width:35%}.card .im .tapL{left:0}.card .im .tapR{right:0}
+.card .im .scp{position:absolute;right:14px;bottom:14px;font:34px var(--disp);background:rgba(18,16,20,.75);backdrop-filter:blur(6px);border-radius:16px;padding:4px 14px}
+.card .b{padding:14px 18px 18px}
+.card .n{font:24px/1.1 var(--disp)}
+.card .m{color:var(--mut);margin-top:4px}
+.card .pp{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.card .pp span{border:1px solid var(--line2);border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700}
+.card .sm{margin-top:10px;font-size:13.5px;color:#d9d0c6;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .lab{position:absolute;top:34px;z-index:3;font:30px var(--disp);padding:4px 16px;border:4px solid;border-radius:12px;opacity:0}
+.card .lab.y{left:22px;color:var(--good);transform:rotate(-14deg)}.card .lab.n{right:22px;color:var(--bad);transform:rotate(14deg)}
+.swa{display:flex;gap:18px;padding:14px 0 calc(18px + env(safe-area-inset-bottom))}
+.swa button{width:64px;height:64px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.05);font-size:26px;transition:transform .2s,background .2s}
+.swa button:hover{transform:scale(1.08)}
+.swa .no{color:var(--bad)}.swa .yes{color:var(--good);background:rgba(95,208,138,.1)}
+.swdone{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;gap:10px}
+.swdone b{font:26px var(--disp)}
+/* ---------- compare / lightbox / toast / fx ---------- */
+.cmpbar{position:fixed;left:50%;bottom:18px;z-index:70;transform:translate(-50%,140%);display:flex;gap:8px;align-items:center;background:var(--ink);color:#121014;padding:8px 8px 8px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-weight:700;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.cmpbar.on{transform:translate(-50%,0)}
+.cmpbar button{border:0;border-radius:999px;padding:8px 15px;font-weight:800}
+.cmpbar .go{background:#121014;color:var(--gold)}.cmpbar .cl{background:transparent;color:#121014;opacity:.6}
+.modal{position:fixed;inset:0;z-index:110;background:rgba(8,7,9,.7);backdrop-filter:blur(4px);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:30px 12px}
+.mwin{background:#17141a;border:1px solid var(--line2);border-radius:var(--r3);width:100%;max-width:1100px;padding:20px;position:relative;animation:din .5s cubic-bezier(.2,.8,.2,1)}
+.mwin h3{font:24px var(--disp);margin:0 0 14px}
+.mwin .x{position:absolute;right:14px;top:12px}
+.cmpt{width:100%;border-collapse:collapse;table-layout:fixed}
+.cmpt th,.cmpt td{border-bottom:1px solid var(--line);padding:9px;text-align:left;vertical-align:top;font-size:13.5px}
+.cmpt th{width:130px;color:var(--mut);font-weight:600}
+.cmpt td img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;display:block;margin-bottom:6px;background:var(--bg3)}
+.cmpt td.best{background:rgba(95,208,138,.1);color:var(--good);font-weight:800}
+.cmpt ul{margin:0;padding-left:16px}
+.lb{position:fixed;inset:0;z-index:140;background:rgba(6,5,7,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;animation:vin .3s}
+.lb img.main{max-width:92vw;max-height:76vh;border-radius:12px;object-fit:contain;user-select:none}
+.lb .cb{position:absolute;top:50%;margin-top:-25px}.lb .p{left:16px}.lb .nx{right:16px}
+.lb .x{position:absolute;top:14px;right:16px}
+.lb .t{color:var(--mut);font-size:14px;text-align:center;padding:0 60px}
+.lb .s{display:flex;gap:6px;max-width:92vw;overflow-x:auto}
+.lb .s img{width:66px;height:44px;object-fit:cover;border-radius:6px;opacity:.45;cursor:pointer}.lb .s img.on{opacity:1;outline:2px solid var(--gold)}
+.toast{position:fixed;left:50%;bottom:24px;z-index:160;transform:translate(-50%,30px);background:#2a252d;border:1px solid var(--line2);color:var(--ink);padding:11px 18px;border-radius:14px;font-weight:700;opacity:0;pointer-events:none;transition:all .35s cubic-bezier(.3,1.4,.5,1);max-width:90vw;text-align:center;box-shadow:var(--sh)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.cmpbar.on~.toast{bottom:84px}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:170}
+.rays{position:fixed;left:50%;top:50%;z-index:169;width:900px;height:900px;margin:-450px;pointer-events:none;background:repeating-conic-gradient(rgba(240,200,121,.16) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000 0,transparent 65%);mask-image:radial-gradient(circle,#000 0,transparent 65%);animation:rays 1.8s ease-out forwards}
+@keyframes rays{from{opacity:0;transform:scale(.4) rotate(0)}30%{opacity:1}to{opacity:0;transform:scale(1.2) rotate(40deg)}}
+.badgeup{position:fixed;left:50%;top:50%;z-index:171;transform:translate(-50%,-50%);text-align:center;pointer-events:none;animation:bup 2s cubic-bezier(.2,.8,.2,1) forwards}
+.badgeup b{display:block;font:38px var(--disp);color:var(--gold);text-shadow:0 0 30px rgba(240,200,121,.6)}
+.badgeup span{color:var(--ink);font-weight:700}
+@keyframes bup{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}75%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(1)}}
+.cpbox{margin:0 0 14px}.cpbox textarea{width:100%;height:110px;background:rgba(0,0,0,.25);border:1px solid var(--line2);border-radius:12px;padding:10px;font-size:12px}
+.loading{padding:80px 20px;text-align:center;color:var(--mut)}
+.loading i{display:inline-block;width:34px;height:34px;border-radius:50%;border:3px solid var(--line2);border-top-color:var(--gold);animation:spin 1s linear infinite;margin-bottom:12px}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* ---------- bottom nav (mobile) ---------- */
+.bnav{display:none}
+@media (max-width:1180px){.tbl .c-sv,.tbl .c-fc{display:none}.bignum{font-size:180px}}
+@media (max-width:980px){.cols{grid-template-columns:repeat(5,260px)}.hstat{display:none}}
+@media (max-width:860px){
+  header.top{padding:12px 16px;gap:12px}.tabs{display:none}
+  .wrap,.rowsec,.tv,.bv,.mv{padding-left:16px;padding-right:16px}
+  .tbl{display:none}.mlist{display:block}
+  .bnav{display:flex;position:fixed;z-index:65;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));background:rgba(30,26,33,.9);backdrop-filter:blur(16px);border:1px solid var(--line2);border-radius:20px;padding:6px;justify-content:space-around;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .bnav button{flex:1;border:0;background:none;color:var(--mut);font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;border-radius:14px}
+  .bnav button i{font-style:normal;font-size:19px}
+  .bnav button.on{color:#121014;background:var(--gold)}
+  .bnav button.sw2 i{font-size:21px}
+  .stage{height:560px}
+  .flow{top:20px;height:300px}
+  .it{left:50%;width:300px;margin-left:-150px}
+  .cone{left:50%}
+  .bignum{font-size:120px;left:16px;top:auto;bottom:190px}
+  .sinfo{left:16px;right:16px;bottom:24px;max-width:none}
+  .sinfo h1{font-size:32px}
+  .sprice{right:16px;bottom:auto;top:270px;text-align:right}.sprice b{font-size:26px}
+  .sarr{display:none}.sdots{left:50%;bottom:auto;top:250px}
+  .tv,.bv{padding-bottom:110px}
+  .count{margin-left:0;width:100%}
+  .cmpbar{bottom:86px}
+  .toast{bottom:90px}
+  .fan{height:240px}
+  .facts{grid-template-columns:1fr 1fr}
+  .mapbox{height:calc(100vh - 230px)}
+  .mv{padding-bottom:100px}
+}
+@media (max-width:520px){.hbtn .tx{display:none}.dtitle h3{font-size:24px}.dtitle .big{font-size:38px}.dbody{padding:16px 16px 40px}.pgrid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
-<header>
-  <h1>Топ машин з OTOMOTO</h1>
-  <div class="sub">Оцінка: 10 = найкраще, що реально купити за ~45 тис. zł (оцінюється тільки сама машина: надійність, стан, історія; відстань і ціна до 45 тис. на оцінку не впливають). Відстань — приблизно по дорозі від Rudy Śląskiej. Натисни на назву, щоб відкрити оголошення; натисни на рядок, щоб побачити плюси, мінуси й підсумок; натисни на заголовок колонки, щоб сортувати.</div>
+<div class="spot" id="spot"></div><div class="grain"></div>
+<header class="top" id="hdr">
+  <a class="logo" href="#showroom">ШОУРУМ<em>.</em>45</a>
+  <nav class="tabs" id="tabs"><span class="pill"></span>
+    <button data-v="showroom">Вітрина</button><button data-v="table">Таблиця<span class="ct" id="ctAct"></span></button><button data-v="board">Дошка<span class="ct" id="ctMy"></span></button><button data-v="map">Карта</button>
+  </nav>
+  <div class="hr"><span class="hstat" id="hstat"></span><button class="hbtn gold" id="swOpen" title="Розібрати нові машини свайпами">♥<span class="tx">Свайпи</span></button></div>
 </header>
-
-<div class="tabs"><button class="tab on" data-v="top">Топ машин</button><button class="tab" data-v="potential">Потенційно хороші</button></div>
-
-<section class="pot view" id="v-potential" hidden>
-  <h2>Потенційно хороші — треба уточнити</h2>
-  <div class="sub">Машини, яким я зняв бали переважно через брак інформації. Якщо перевірка пройде добре, оцінка зросте до вказаної. Відсортовано за потенціалом.</div>
-  <div class="cards" id="potCards"></div>
-</section>
-
-<div class="view" id="v-top">
-<div class="topctl"><div class="cats" id="cats"></div>
-<div class="fuelbar" id="fuelbar"></div></div>
-<div class="panel">
-  <div class="f"><label>Пошук (модель, місто)</label><input type="text" id="q" placeholder="напр. Mazda, Kraków, червона"></div>
-  <div class="f"><label>Мін. оцінка: <span class="val" id="vScore"></span></label><input type="range" id="minScore" min="5" max="10" step="0.1"></div>
-  <div class="f"><label>Макс. відстань: <span class="val" id="vDist"></span></label><input type="range" id="maxDist" min="10" max="650" step="10"></div>
-  <div class="f"><label>Макс. ціна: <span class="val" id="vPrice"></span></label><input type="range" id="maxPrice" min="29000" max="45000" step="500"></div>
-  <div class="f"><label>Пальне</label><select id="fuel"></select></div>
-  <div class="f"><label>Коробка</label><select id="gb"></select></div>
-  <div class="f"><label>Продавець</label><select id="seller"></select></div>
-  <div class="f"><label>Походження</label><select id="origin"></select></div>
-  <div class="f"><label>Марка</label><select id="brand"></select></div>
-  <div class="f"><label>Рік від</label><select id="yFrom"></select></div>
-  <div class="f"><label>Рік до</label><select id="yTo"></select></div>
-</div>
-
-<div class="bar">
-  <div class="lft"><label class="sw"><input type="checkbox" id="showSold"><span class="trk"></span>Показувати продані</label><div class="count" id="count"></div></div>
-  <div class="btns"><button class="reset" id="check">🔄 Перевірити, що продано</button><button class="reset" id="reset">Скинути фільтри</button></div>
-</div>
-
-<div class="cpbox" id="cpbox" hidden><div class="sub">Скопіюй цей текст і встав у чат проєкту:</div><textarea id="cptxt" readonly></textarea></div>
-<div class="wrap">
-  <table>
-    <thead><tr id="head"></tr></thead>
-    <tbody id="body"></tbody>
-  </table>
-  <div id="mcards"></div>
-</div>
-</div>
-
+<main id="app"><div class="loading"><i></i><div>Завантажую машини…</div></div></main>
+<nav class="bnav" id="bnav"><button data-v="showroom"><i>◆</i>Вітрина</button><button data-v="table"><i>≡</i>Таблиця</button><button class="sw2" data-sw="1"><i>♥</i>Свайпи</button><button data-v="board"><i>▦</i>Дошка</button><button data-v="map"><i>◎</i>Карта</button></nav>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"><div class="dhead"><span id="dhk" class="muted"></span><button class="x" id="dX" aria-label="Закрити">×</button></div><div class="dbody" id="dbody"></div></aside>
+<div class="cmpbar" id="cmpbar"><span id="cmpn"></span><button class="go" id="cmpGo">Порівняти</button><button class="cl" id="cmpCl">Очистити</button></div>
+<div id="modal"></div><div id="lbx"></div><div id="swv"></div>
+<div class="toast" id="toast" role="status"></div>
+<canvas id="fx"></canvas>
 <script>
-let R=[];
-let SHOWSOLD=true;try{SHOWSOLD=localStorage.getItem('carsSold')!=='0';}catch(e){}
-let CAT='car';try{CAT=localStorage.getItem('carsCat')||'car';}catch(e){}
-const CATN={car:'🚗 Легкові (седани, хетчбеки, універсали)',suv:'🚙 Кросовери / позашляховики'};
-function renderCats(){$('cats').innerHTML=Object.keys(CATN).map(k=>`<button class="cat ${k===CAT?'on':''}" data-c="${k}">${CATN[k]} <span>${R.filter(r=>r.cat===k&&r.status!=='sold').length}</span></button>`).join('');document.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{CAT=b.dataset.c;try{localStorage.setItem('carsCat',CAT);}catch(e){}renderCats();render();});}
-
-function renderPot(){
-  const list=R.filter(r=>r.pot&&r.status!=='sold').sort((a,b)=>b.pot-a.pot||b.score-a.score);
-  $('potCards').innerHTML=list.map(r=>`<div class="pc" data-pu="${r.url}">
-    ${r.img?`<img class="pth" src="${IM(r,'240x0')}" data-lb="${r.url}" data-i="0" loading="lazy" referrerpolicy="no-referrer" alt="" onerror="this.remove()">`:''}
-    <div class="top"><span><a class="car" href="${r.url}" target="_blank" rel="noopener">${r.n}</a>${clr(r)}</span>
-      <span class="arrow"><span class="score" style="background:${color(r.score)}">${r.score.toFixed(1)}</span> → <span class="score" style="background:${color(r.pot)}">${r.pot.toFixed(1)}</span></span></div>
-    <div class="meta">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł · ${r.city} (~${r.dist} км)</div>
-    <div class="ask"><b>Уточнити:</b> ${r.ask}</div>
-    ${POPEN.has(r.url)?det(r):`<span class="more2">▼ натисни, щоб розгорнути: фото, плюси, мінуси</span>`}</div>`).join('');
-  document.querySelectorAll('.pc').forEach(c=>c.onclick=e=>{if(e.target.closest('a,[data-lb]'))return;const u=c.dataset.pu;POPEN.has(u)?POPEN.delete(u):POPEN.add(u);renderPot();});
-}
-
-const COLS=[
- {k:'rank',t:'#'},{k:'n',t:'Машина'},{k:'score',t:'Оцінка'},{k:'eng',t:'Мотор і коробка'},{k:'year',t:'Рік · пробіг'},
- {k:'price',t:'Ціна, zł'},{k:'fc',t:'Розхід'},{k:'sv',t:'Обслуг.'},{k:'dist',t:'Де'},{k:'seller',t:'Продавець'}
-];
-
+'use strict';
 const $=id=>document.getElementById(id);
-let sortK='score', sortDir=-1;
-const D={q:'',minScore:5,maxDist:650,maxPrice:45000,fuel:'',gb:'',seller:'',origin:'',brand:'',yFrom:'',yTo:''};
-
-function setUI(s){$('q').value=s.q;$('minScore').value=s.minScore;$('maxDist').value=s.maxDist;$('maxPrice').value=s.maxPrice;
- ['fuel','gb','seller','origin','brand','yFrom','yTo'].forEach(k=>$(k).value=s[k]||'');}
-function read(){return{q:$('q').value.trim().toLowerCase(),minScore:+$('minScore').value,maxDist:+$('maxDist').value,maxPrice:+$('maxPrice').value,
- fuel:$('fuel').value,gb:$('gb').value,seller:$('seller').value,origin:$('origin').value,brand:$('brand').value,yFrom:$('yFrom').value,yTo:$('yTo').value};}
-
-function color(s){return s>=9?'var(--good)':s>=8?'#3f8f5a':s>=7?'var(--mid)':'var(--bad)';}
-const fmt=n=>n.toLocaleString('uk-UA').replace(/,/g,' ');
-const pc=r=>r.pp&&r.pp!==r.price?`<span class="pch ${r.price<r.pp?'dn':'up'}" title="Було ${fmt(r.pp)} zł">${r.price<r.pp?'↓':'↑'} було ${fmt(r.pp)}</span>`:'';
-const clr=r=>r.color?`<span class="clr">${r.color}</span>`:'';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>n==null?'—':Number(n).toLocaleString('uk-UA').replace(/\s/g,' ');
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+const SHARE='https://hsscle.github.io/Cars/';
+let R=[];const BY={};
+const TODAY=Date.now();
+const idOf=u=>(u.match(/ID[0-9A-Za-z]+/)||[u])[0];
+const col=s=>s>=9?'var(--good)':s>=8?'var(--ok)':s>=7?'var(--mid)':'var(--bad)';
+const IM=(u,s)=>u?u+';s='+s:'';
+const GAL=r=>(r.imgs&&r.imgs.length)?r.imgs:(r.img?[r.img]:[]);
+const PH='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 10"><rect width="16" height="10" fill="#241f27"/></svg>');
+const img=(r,s,cls='')=>`<img ${cls?`class="${cls}"`:''} src="${r.img?IM(r.img,s):PH}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='${PH}'">`;
+const gbS=g=>/Класичн|^Автомат/.test(g)?'автомат':/CVT/.test(g)?'варіатор':'робот';
+const days=r=>r.added?Math.max(0,Math.floor((TODAY-Date.parse(r.added))/864e5)):null;
+const isNew=r=>r.added&&(TODAY-Date.parse(r.added))<3.5*864e5;
 const SVL=['Дешеве','Нормальне','Дороге','Дуже дороге'];
-const svt=r=>r.sv==null?'—':`<span class="sv sv${r.sv}">${SVL[r.sv]}</span>`;
-let FP={'Бензин':5.7,'Дизель':7.6,'Гібрид':5.7,'LPG':3.0};try{const x=JSON.parse(localStorage.getItem('carsFP')||'null');if(x)Object.assign(FP,x);FP['Гібрид']=FP['Бензин'];}catch(e){}
-function fuelBar(){$('fuelbar').innerHTML=`<span class="fbt">⛽ Ціни пального, zł/л:</span><label>Бензин <input id="fpB" type="number" step="0.01" min="0" value="${FP['Бензин']}"></label><label>Дизель <input id="fpD" type="number" step="0.01" min="0" value="${FP['Дизель']}"></label><label>Газ <input id="fpL" type="number" step="0.01" min="0" value="${FP['LPG']}"></label><button class="reset" id="fpGo">Застосувати</button>`;$('fpGo').onclick=()=>{const g=id=>{const v=parseFloat(String($(id).value).replace(',','.'));return v>0?v:null;};const b=g('fpB'),d=g('fpD'),l=g('fpL');if(b)FP['Бензин']=FP['Гібрид']=b;if(d)FP['Дизель']=d;if(l)FP['LPG']=l;try{localStorage.setItem('carsFP',JSON.stringify({'Бензин':FP['Бензин'],'Дизель':FP['Дизель'],'LPG':FP['LPG']}));}catch(e){}render();toast('Ціни застосовано до всіх машин');};}
-const fct=r=>{if(r.fc==null)return '—';const lpg=r.fuel==='Бензин+LPG';const zl=lpg?r.fc*1.2*FP['LPG']:r.fc*(FP[r.fuel]||FP['Бензин']);return `${r.fc.toFixed(1)} л${lpg?' (бенз.)':''}<span class="fcz" title="За цінами з рядка «Ціни пального»">≈${Math.round(zl)} zł/100 км${lpg?' на газу':''}</span>`;};
-const OPEN=new Set();const POPEN=new Set();
-const lst=a=>a&&a.length?'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>':'';
-function IM(r,s){return r.img?r.img+';s='+s:'';}
-function GAL(r){return (r.imgs&&r.imgs.length)?r.imgs:(r.img?[r.img]:[]);}
-function strip(r){const g=GAL(r);if(!g.length)return'';return `<div class="dimg">${g.map((u,i)=>`<img src="${u};s=320x0" data-lb="${r.url}" data-i="${i}" loading="lazy" referrerpolicy="no-referrer" alt="" onerror="this.remove()">`).join('')}</div>`;}
+const EQ={scr:['🖥','екран'],nav:['🧭','навігація'],cam:['📷','камера'],aa:['📱','Android Auto / CarPlay'],lth:['🪑','шкіра'],hs:['🔥','підігрів сидінь'],hw:['♨️','підігрів керма'],awd:['4×4','повний привід'],led:['💡','LED / ксенон'],acc:['🛣','адаптивний круїз'],pdc:['🅿️','датчики паркування']};
+const EQF=['scr','cam','nav','aa','lth','hs','awd','acc'];
+// ---- мої позначки: зберігаються в цьому браузері
+let MY=LS.get('carsMy',{})||{};let CMP=LS.get('carsCmp',[])||[];
+const my=u=>MY[u]||{};
+function setMy(u,k,v){const m=Object.assign({},MY[u]);if(v===''||v===false||v==null||(Array.isArray(v)&&!v.length))delete m[k];else m[k]=v;if(Object.keys(m).length)MY[u]=m;else delete MY[u];LS.set('carsMy',MY);}
+const STL=['','Написав','Дзвонив','Огляд записано','Дивився','Не підійшла'];
+const STI=['','✉️','📞','📅','👀','✖️'];
+const STAMP={1:['НАПИСАВ','#8fb3ff'],2:['ДЗВОНИВ','#8fb3ff'],3:['ОГЛЯД','#f0c879'],4:['ДИВИВСЯ','#5fd08a'],5:['НЕ ТЕ','#ff7a6b']};
+const isMine=r=>{const m=my(r.url);return !!(m.fav||m.st||m.note);};
+function badges(r,o={}){const m=my(r.url);const b=[];
+ if(r.status==='sold')b.push('<span class="bd sold">продано</span>');
+ if(isNew(r))b.push('<span class="bd new">нове</span>');
+ if(r.pp&&r.pp!==r.price)b.push(`<span class="bd ${r.price<r.pp?'dn':'up'}" title="Було ${fmt(r.pp)} zł">${r.price<r.pp?'↓':'↑'} ${fmt(Math.abs(r.price-r.pp))}</span>`);
+ if(m.st)b.push(`<span class="bd st st${m.st}">${STI[m.st]} ${STL[m.st]}</span>`);
+ else if(m.fav&&!o.nofav)b.push('<span class="bd fv">★ обране</span>');
+ return b.join('');}
+const eqi=r=>r.eq&&r.eq.length?`<span class="eqi" title="${r.eq.map(k=>EQ[k]?EQ[k][1]:'').join(', ')}">${r.eq.filter(k=>EQ[k]&&k!=='pdc'&&k!=='led').map(k=>EQ[k][0]).join('')}</span>`:'';
+const fuelZl=r=>{if(r.fc==null)return null;const lpg=/LPG|ГБО/.test(r.fuel);return lpg?r.fc*1.2*FP.LPG:r.fc*(FP[r.fuel]||FP['Бензин']);};
+let FP=Object.assign({'Бензин':5.7,'Дизель':7.6,'LPG':3.0},LS.get('carsFP',{}));FP['Гібрид']=FP['Бензин'];
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),3200);}
+function copyTxt(txt,msg){const ok=()=>toast(msg);const fb=()=>{modal(`<h3>Скопіюй текст</h3><div class="cpbox"><textarea readonly>${esc(txt)}</textarea></div>`);const ta=document.querySelector('#modal textarea');ta.select();};try{navigator.clipboard.writeText(txt).then(ok,fb);}catch(e){fb();}}
+
+// ================= ДАНІ =================
+function prep(){R.forEach(r=>{r.brand=r.n.split(' ')[0];r.id=idOf(r.url);r.cat=r.cat||'car';BY[r.id]=r;BY[r.url]=r;});
+ ['car','suv'].forEach(c=>R.filter(r=>r.status!=='sold'&&r.cat===c).sort((a,b)=>b.score-a.score).forEach((r,i)=>r.rank=i+1));
+ R.filter(r=>r.status==='sold').forEach(r=>r.rank=null);}
+const active=()=>R.filter(r=>r.status!=='sold');
+
+// ================= НАВІГАЦІЯ =================
+let VIEW='showroom';
+function go(v,push=true){if(!['showroom','table','board','map'].includes(v))v='showroom';VIEW=v;
+ document.querySelectorAll('[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===v));pillMove($('tabs'));
+ const a=$('app');a.innerHTML='';const d=document.createElement('div');d.className='view';a.appendChild(d);
+ ({showroom:vShow,table:vTable,board:vBoard,map:vMap})[v](d);
+ if(push){try{history.replaceState(null,'','#'+v);}catch(e){}}
+ window.scrollTo({top:0});}
+function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
+function counts(){const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
+
+// ================= ВІТРИНА =================
+let SH={i:0,list:[],t:null};
+function picks(){const a=active();const near=a.filter(r=>r.dist<=150&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,7);}
+function vShow(el){SH.list=picks();SH.i=Math.min(SH.i,SH.list.length-1);
+ const fresh=active().filter(isNew).sort((a,b)=>b.score-a.score);
+ const mine=active().filter(isMine).filter(r=>my(r.url).st!=5).sort((a,b)=>b.score-a.score);
+ const suvs=active().filter(r=>r.cat==='suv').sort((a,b)=>b.score-a.score).slice(0,8);
+ const far=active().filter(r=>r.dist>150).sort((a,b)=>b.score-a.score).slice(0,8);
+ el.innerHTML=`<section class="stage" id="stage"><div class="cone"></div><div class="bignum" id="bn"></div><div class="floor"></div><div class="flow" id="flow">${SH.list.map((r,i)=>`<div class="it" data-i="${i}"><div class="ph">${img(r,'960x0')}<div class="tag">${badges(r)}</div></div><div class="ref">${img(r,'480x0')}</div></div>`).join('')}</div>
+  <div class="sinfo" id="sinfo"></div><div class="sprice" id="sprice"></div>
+  <div class="sarr"><button class="cbtn" id="sPv" aria-label="Попередня">‹</button><button class="cbtn" id="sNx" aria-label="Наступна">›</button></div>
+  <div class="sdots" id="sdots">${SH.list.map((_,i)=>`<button data-i="${i}" aria-label="Машина ${i+1}"></button>`).join('')}</div></section>
+  ${mine.length?row('Мої машини',`Обране й ті, кому писав`,mine,'board'):''}
+  ${fresh.length?row('Нові в таблиці',`Додані за останні 3 дні`,fresh,'table:added'):''}
+  ${row('Найкращі кросовери','Будь-яка відстань',suvs,'table:suv')}
+  ${row('Варто поїхати далі','Сильні машини за 150+ км',far,'table')}
+  <div style="height:120px"></div>`;
+ el.querySelectorAll('.it').forEach(it=>it.onclick=()=>{const i=+it.dataset.i;if(i===SH.i)openCar(SH.list[i].id);else{SH.i=i;shShow();shAuto();}});
+ el.querySelectorAll('.sdots button').forEach(b=>b.onclick=()=>{SH.i=+b.dataset.i;shShow();shAuto();});
+ $('sPv').onclick=()=>{shStep(-1)};$('sNx').onclick=()=>{shStep(1)};
+ el.querySelectorAll('.rowh .more').forEach(b=>b.onclick=()=>{const [v,x]=b.dataset.go.split(':');if(x==='suv'){T.cat='suv';}if(x==='added'){T.sort='added';T.dir=-1;}go(v);});
+ el.querySelectorAll('.mini').forEach(m=>m.onclick=()=>openCar(m.dataset.id));
+ // свайп каруселі
+ let x0=null;const st=$('stage');st.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});st.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)shStep(dx<0?1:-1);x0=null;});
+ shShow();shAuto();}
+function row(t,s,list,goto){return `<section class="rowsec"><div class="rowh"><h2 class="h">${t}</h2><span class="sub">${s}</span><button class="more" data-go="${goto}">Усі →</button></div><div class="hscroll">${list.map(mini).join('')}</div></section>`;}
+function mini(r){return `<div class="mini" data-id="${r.id}"><div class="im">${img(r,'480x0')}<div class="badges">${badges(r)}</div></div><div class="t"><div><div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div><div class="m">${esc(r.city)}, ${r.dist} км ${eqi(r)}</div></div><span class="s" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div></div>`;}
+function shStep(d){if(!SH.list.length)return;SH.i=(SH.i+d+SH.list.length)%SH.list.length;shShow();shAuto();}
+function shAuto(){clearInterval(SH.t);SH.t=setInterval(()=>{if(VIEW!=='showroom'||document.hidden||$('drawer').classList.contains('on'))return;shStep(1);},7000);}
+function shShow(){const L=SH.list;if(!L.length){$('sinfo').innerHTML='<h1>Поки порожньо</h1><div class="m">Поруч немає активних машин.</div>';return;}
+ const w=innerWidth<860?190:360;
+ document.querySelectorAll('.it').forEach((el,i)=>{const d=i-SH.i,a=Math.abs(d);el.classList.toggle('cur',d===0);el.style.transform=`translateX(${d*w}px) translateZ(${-a*260}px) rotateY(${-d*36}deg)`;el.style.opacity=a>2?0:1-a*.3;el.style.filter=`brightness(${1-a*.4})`;el.style.zIndex=10-a;el.style.pointerEvents=a>2?'none':'';});
+ document.querySelectorAll('#sdots button').forEach((b,i)=>b.classList.toggle('on',i===SH.i));
+ const r=L[SH.i];const bn=$('bn');bn.textContent=r.score.toFixed(1);bn.classList.remove('anim');void bn.offsetWidth;bn.classList.add('anim');
+ const m=my(r.url);
+ $('sinfo').innerHTML=`<div class="k">№${SH.i+1} поруч · ${esc(r.city)}, ${r.dist} км від дому</div><h1>${esc(r.n)}</h1><div class="m">${r.year} · ${fmt(r.km)} км · ${esc(r.eng)} · ${gbS(r.gb)}</div><div class="acts"><button class="btn gold" data-open="${r.id}">Детальніше</button><button class="btn ${m.fav?'on':''}" data-fav="${r.url}">${m.fav?'★ В обраному':'☆ В обране'}</button><a class="btn" href="${r.url}" target="_blank" rel="noopener">OTOMOTO ↗</a></div>`;
+ $('sprice').innerHTML=`<b>${fmt(r.price)} zł</b><span>оцінка ${r.score.toFixed(1)} з 10</span>`;}
+
+// ================= ТАБЛИЦЯ =================
+const TD={q:'',minScore:5,maxDist:650,maxPrice:45000,fuel:'',gb:'',seller:'',origin:'',brand:'',yFrom:'',yTo:''};
+let T=Object.assign({cat:LS.get('carsCat','car'),sort:'score',dir:-1,open:false,sold:LS.get('carsSold',true)!==false,onlyMy:!!LS.get('carsOnlyMy',false),eq:LS.get('carsEq',[])||[]},{f:Object.assign({},TD,LS.get('carsF',{})||{})});
+if(!['car','suv','pot'].includes(T.cat))T.cat='car';
+function nFilters(){const f=T.f;let n=0;for(const k in TD)if(k!=='q'&&f[k]!=TD[k])n++;return n+T.eq.length+(T.onlyMy?1:0);}
+function filtered(){const f=T.f,q=(f.q||'').toLowerCase();
+ return R.filter(r=>(T.cat==='pot'?(r.pot&&r.status!=='sold'):r.cat===T.cat)&&(T.sold||r.status!=='sold')&&
+  r.score>=f.minScore-1e-9&&(f.maxDist>=650||r.dist<=f.maxDist)&&(f.maxPrice>=45000||r.price<=f.maxPrice)&&
+  (!f.fuel||r.fuel===f.fuel)&&(!f.gb||r.gb===f.gb)&&(!f.seller||r.seller===f.seller)&&(!f.brand||r.brand===f.brand)&&(!f.yFrom||r.year>=+f.yFrom)&&(!f.yTo||r.year<=+f.yTo)&&
+  (!f.origin||(f.origin==='pl'&&/Польщ|Польськ/.test(r.origin))||(f.origin==='imp'&&!/Польщ|Польськ/.test(r.origin))||(f.origin==='noam'&&!/США|Канад/.test(r.origin)))&&
+  (!q||(r.n+' '+r.city+' '+r.eng+' '+(r.color||'')+' '+(my(r.url).note||'')).toLowerCase().includes(q))&&
+  (!T.onlyMy||isMine(r))&&(!T.eq.length||(r.eq&&T.eq.every(k=>r.eq.includes(k)))));}
+function sorted(rows){const k=T.sort,d=T.dir;return rows.sort((a,b)=>{
+ if(k==='added'){return (b.added||'').localeCompare(a.added||'')||b.score-a.score;}
+ if(T.cat==='pot'&&k==='score')return b.pot-a.pot||b.score-a.score;
+ if(k==='fc'){const x=fuelZl(a),y=fuelZl(b);return ((x??99)-(y??99))*d;}
+ const x=a[k],y=b[k];if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;
+ return (typeof x==='number'?x-y:String(x).localeCompare(String(y),'uk'))*d||b.score-a.score;});}
+function opts(vals,all,cur){return `<option value="">${all}</option>`+vals.map(v=>`<option ${String(v)===String(cur)?'selected':''}>${esc(v)}</option>`).join('');}
+function vTable(el){const c=k=>R.filter(r=>r.cat===k&&r.status!=='sold').length;
+ el.innerHTML=`<section class="tv"><div class="tvh"><div><h2 class="h">Усі машини</h2><div class="sub" style="margin-top:6px">Оцінка 10 — найкраще, що реально купити за ~45 тис. Оцінюється лише машина: надійність, стан, історія.</div></div></div>
+ <div class="toolbar"><div class="seg" id="catSeg"><span class="pill"></span><button data-c="car">Легкові<span>${c('car')}</span></button><button data-c="suv">Кросовери<span>${c('suv')}</span></button><button data-c="pot">Потенційно хороші<span>${R.filter(r=>r.pot&&r.status!=='sold').length}</span></button></div>
+ <label class="search"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="q" placeholder="Модель, місто, колір, моя нотатка" value="${esc(T.f.q)}" aria-label="Пошук"></label>
+ <select class="sel" id="sortSel" aria-label="Сортування"><option value="score">За оцінкою</option><option value="added">Спершу нові</option><option value="price">Спершу дешевші</option><option value="dist">Спершу ближчі</option><option value="year">Спершу новіші</option><option value="km">Менший пробіг</option></select>
+ <button class="btn fbtn" id="fTog">Фільтри${nFilters()?`<span class="n">${nFilters()}</span>`:''}</button>
+ <label class="sw"><input type="checkbox" id="onlyMy" ${T.onlyMy?'checked':''}><span class="trk"></span>Тільки мої</label>
+ <span class="count" id="count"></span></div>
+ <div id="fp"></div><div id="tbody"></div></section>`;
+ const seg=$('catSeg');seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.c===T.cat);b.onclick=()=>{T.cat=b.dataset.c;LS.set('carsCat',T.cat);seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pillMove(seg);tRender();};});
+ requestAnimationFrame(()=>pillMove(seg));
+ $('q').oninput=e=>{T.f.q=e.target.value;saveF();tRender();};
+ const ss=$('sortSel');ss.value=['score','added','price','dist','year','km'].includes(T.sort)?T.sort:'score';ss.onchange=()=>{T.sort=ss.value;T.dir=['score','year'].includes(T.sort)?-1:1;tRender();};
+ $('fTog').onclick=()=>{T.open=!T.open;fPanel();};
+ $('onlyMy').onchange=e=>{T.onlyMy=e.target.checked;LS.set('carsOnlyMy',T.onlyMy);tRender();};
+ fPanel();tRender();}
+function saveF(){LS.set('carsF',T.f);}
+function fPanel(){const box=$('fp');if(!box)return;if(!T.open){box.innerHTML='';return;}const f=T.f;const ys=[...new Set(R.map(r=>r.year))].sort();
+ box.innerHTML=`<div class="fpanel">
+ <div><label class="l">Мін. оцінка <b id="vS">${(+f.minScore).toFixed(1)}</b></label><input type="range" id="minScore" min="5" max="10" step="0.1" value="${f.minScore}"></div>
+ <div><label class="l">Макс. відстань <b id="vD">${f.maxDist>=650?'будь-яка':f.maxDist+' км'}</b></label><input type="range" id="maxDist" min="10" max="650" step="10" value="${f.maxDist}"></div>
+ <div><label class="l">Макс. ціна <b id="vP">${f.maxPrice>=45000?'будь-яка':fmt(f.maxPrice)+' zł'}</b></label><input type="range" id="maxPrice" min="29000" max="45000" step="500" value="${f.maxPrice}"></div>
+ <div><label class="l">Пальне</label><select id="fuel">${opts([...new Set(R.map(r=>r.fuel))],'Будь-яке',f.fuel)}</select></div>
+ <div><label class="l">Коробка</label><select id="gb">${opts([...new Set(R.map(r=>r.gb))],'Будь-яка',f.gb)}</select></div>
+ <div><label class="l">Марка</label><select id="brand">${opts([...new Set(R.map(r=>r.brand))].sort(),'Усі марки',f.brand)}</select></div>
+ <div><label class="l">Походження</label><select id="origin"><option value="">Будь-яке</option><option value="pl">Тільки Польща</option><option value="imp">Тільки пригнані</option><option value="noam">Без США / Канади</option></select></div>
+ <div><label class="l">Продавець</label><select id="seller">${opts([...new Set(R.map(r=>r.seller))].sort(),'Будь-який',f.seller)}</select></div>
+ <div><label class="l">Рік від</label><select id="yFrom">${opts(ys,'Будь-який',f.yFrom)}</select></div>
+ <div><label class="l">Рік до</label><select id="yTo">${opts(ys,'Будь-який',f.yTo)}</select></div>
+ <div class="full"><span class="muted" style="font-size:13px;margin-right:4px">Обов'язково є:</span>${EQF.map(k=>`<button class="chip ${T.eq.includes(k)?'on':''}" data-eq="${k}">${EQ[k][0]} ${EQ[k][1]}</button>`).join('')}</div>
+ <div class="full" style="justify-content:space-between"><label class="sw"><input type="checkbox" id="showSold" ${T.sold?'checked':''}><span class="trk"></span>Показувати продані</label>
+ <div class="fuelp">Пальне, zł/л: <label>бенз. <input type="number" step="0.01" id="fpB" value="${FP['Бензин']}"></label><label>диз. <input type="number" step="0.01" id="fpD" value="${FP['Дизель']}"></label><label>газ <input type="number" step="0.01" id="fpL" value="${FP.LPG}"></label></div>
+ <div style="display:flex;gap:8px"><button class="btn" id="chk">Перевірити, що продано</button><button class="btn" id="rst">Скинути фільтри</button></div></div></div>`;
+ $('origin').value=f.origin||'';
+ const upd=()=>{['minScore','maxDist','maxPrice'].forEach(k=>f[k]=+$(k).value);['fuel','gb','brand','origin','seller','yFrom','yTo'].forEach(k=>f[k]=$(k).value);
+  $('vS').textContent=(+f.minScore).toFixed(1);$('vD').textContent=f.maxDist>=650?'будь-яка':f.maxDist+' км';$('vP').textContent=f.maxPrice>=45000?'будь-яка':fmt(f.maxPrice)+' zł';saveF();tRender();fCount();};
+ box.querySelectorAll('input[type=range],select').forEach(i=>i.addEventListener('input',upd));
+ box.querySelectorAll('[data-eq]').forEach(b=>b.onclick=()=>{const k=b.dataset.eq;T.eq=T.eq.includes(k)?T.eq.filter(x=>x!==k):T.eq.concat(k);LS.set('carsEq',T.eq);b.classList.toggle('on');tRender();fCount();});
+ $('showSold').onchange=e=>{T.sold=e.target.checked;LS.set('carsSold',T.sold);tRender();};
+ ['fpB','fpD','fpL'].forEach(id=>$(id).onchange=()=>{const g=id=>{const v=parseFloat(String($(id).value).replace(',','.'));return v>0?v:null;};if(g('fpB'))FP['Бензин']=FP['Гібрид']=g('fpB');if(g('fpD'))FP['Дизель']=g('fpD');if(g('fpL'))FP.LPG=g('fpL');LS.set('carsFP',{'Бензин':FP['Бензин'],'Дизель':FP['Дизель'],'LPG':FP.LPG});tRender();toast('Ціни пального застосовано');});
+ $('rst').onclick=()=>{T.f=Object.assign({},TD);T.eq=[];LS.set('carsEq',[]);saveF();$('q').value='';fPanel();tRender();fCount();};
+ $('chk').onclick=()=>{const l=active().map(r=>r.url);copyTxt('Перевір статус оголошень (активне / продано / видалене):\n'+l.join('\n'),`Скопійовано ${l.length} посилань — встав у чат проєкту`);};}
+function fCount(){const b=$('fTog');if(b)b.innerHTML='Фільтри'+(nFilters()?`<span class="n">${nFilters()}</span>`:'');}
+const COLS=[['rank','#'],['n','Машина'],['score','Оцінка'],['eng','Мотор і коробка'],['year','Рік · пробіг'],['price','Ціна, zł'],['fc','Розхід'],['sv','Обслуг.'],['dist','Де'],['','']];
+function tRender(){const box=$('tbody');if(!box)return;const rows=sorted(filtered());
+ const inC=R.filter(r=>T.cat==='pot'?r.pot:r.cat===T.cat),ns=inC.filter(r=>r.status==='sold').length;
+ $('count').textContent=`Показано ${rows.length} з ${inC.length}`+(ns?` · продано: ${ns}`:'');
+ if(!rows.length){box.innerHTML=`<div class="empty"><b>Нічого не знайдено</b>Послаб фільтри або скинь їх.<div style="margin-top:14px"><button class="btn" id="rst2">Скинути фільтри</button></div></div>`;$('rst2').onclick=()=>{T.f=Object.assign({},TD);T.eq=[];T.onlyMy=false;LS.set('carsEq',[]);LS.set('carsOnlyMy',false);saveF();go('table',false);};return;}
+ if(T.cat==='pot'){box.innerHTML=`<div class="pgrid">${rows.map((r,i)=>`<div class="pc" data-id="${r.id}" style="animation-delay:${Math.min(i,12)*.03}s"><div class="h">${img(r,'320x0')}<div><div class="n">${esc(r.n)}</div><div class="muted" style="font-size:13px">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł · ${esc(r.city)}, ${r.dist} км</div><div class="arrow"><span class="sc" style="color:${col(r.score)}">${r.score.toFixed(1)}</span><span class="muted">→ може бути</span><span class="sc" style="color:${col(r.pot)}">${r.pot.toFixed(1)}</span></div></div></div><div class="ask"><b>Уточнити:</b> ${r.ask||''}</div></div>`).join('')}</div>`;
+  box.querySelectorAll('.pc').forEach(p=>p.onclick=()=>openCar(p.dataset.id));return;}
+ const cur=DR&&DR.id;
+ box.innerHTML=`<table class="tbl"><thead><tr>${COLS.map(([k,t])=>`<th class="c-${k}" ${k?`data-k="${k}"`:''}>${t}${T.sort===k?`<span class="ar">${T.dir>0?'▲':'▼'}</span>`:''}</th>`).join('')}</tr></thead><tbody>${rows.map((r,i)=>{const m=my(r.url),z=fuelZl(r);return `<tr class="${r.status==='sold'?'sold':''} ${m.st==5?'nope':''} ${cur===r.id?'act':''}" data-id="${r.id}" style="animation-delay:${Math.min(i,14)*.025}s">
+ <td class="rk">${r.rank??'—'}</td>
+ <td><div class="carcell">${img(r,'240x0','th')}<div><div class="n"><a href="${r.url}" target="_blank" rel="noopener">${esc(r.n)}</a></div><span class="s2">${esc(r.color||'')} ${eqi(r)}</span><div class="bds">${badges(r)}</div></div></div></td>
+ <td><div class="scb"><span class="sc" style="color:${col(r.score)}">${r.score.toFixed(1)}</span><span class="bar"><i style="width:${Math.max(4,(r.score-5)*20)}%;background:${col(r.score)}"></i></span></div></td>
+ <td>${esc(r.eng)}<span class="s2">${esc(r.gb)}</span></td>
+ <td class="num">${r.year}<span class="s2">${fmt(r.km)} км</span></td>
+ <td><span class="pr">${fmt(r.price)}</span>${r.pp&&r.pp!==r.price?`<span class="s2">було ${fmt(r.pp)}</span>`:''}</td>
+ <td class="c-fc num">${r.fc!=null?r.fc.toFixed(1)+' л':'—'}<span class="s2">${z!=null?'≈'+Math.round(z)+' zł/100 км':''}</span></td>
+ <td class="c-sv">${r.sv!=null?`<span class="svb sv${r.sv}">${SVL[r.sv]}</span>`:'—'}</td>
+ <td>${esc(r.city)}<span class="s2">~${r.dist} км</span></td>
+ <td class="r" style="white-space:nowrap"><button class="ib ${m.fav?'on':''}" data-fav="${r.url}" title="В обране" aria-label="В обране">${m.fav?'★':'☆'}</button><button class="ib cmp ${CMP.includes(r.url)?'on':''}" data-cmp="${r.url}" title="Порівняти" aria-label="Порівняти">⚖</button></td></tr>`;}).join('')}</tbody></table>
+ <div class="mlist">${rows.map((r,i)=>{const m=my(r.url);return `<div class="mc ${r.status==='sold'?'sold':''} ${m.st==5?'nope':''}" data-id="${r.id}" style="animation-delay:${Math.min(i,8)*.04}s"><div class="im">${img(r,'720x0')}<div class="bds">${badges(r)}</div><span class="scp" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div><div class="b"><div class="t"><span class="n">${r.rank?`<span class="muted">#${r.rank}</span> `:''}${esc(r.n)}</span><button class="ib ${m.fav?'on':''}" data-fav="${r.url}" aria-label="В обране">${m.fav?'★':'☆'}</button><button class="ib cmp ${CMP.includes(r.url)?'on':''}" data-cmp="${r.url}" aria-label="Порівняти">⚖</button></div><div class="muted" style="font-size:13px">${esc(r.color||'')} ${eqi(r)}</div><div class="g"><div><span>Ціна</span><b>${fmt(r.price)} zł</b></div><div><span>Рік · пробіг</span><b>${r.year} · ${fmt(r.km)} км</b></div><div><span>Мотор</span><b>${esc(r.eng)}</b></div><div><span>Коробка</span><b>${esc(r.gb)}</b></div><div><span>Де</span><b>${esc(r.city)} · ~${r.dist} км</b></div><div><span>Розхід</span><b>${r.fc!=null?r.fc.toFixed(1)+' л':'—'}</b></div></div></div></div>`;}).join('')}</div>`;
+ box.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(T.sort===k)T.dir*=-1;else{T.sort=k;T.dir=['score','year'].includes(k)?-1:1;}const ss=$('sortSel');if(ss&&[...ss.options].some(o=>o.value===k))ss.value=k;tRender();});
+ box.querySelectorAll('tr[data-id],.mc').forEach(t=>t.onclick=e=>{if(e.target.closest('a,button'))return;openCar(t.dataset.id);});}
+
+// ================= КАРТКА МАШИНИ (шухляда) =================
+let DR=null;
+function ckList(r){const L=[];const g=r.gb||'',e=r.eng||'',o=r.origin||'';
+ L.push('VIN однаковий у документах, на кузові й під лобовим склом');
+ L.push('Двигун холодний до приїзду: завести при мені');
+ L.push('Товщиномір по всіх деталях (80–160 мкм — заводська фарба)');
+ L.push('Зазори між деталями рівні, фари без запотівання');
+ L.push('Подивитись знизу: пороги, підрамник, течі оливи');
+ if(/Класичн|^Автомат/.test(g))L.push('Автомат: D і R вмикаються м’яко, перемикання без поштовхів і пробуксовки');
+ else if(/CVT/.test(g))L.push('Варіатор: розгін рівний, без гулу й ривків');
+ else L.push('Робот: рушання з місця плавне, у пробці 1↔2 без смикання й стуку');
+ if(r.fuel==='Дизель')L.push('Дизель: легкий холодний запуск, без сизого диму, рівень оливи не вище max');
+ if(/LPG|ГБО/.test(r.fuel))L.push('ГБО: документи й дата балона, на газ переходить плавно');
+ if(r.fuel==='Гібрид')L.push('Гібрид: діагностика батареї, режим EV вмикається');
+ if(/GDI|TSI|TFSI|EcoBoost/i.test(e))L.push('Пряме впорскування: спитати, чи їсть оливу, глянути щуп');
+ if(/Mazda/.test(r.n))L.push('Mazda: задні арки, пороги й низ дверей на іржу');
+ if(r.eq&&r.eq.includes('awd'))L.push('4×4: розворот з повним кермом без хрусту й підклинювання');
+ if(/США|Канад/.test(o))L.push('Авто з Америки: іржа на кріпленнях під панеллю, бруд під килимами (затоплення)');
+ L.push('Шини однакові, знос рівний (інакше — геометрія)');
+ L.push('Кондиціонер, вікна, магнітола, усі кнопки працюють');
+ L.push('Тест-драйв трасою 100–120 км/год: без вібрацій, машина тримає пряму');
+ L.push('Гальмування без биття в кермі');
+ L.push('Пробіг у CEPiK (historiapojazdu.gov.pl), сервісна книжка або рахунки');
+ return L;}
+function plq(r){if(r.askpl&&r.askpl.length)return r.askpl;const q=[],o=r.origin||'';
+ q.push('Czy auto jest nadal dostępne?');
+ if(!/Польщ|Польськ/.test(o))q.push('Z jakiego kraju auto zostało sprowadzone? Czy to nie jest auto z USA/Kanady lub z aukcji?');
+ q.push('Proszę o numer VIN — chcę sprawdzić historię.');
+ q.push('Ilu było właścicieli i od kiedy Pan/Pani ma ten samochód?');
+ q.push('Czy jest książka serwisowa lub faktury z serwisu?');
+ q.push('Czy auto było kiedykolwiek uszkodzone lub malowane? Czy był wymieniany jakiś element?');
+ if(/DCT|DSG|PowerShift|EDC/i.test(r.gb))q.push('Czy skrzynia była serwisowana (wymiana oleju, sprzęgło)? Czy nie szarpie przy ruszaniu?');
+ else q.push('Czy był wymieniany olej w skrzyni automatycznej?');
+ if(r.fuel==='Дизель')q.push('Czy DPF i wtryskiwacze były wymieniane lub naprawiane? Kiedy był wymieniany rozrząd?');
+ if(/GDI|TSI|TFSI|EcoBoost/i.test(r.eng))q.push('Czy silnik nie bierze oleju między wymianami?');
+ if(/LPG|ГБО/.test(r.fuel))q.push('Kiedy montowana instalacja LPG i czy jest homologacja?');
+ q.push('Czy przebieg jest udokumentowany (wydruk z serwisu, CEPiK)?');
+ q.push('Czy mogę przyjechać z mechanikiem na oględziny / podjechać na stację kontroli pojazdów?');
+ q.push('Jaka jest ostateczna cena? Czy jest możliwość negocjacji?');return q;}
+const plText=r=>`Dzień dobry, piszę w sprawie ogłoszenia: ${r.n} ${r.year}, ${fmt(r.price)} zł (${r.url}).\nMam kilka pytań:\n`+plq(r).map((x,i)=>`${i+1}. ${x}`).join('\n')+'\nZ góry dziękuję za odpowiedź!';
+function fanHTML(r){const g=GAL(r).slice(0,6);if(!g.length)return '';const n=g.length;
+ return `<div class="fan" id="fan">${g.map((u,i)=>{const k=i-(n-1)/2;const sp=innerWidth<560?62:96;return `<div class="fi" data-i="${i}" style="z-index:${n-i};--r:${(i?(i%2?1:-1)*(3+i*1.5):0)}deg;--x:${i*4}px;--y:${i*3}px;--ro:${k*4}deg;--xo:${k*sp}px;--yo:${Math.abs(k)*10}px">${`<img src="${IM(u,'640x0')}" alt="" referrerpolicy="no-referrer" onerror="this.src='${PH}'">`}</div>`;}).join('')}${stampHTML(r)}<span class="hint">Натисни, щоб розгорнути фото${n>1?` (${n})`:''}</span></div>`;}
+function stampHTML(r,anim){const s=my(r.url).st;if(!s)return r.status==='sold'?'<span class="stamp" style="color:#ff5a6e">ПРОДАНО</span>':'';const [t,c]=STAMP[s];return `<span class="stamp ${anim?'in':''}" id="stamp" style="color:${c}">${t}</span>`;}
+function routeSVG(d){const w=86,h=46;return `<svg width="${w}" height="${h}" viewBox="0 0 86 46"><path d="M8 38 C 26 38, 24 10, 44 14 S 66 34, 78 8" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="6" stroke-linecap="round"/><path d="M8 38 C 26 38, 24 10, 44 14 S 66 34, 78 8" fill="none" stroke="#f0c879" stroke-width="2" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" from="0" to="-18" dur="1s" repeatCount="indefinite"/></path><circle cx="8" cy="38" r="5" fill="#8fb3ff"/><circle cx="78" cy="8" r="5" fill="#f0c879"/></svg>`;}
+function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url);const d=days(r);const ck=m.ck||[];const L=ckList(r);
+ $('dhk').textContent=`${r.cat==='suv'?'Кросовер':'Легкова'}${r.rank?` · №${r.rank} у рейтингу`:''}${d!=null?` · у таблиці ${d===0?'з сьогодні':d+' дн.'}`:''}`;
+ $('dbody').innerHTML=`${fanHTML(r)}
+ <div><div class="dtitle"><h3>${esc(r.n)}</h3><span class="big" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div>
+ <div class="dmeta">${esc(r.eng)} · ${esc(r.gb)} · ${esc(r.fuel)}${r.color?` · ${esc(r.color)}`:''}</div><div style="display:flex;gap:6px;flex-wrap:wrap">${badges(r,{nofav:1})}${r.pot?`<span class="bd st3">може бути ${r.pot.toFixed(1)}</span>`:''}</div></div>
+ <div class="facts"><div><span>Ціна</span><b>${fmt(r.price)} zł</b>${r.pp&&r.pp!==r.price?`<span>було ${fmt(r.pp)}</span>`:''}</div><div><span>Рік</span><b>${r.year}</b></div><div><span>Пробіг</span><b>${fmt(r.km)} км</b></div><div><span>Розхід</span><b>${r.fc!=null?r.fc.toFixed(1)+' л':'—'}</b>${fuelZl(r)!=null?`<span>≈${Math.round(fuelZl(r))} zł / 100 км</span>`:''}</div><div><span>Обслуговування</span><b>${r.sv!=null?SVL[r.sv]:'—'}</b></div><div><span>Походження</span><b>${esc(r.origin)}</b></div></div>
+ <div class="dacts"><a class="btn gold" href="${r.url}" target="_blank" rel="noopener">Оголошення на OTOMOTO ↗</a><button class="btn fav ${m.fav?'on':''}" id="dFav"><span class="film"></span><span class="lbl">${m.fav?'★ В обраному':'☆ В обране'}</span></button><button class="btn ${CMP.includes(r.url)?'on':''}" data-cmp="${r.url}" id="dCmp">⚖ ${CMP.includes(r.url)?'У порівнянні':'Порівняти'}</button><button class="btn" id="dPl">🇵🇱 Питання продавцю</button><button class="btn" id="dSh">🔗 Посилання</button></div>
+ <div class="sect"><h4>Мій статус</h4><div class="stsel" id="dSt">${STL.map((t,i)=>`<button data-s="${i}" class="${(+m.st||0)===i?'on':''}">${i?STI[i]+' '+t:'Без статусу'}</button>`).join('')}</div><textarea class="note" id="dNote" placeholder="Моя нотатка: що сказав продавець, що побачив на огляді…">${esc(m.note||'')}</textarea></div>
+ ${r.sum?`<div class="sect"><h4>Підсумок</h4><div class="sumbox">${r.sum}</div></div>`:''}
+ ${r.pros&&r.pros.length?`<div class="sect pros"><h4 style="color:var(--good)">Плюси</h4><ul>${r.pros.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
+ ${r.cons&&r.cons.length?`<div class="sect cons"><h4 style="color:var(--bad)">Мінуси</h4><ul>${r.cons.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
+ ${r.ask?`<div class="sect"><h4>Що уточнити</h4><div style="line-height:1.55">${r.ask}</div></div>`:''}
+ ${r.eq?`<div class="sect"><h4>Комплектація <span class="c">за оголошенням</span></h4><div class="eqc">${Object.keys(EQ).map(k=>`<span class="${r.eq.includes(k)?'':'no'}">${EQ[k][0]} ${EQ[k][1]}</span>`).join('')}</div></div>`:''}
+ <div class="sect"><h4>Де</h4><div class="route">${routeSVG(r.dist)}<div class="t"><b>${esc(r.city)}</b><span class="muted">~${r.dist} км від Rudy Śląskiej · ${esc(r.seller)}</span></div><button class="btn" id="dMap">На карті</button></div></div>
+ <div class="sect"><h4>Чекліст огляду <span class="c" id="ckN">${ck.length} з ${L.length}</span></h4><ul class="ck" id="dCk">${L.map((t,i)=>`<li class="${ck.includes(i)?'on':''}" data-i="${i}"><span class="bx"></span><span>${t}</span></li>`).join('')}</ul></div>
+ ${r.note?`<div class="sect"><h4>Коротко</h4><div class="muted" style="line-height:1.55">${r.status==='sold'?'<b style="color:var(--bad)">Продано або знято.</b> ':''}${r.note}</div></div>`:''}`;
+ $('drawer').classList.add('on');$('scrim').classList.add('on');$('drawer').setAttribute('aria-hidden','false');$('dbody').scrollTop=0;
+ const fan=$('fan');if(fan)fan.onclick=e=>{const fi=e.target.closest('.fi');if(fan.classList.contains('open')&&fi){lbOpen(r,+fi.dataset.i);return;}fan.classList.toggle('open');};
+ $('dFav').onclick=()=>{const b=$('dFav');const on=!my(r.url).fav;setMy(r.url,'fav',on);if(on){b.classList.add('peel');setTimeout(()=>{b.classList.add('on');b.querySelector('.lbl').textContent='★ В обраному';},380);}else{b.classList.remove('on','peel');b.querySelector('.lbl').textContent='☆ В обране';}toast(on?'★ Додано в обране':'Прибрано з обраного');refresh();};
+ $('dSt').querySelectorAll('button').forEach(b=>b.onclick=()=>{const s=+b.dataset.s;setMy(r.url,'st',s||'');$('dSt').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  const old=$('stamp');if(old)old.remove();if(s&&fan){fan.insertAdjacentHTML('beforeend',stampHTML(r,true));}
+  if(s===3)celebrate('Огляд записано!',r.n);else if(s)toast(STI[s]+' '+STL[s]);refresh();});
+ $('dNote').oninput=e=>{setMy(r.url,'note',e.target.value.trim()?e.target.value:'');};
+ $('dNote').onchange=()=>refresh();
+ $('dPl').onclick=()=>copyTxt(plText(r),'Питання скопійовано — встав у чат OTOMOTO');
+ $('dSh').onclick=()=>copyTxt(SHARE+'#car='+r.id,'Посилання на цю машину скопійовано');
+ $('dMap').onclick=()=>{closeCar();MAPFOCUS=r.id;go('map');};
+ $('dCk').querySelectorAll('li').forEach(li=>li.onclick=()=>{const i=+li.dataset.i;let c=(my(r.url).ck||[]).slice();c=c.includes(i)?c.filter(x=>x!==i):c.concat(i);setMy(r.url,'ck',c);li.classList.toggle('on');$('ckN').textContent=`${c.length} з ${L.length}`;if(c.length===L.length)celebrate('Огляд пройдено!','Усі пункти перевірено');});
+ if(push){try{history.replaceState(null,'','#car='+r.id);}catch(e){}}
+ document.querySelectorAll('tr.act').forEach(t=>t.classList.remove('act'));document.querySelectorAll(`tr[data-id="${r.id}"]`).forEach(t=>t.classList.add('act'));}
+function closeCar(){$('drawer').classList.remove('on');$('scrim').classList.remove('on');$('drawer').setAttribute('aria-hidden','true');DR=null;try{history.replaceState(null,'','#'+VIEW);}catch(e){}document.querySelectorAll('tr.act').forEach(t=>t.classList.remove('act'));}
+function refresh(){counts();cmpBar();if(VIEW==='table')tRender();else if(VIEW==='board')bRender();else if(VIEW==='showroom'){document.querySelectorAll('.it .tag').forEach((t,i)=>{const r=SH.list[i];if(r)t.innerHTML=badges(r);});shShow();}}
+
+// ================= ДОШКА =================
+const BCOLS=[['fav','★ Обране','#f0c879'],['1','✉️ Написав / дзвонив','#8fb3ff'],['3','📅 Огляд записано','#f0c879'],['4','👀 Дивився','#5fd08a'],['5','✖️ Не підійшла','#ff7a6b']];
+function colOf(r){const m=my(r.url);if(m.st==1||m.st==2)return '1';if(m.st)return String(m.st);if(m.fav||m.note)return 'fav';return null;}
+function vBoard(el){el.innerHTML=`<section class="bv"><h2 class="h">Дошка покупки</h2><div class="sub" style="margin-top:6px">Перетягуй машини між колонками. Нові сюди потрапляють через ☆ в таблиці або свайпи.</div><div class="cols" id="cols"></div></section>`;bRender();}
+function bRender(){const box=$('cols');if(!box)return;const mine=R.filter(r=>colOf(r));
+ box.innerHTML=BCOLS.map(([k,t,c])=>{const L=mine.filter(r=>colOf(r)===k).sort((a,b)=>b.score-a.score);return `<div class="col" data-col="${k}"><h3><i style="background:${c};box-shadow:0 0 12px ${c}"></i>${t}<em>${L.length}</em></h3>${L.map(r=>{const m=my(r.url);return `<div class="bc" data-id="${r.id}">${img(r,'480x0')}<div class="t"><div><div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.price)} zł · ${esc(r.city)}</div></div><span class="s" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div>${m.st==2?'<div class="nt">📞 Дзвонив</div>':''}${m.note?`<div class="nt">${esc(m.note)}</div>`:''}</div>`;}).join('')||`<div class="cdrop">${k==='fav'?'Натисни ☆ біля машини або відкрий свайпи':'Перетягни сюди картку'}</div>`}</div>`;}).join('');
+ box.querySelectorAll('.bc').forEach(dragInit);}
+function dragInit(c){let sx,sy,dg=null,moved=false;
+ c.addEventListener('pointerdown',e=>{if(e.button)return;sx=e.clientX;sy=e.clientY;moved=false;c.setPointerCapture(e.pointerId);});
+ c.addEventListener('pointermove',e=>{if(sx==null)return;const dx=e.clientX-sx,dy=e.clientY-sy;if(!moved&&Math.hypot(dx,dy)<7)return;
+  if(!moved){moved=true;const b=c.getBoundingClientRect();dg=c.cloneNode(true);dg.classList.add('dragc');dg.style.width=b.width+'px';document.body.appendChild(dg);dg._ox=sx-b.left;dg._oy=sy-b.top;c.classList.add('ghost');}
+  dg.style.left=(e.clientX-dg._ox)+'px';dg.style.top=(e.clientY-dg._oy)+'px';
+  document.querySelectorAll('.col').forEach(x=>x.classList.remove('over'));const t=document.elementFromPoint(e.clientX,e.clientY);const cl=t&&t.closest('.col');if(cl)cl.classList.add('over');});
+ const end=e=>{if(sx==null)return;sx=null;document.querySelectorAll('.col').forEach(x=>x.classList.remove('over'));
+  if(!moved){openCar(c.dataset.id);return;}
+  dg.remove();c.classList.remove('ghost');const t=document.elementFromPoint(e.clientX,e.clientY);const cl=t&&t.closest('.col');if(!cl)return;
+  const r=BY[c.dataset.id],k=cl.dataset.col;if(colOf(r)===k)return;
+  if(k==='fav'){setMy(r.url,'st','');setMy(r.url,'fav',true);toast('★ '+r.n+' — в обраному');}
+  else{const s=+k;setMy(r.url,'st',s);if(s===3)celebrate('Огляд записано!',r.n);else toast(STI[s]+' '+r.n+': '+STL[s]);}
+  bRender();counts();};
+ c.addEventListener('pointerup',end);c.addEventListener('pointercancel',()=>{sx=null;if(dg)dg.remove();c.classList.remove('ghost');});}
+
+// ================= КАРТА =================
+const HOME=[50.256,18.856];
+const CITY={'Aleksandrów (Мазовія)':[52.17,21.33],'Biała (świdnicki)':[50.86,16.55],'Biele (Konin)':[52.2,18.2],'Bielsko-Biała':[49.82,19.05],'Biskupice (Poznań)':[52.45,17.12],'Brodowo':[52.2,17.4],'Bydgoszcz':[53.12,18.01],'Bytom':[50.35,18.92],'Charzyny':[52.6,20.75],'Chocznia':[49.87,19.45],'Chwaszczyno':[54.44,18.43],'Chwałków':[50.85,16.86],'Czarnków':[52.9,16.56],'Czyżowice':[49.99,18.48],'Częstochowa':[50.81,19.12],'Długołęka (Wrocław)':[51.18,17.19],'Elbląg':[54.16,19.4],'Gardzko':[52.62,15.11],'Garwolin':[51.9,21.61],'Gdańsk':[54.35,18.65],'Gieczno':[51.93,19.47],'Giżycko':[54.04,21.76],'Gniechowice (Wrocław)':[51.05,16.83],'Gniezno':[52.54,17.58],'Gorzów Wielkopolski':[52.73,15.24],'Grajewo':[53.65,22.45],'Jankowice':[50.02,18.98],'Jastrzębie-Zdrój':[49.95,18.6],'Jaworzno':[50.2,19.27],'Jerzykowo (Poznań)':[52.5,17.07],'Kaniów':[49.93,19.05],'Katowice':[50.26,19.02],'Kielce':[50.87,20.63],'Kleczew':[52.37,18.18],'Knurów':[50.22,18.67],'Koniówka':[49.43,19.85],'Koło':[52.2,18.64],'Kraków':[50.06,19.94],'Krzyszkowice (Myślenice)':[49.86,19.95],'Legionowo (Warszawa)':[52.4,20.93],'Legnica':[51.21,16.16],'Lipsko':[51.16,21.65],'Lipówki (Mazowsze)':[52.05,21.0],'Lublin':[51.25,22.57],'Marki':[52.32,21.1],'Międzyrzecz':[52.44,15.58],'Mysłowice':[50.21,19.13],'Nowa Słupia':[50.86,21.09],'Nowe Opole':[52.17,22.33],'Orneta':[54.11,20.13],'Ostrołęka':[53.08,21.57],'Ostrów Mazowiecka':[52.8,21.89],'Pabianice (Łódź)':[51.66,19.35],'Pierzchnia':[50.68,20.83],'Poznań':[52.41,16.93],'Prochowice':[51.27,16.37],'Przegędza':[50.11,18.48],'Przemyśl':[49.78,22.77],'Psary':[50.37,19.1],'Puławy':[51.42,21.97],'Racibórz':[50.09,18.22],'Rokietnica':[52.51,16.75],'Ruda Śląska':[50.26,18.86],'Rumia':[54.57,18.39],'Rybnik':[50.1,18.55],'Rzeszów':[50.04,22.0],'Rzuchowa (Tarnów)':[50.05,20.95],'Rzuchów':[50.07,18.4],'Siedlce':[52.17,22.29],'Skierniewice':[51.96,20.15],'Smolec':[51.08,16.88],'Sobótka':[50.9,16.75],'Sosnowiec':[50.29,19.1],'Stalowa Wola':[50.58,22.05],'Stara Wieś (Підкарпаття)':[49.72,22.0],'Strzałkowo':[52.31,17.82],'Suchedniów':[51.05,20.83],'Swarzędz':[52.41,17.08],'Szczecin':[53.43,14.55],'Tczew':[54.09,18.78],'Trzemeszno':[52.56,17.82],'Tychy':[50.12,19.0],'Ustka':[54.58,16.86],'Warszawa':[52.23,21.01],'Warszawa (Autohero)':[52.2,20.95],'Widawa':[51.43,18.95],'Wieliczka':[49.99,20.06],'Wrocław':[51.11,17.03],'Września':[52.32,17.57],'Wygoda (Мазовія)':[52.4,21.3],'Zabrze':[50.32,18.79],'Zamość':[50.72,23.25],'Zawiercie':[50.49,19.42],'Zblewo':[53.93,18.33],'Zielona Góra':[51.94,15.51],'Ząbki':[52.29,21.11],'Łódź':[51.76,19.46],'Łętowe (Małopolska)':[49.7,20.0],'Środa Wielkopolska':[52.23,17.28],'Środa Śląska':[51.16,16.6],'Świdnica':[50.84,16.49],'Żabia Wola':[52.03,20.69],'Żarki':[50.63,19.36]};
+let MAP=null,MAPFOCUS=null,MAPCAT='all';
+function loadLeaflet(){return new Promise((ok,no)=>{if(window.L)return ok();const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';s.onload=()=>ok();s.onerror=no;document.head.appendChild(s);});}
+function vMap(el){el.innerHTML=`<section class="mv"><div style="display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap"><div><h2 class="h">Карта</h2><div class="sub" style="margin-top:6px">Усі машини в продажу навколо Rudy Śląskiej. Колір — оцінка, розмір — наскільки вона висока.</div></div><div class="seg" id="mSeg" style="margin-left:auto"><span class="pill"></span><button data-c="all">Усі</button><button data-c="car">Легкові</button><button data-c="suv">Кросовери</button><button data-c="my">Мої</button></div></div>
+ <div class="mapbox"><div id="map"></div><div class="mapmsg" id="mapmsg"><div><i class="spin"></i>Завантажую карту…</div></div><div class="maplg"><span><i style="background:var(--good)"></i>9+</span><span><i style="background:var(--ok)"></i>8+</span><span><i style="background:var(--mid)"></i>7+</span><span><i style="background:var(--bad)"></i>нижче</span><span><i style="background:#8fb3ff"></i>дім</span></div></div></section>`;
+ const seg=$('mSeg');seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.c===MAPCAT);b.onclick=()=>{MAPCAT=b.dataset.c;seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pillMove(seg);drawMarkers();};});requestAnimationFrame(()=>pillMove(seg));
+ loadLeaflet().then(()=>{if(VIEW!=='map')return;$('mapmsg').remove();MAP=L.map('map',{zoomControl:true,attributionControl:true}).setView([51.3,19.2],6);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{maxZoom:18,subdomains:'abcd',attribution:'© OpenStreetMap, © CARTO'}).addTo(MAP);
+  drawMarkers();}).catch(()=>{const m=$('mapmsg');if(m)m.innerHTML='<div><b>Карта не завантажилась</b><br>Перевір інтернет і відкрий вкладку ще раз.</div>';});}
+let LAY=null;
+function drawMarkers(){if(!MAP||!window.L)return;if(LAY)LAY.remove();LAY=L.layerGroup().addTo(MAP);
+ L.circleMarker(HOME,{radius:9,color:'#8fb3ff',weight:3,fillColor:'#8fb3ff',fillOpacity:.9,className:'pulse'}).addTo(LAY).bindTooltip('Дім — Ruda Śląska');
+ const list=active().filter(r=>MAPCAT==='all'||(MAPCAT==='my'?isMine(r):r.cat===MAPCAT));const seen={};let focusM=null;
+ list.sort((a,b)=>a.score-b.score).forEach(r=>{const c=CITY[r.city];if(!c)return;const k=r.city;const n=seen[k]=(seen[k]||0)+1;const ll=[c[0]+(n-1)*.03*Math.cos(n*2.1),c[1]+(n-1)*.045*Math.sin(n*2.1)];
+  const cl=r.score>=9?'#5fd08a':r.score>=8?'#a8d46f':r.score>=7?'#f0c879':'#ff7a6b';
+  const mk=L.circleMarker(ll,{radius:4+(Math.max(0,r.score-6))*3,color:'#121014',weight:1.5,fillColor:cl,fillOpacity:.92}).addTo(LAY);
+  mk.bindPopup(`<div class="mpop">${img(r,'480x0')}<div class="b"><div style="display:flex;justify-content:space-between;gap:8px"><span class="n">${esc(r.n)}</span><span class="sc" style="color:${cl};font-size:20px">${r.score.toFixed(1)}</span></div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div><div class="m">${esc(r.city)}, ~${r.dist} км</div><button class="btn gold" data-open="${r.id}">Детальніше</button></div></div>`);
+  if(MAPFOCUS===r.id)focusM=[mk,ll];});
+ if(focusM){MAP.flyTo(focusM[1],9,{duration:1.2});setTimeout(()=>focusM[0].openPopup(),1300);MAPFOCUS=null;}}
+
+// ================= СВАЙПИ =================
+let SW={list:[],i:0,hist:[],ph:0};
+function swOpen(){SW.list=active().filter(r=>!isMine(r)).sort((a,b)=>(isNew(b)-isNew(a))||b.score-a.score);SW.i=0;SW.hist=[];SW.ph=0;$('swv').innerHTML=`<div class="swv" id="swbox"><div class="swh"><b>Свайпи</b><span id="swc"></span><button class="cbtn x" id="swX" aria-label="Закрити">×</button></div><div class="deck" id="deck"></div><div class="swa"><button class="no" id="swN" aria-label="Не цікаво">✕</button><button id="swU" aria-label="Назад">↶</button><button id="swI" aria-label="Детальніше">i</button><button class="yes" id="swY" aria-label="Цікаво">♥</button></div></div>`;
+ $('swX').onclick=swClose;$('swN').onclick=()=>swGo(-1);$('swY').onclick=()=>swGo(1);$('swU').onclick=swUndo;$('swI').onclick=()=>{const r=SW.list[SW.i];if(r){swClose();openCar(r.id);}};
+ document.body.style.overflow='hidden';swDraw();}
+function swClose(){$('swv').innerHTML='';document.body.style.overflow='';refresh();}
+function swCard(r,k){const g=GAL(r);return `<div class="card" data-k="${k}" style="transform:translateY(${k*14}px) scale(${1-k*.05});z-index:${10-k};opacity:${k>2?0:1}"><div class="im"><img src="${g.length?IM(g[k?0:SW.ph%g.length],'720x0'):PH}" alt="" referrerpolicy="no-referrer" onerror="this.src='${PH}'">${k?'':`<div class="dots">${g.map((_,i)=>`<i class="${i===SW.ph%g.length?'on':''}"></i>`).join('')}</div><span class="tapL"></span><span class="tapR"></span>`}<span class="scp" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div><span class="lab y">ЦІКАВО</span><span class="lab n">НІ</span><div class="b"><div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.km)} км · ${esc(r.city)}, ${r.dist} км</div><div class="pp"><span>${fmt(r.price)} zł</span><span>${gbS(r.gb)}</span><span>${esc(r.fuel)}</span>${isNew(r)?'<span style="border-color:var(--gold);color:var(--gold)">нове</span>':''}</div><div class="sm">${r.sum||r.note||''}</div></div></div>`;}
+function swDraw(){const d=$('deck');if(!d)return;const rest=SW.list.slice(SW.i,SW.i+3);$('swc').textContent=SW.list.length?`${Math.min(SW.i+1,SW.list.length)} з ${SW.list.length}`:'';
+ if(!rest.length){d.innerHTML=`<div class="swdone"><b>Усе розібрано</b><span class="muted">Нових машин без позначки більше немає. Цікаві — на дошці.</span><button class="btn gold" id="swB">Відкрити дошку</button></div>`;$('swB').onclick=()=>{swClose();go('board');};return;}
+ d.innerHTML=rest.map((r,k)=>swCard(r,k)).reverse().join('');const top=d.querySelector('.card[data-k="0"]');swDrag(top);}
+function swDrag(c){let x0=null,y0,dx=0,t0;const ly=c.querySelector('.lab.y'),ln=c.querySelector('.lab.n');
+ c.addEventListener('pointerdown',e=>{x0=e.clientX;y0=e.clientY;dx=0;t0=Date.now();c.style.transition='none';c.setPointerCapture(e.pointerId);});
+ c.addEventListener('pointermove',e=>{if(x0==null)return;dx=e.clientX-x0;const dy=e.clientY-y0;c.style.transform=`translate(${dx}px,${dy*.3}px) rotate(${dx/18}deg)`;ly.style.opacity=Math.max(0,dx/110);ln.style.opacity=Math.max(0,-dx/110);});
+ c.addEventListener('pointerup',e=>{if(x0==null)return;x0=null;c.style.transition='';
+  if(Math.abs(dx)>110){swGo(dx>0?1:-1,c);return;}
+  if(Math.abs(dx)<6&&Date.now()-t0<300){const b=c.getBoundingClientRect();const r=SW.list[SW.i];const g=GAL(r);if(g.length>1&&e.clientY<b.top+b.height*.6){SW.ph+=(e.clientX<b.left+b.width/2?-1:1)+g.length;swDraw();return;}}
+  c.style.transform='';ly.style.opacity=0;ln.style.opacity=0;});}
+function swGo(d,c){const r=SW.list[SW.i];if(!r)return;c=c||document.querySelector('.card[data-k="0"]');
+ SW.hist.push([r.url,JSON.stringify(MY[r.url]||null)]);
+ if(d>0){setMy(r.url,'fav',true);toast('♥ '+r.n+' — в обраному');}else{setMy(r.url,'st',5);}
+ if(c){c.style.transform=`translate(${d*innerWidth}px,-40px) rotate(${d*30}deg)`;c.style.opacity=0;}
+ SW.i++;SW.ph=0;setTimeout(swDraw,260);}
+function swUndo(){const h=SW.hist.pop();if(!h)return;const [u,v]=h;const o=JSON.parse(v);if(o)MY[u]=o;else delete MY[u];LS.set('carsMy',MY);SW.i=Math.max(0,SW.i-1);swDraw();toast('Повернув назад');}
+
+// ================= ПОРІВНЯННЯ =================
+function cmpToggle(u){if(CMP.includes(u))CMP=CMP.filter(x=>x!==u);else{if(CMP.length>=3){toast('Можна порівняти максимум 3 машини');return;}CMP.push(u);}LS.set('carsCmp',CMP);cmpBar();}
+function cmpBar(){CMP=CMP.filter(u=>BY[u]);const n=CMP.length;$('cmpbar').classList.toggle('on',n>0);$('cmpn').textContent=`⚖ Вибрано ${n} з 3`;$('cmpGo').disabled=n<2;$('cmpGo').style.opacity=n<2?.5:1;
+ document.querySelectorAll('[data-cmp]').forEach(b=>{const on=CMP.includes(b.dataset.cmp);b.classList.toggle('on',on);if(b.id==='dCmp')b.textContent='⚖ '+(on?'У порівнянні':'Порівняти');});}
+function modal(html){$('modal').innerHTML=`<div class="modal" id="mbg"><div class="mwin"><button class="cbtn x" id="mX" aria-label="Закрити">×</button>${html}</div></div>`;$('mX').onclick=closeModal;$('mbg').onclick=e=>{if(e.target.id==='mbg')closeModal();};}
+const closeModal=()=>{$('modal').innerHTML='';};
+function cmpShow(){const Ls=CMP.map(u=>BY[u]).filter(Boolean);if(Ls.length<2){toast('Вибери хоча б 2 машини (кнопка ⚖)');return;}
+ const best=(g,d)=>{const v=Ls.map(g).filter(x=>x!=null);return v.length?(d>0?Math.max(...v):Math.min(...v)):null;};
+ const row=(t,f,g,d)=>{const b=d?best(g,d):null;return `<tr><th>${t}</th>${Ls.map(r=>`<td class="${d&&g(r)!=null&&g(r)===b?'best':''}">${f(r)}</td>`).join('')}</tr>`;};
+ const lst=a=>a&&a.length?'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>':'';
+ modal(`<h3>Порівняння</h3><div style="overflow-x:auto"><table class="cmpt"><colgroup><col style="width:130px">${Ls.map(()=>'<col>').join('')}</colgroup>
+ <tr><th></th>${Ls.map(r=>`<td>${img(r,'480x0')}<b>${esc(r.n)}</b><br><button class="ib" data-rm="${r.url}" style="font-size:12px">✕ прибрати</button> <button class="ib" data-open="${r.id}" style="font-size:12px">детальніше</button></td>`).join('')}</tr>
+ ${row('Оцінка',r=>`<span class="sc" style="font-size:22px;color:${col(r.score)}">${r.score.toFixed(1)}</span>`,r=>r.score,1)}${row('Ціна',r=>fmt(r.price)+' zł',r=>r.price,-1)}${row('Рік',r=>r.year,r=>r.year,1)}${row('Пробіг',r=>fmt(r.km)+' км',r=>r.km,-1)}${row('Мотор',r=>esc(r.eng))}${row('Коробка',r=>esc(r.gb))}${row('Розхід',r=>r.fc!=null?r.fc.toFixed(1)+' л':'—',r=>fuelZl(r),-1)}${row('Обслуговування',r=>r.sv!=null?SVL[r.sv]:'—',r=>r.sv,-1)}${row('Де',r=>`${esc(r.city)} · ~${r.dist} км`,r=>r.dist,-1)}${row('Походження',r=>esc(r.origin))}${row('Продавець',r=>esc(r.seller))}${row('Комплектація',r=>r.eq?r.eq.map(k=>EQ[k]?EQ[k][0]+' '+EQ[k][1]:'').join('<br>'):'—',r=>r.eq?r.eq.length:null,1)}${row('Плюси',r=>lst(r.pros))}${row('Мінуси',r=>lst(r.cons))}${row('Підсумок',r=>r.sum||'')}${row('Мій статус',r=>{const m=my(r.url);return (m.st?STI[m.st]+' '+STL[m.st]:m.fav?'★ обране':'—')+(m.note?`<br><i>${esc(m.note)}</i>`:'');})}
+ </table></div>`);
+ document.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{cmpToggle(b.dataset.rm);refresh();if(CMP.length>=2)cmpShow();else closeModal();});}
+
+// ================= ФОТО НА ВЕСЬ ЕКРАН =================
 let LB=null;
-function lbOpen(url,i){const r=R.find(x=>x.url===url);if(!r)return;const g=GAL(r);if(!g.length)return;LB={r,g,i:+i||0};lbShow();$('lb').classList.add('on');document.body.style.overflow='hidden';}
-function lbShow(){const {r,g,i}=LB;$('lbImg').src=g[i]+';s=1600x0';$('lbT').innerHTML=`${r.n} · ${r.year} · ${fmt(r.price)} zł · фото ${i+1} з ${g.length} · <a href="${r.url}" target="_blank" rel="noopener">оголошення ↗</a>`;
- $('lbS').innerHTML=g.map((u,k)=>`<img src="${u};s=160x0" data-k="${k}" class="${k===i?'on':''}" referrerpolicy="no-referrer" alt="">`).join('');
- const multi=g.length>1;$('lbP').style.display=$('lbN').style.display=$('lbS').style.display=multi?'':'none';}
+function lbOpen(r,i){const g=GAL(r);if(!g.length)return;LB={r,g,i:i||0};$('lbx').innerHTML=`<div class="lb" id="lb"><button class="cbtn x" id="lbX" aria-label="Закрити">×</button><button class="cbtn p" id="lbP" aria-label="Назад">‹</button><img class="main" id="lbI" alt="" referrerpolicy="no-referrer"><button class="cbtn nx" id="lbN" aria-label="Далі">›</button><div class="t" id="lbT"></div><div class="s" id="lbS"></div></div>`;
+ $('lbX').onclick=lbClose;$('lbP').onclick=()=>lbGo(-1);$('lbN').onclick=()=>lbGo(1);$('lb').onclick=e=>{if(e.target.id==='lb')lbClose();const k=e.target.dataset&&e.target.dataset.k;if(k!=null){LB.i=+k;lbShow();}};
+ let x0=null;$('lb').addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});$('lb').addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)lbGo(dx<0?1:-1);x0=null;});
+ lbShow();}
+function lbShow(){const {r,g,i}=LB;$('lbI').src=IM(g[i],'1600x0');$('lbT').innerHTML=`${esc(r.n)} · ${r.year} · ${fmt(r.price)} zł · фото ${i+1} з ${g.length} · <a href="${r.url}" target="_blank" rel="noopener" style="color:var(--gold)">оголошення ↗</a>`;$('lbS').innerHTML=g.map((u,k)=>`<img src="${IM(u,'160x0')}" data-k="${k}" class="${k===i?'on':''}" referrerpolicy="no-referrer" alt="">`).join('');const multi=g.length>1;$('lbP').hidden=$('lbN').hidden=!multi;}
 function lbGo(d){if(!LB)return;LB.i=(LB.i+d+LB.g.length)%LB.g.length;lbShow();}
-function lbClose(){$('lb').classList.remove('on');document.body.style.overflow='';LB=null;}
-function lbInit(){
- $('lbP').onclick=e=>{e.stopPropagation();lbGo(-1);};$('lbN').onclick=e=>{e.stopPropagation();lbGo(1);};$('lbX').onclick=lbClose;
- $('lb').onclick=e=>{const k=e.target.dataset&&e.target.dataset.k;if(k!==undefined){LB.i=+k;lbShow();return;}if(e.target.id==='lb')lbClose();};
- $('lbImg').onclick=e=>{e.stopPropagation();lbGo(1);};
- document.addEventListener('keydown',e=>{if(!LB)return;if(e.key==='Escape')lbClose();else if(e.key==='ArrowLeft')lbGo(-1);else if(e.key==='ArrowRight')lbGo(1);});
- let x0=null;$('lb').addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
- $('lb').addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)lbGo(dx<0?1:-1);x0=null;});
- document.addEventListener('click',e=>{const t=e.target.closest('[data-lb]');if(t){e.preventDefault();e.stopPropagation();lbOpen(t.dataset.lb,t.dataset.i);}},true);
-}
-function det(r){
-  const p=[];
-  p.push(strip(r));
-  if(r.sum)p.push(`<div class="sum"><b>Підсумок:</b> ${r.sum}</div>`);
-  if(r.pros&&r.pros.length)p.push(`<div class="pros"><h4>Плюси</h4>${lst(r.pros)}</div>`);
-  if(r.cons&&r.cons.length)p.push(`<div class="cons"><h4>Мінуси</h4>${lst(r.cons)}</div>`);
-  if(r.ask)p.push(`<div class="full"><h4>Що уточнити</h4>${r.ask}${r.pot?` <span class="arrow">→ можлива оцінка <span class="score" style="background:${color(r.pot)}">${r.pot.toFixed(1)}</span></span>`:''}</div>`);
-  if(r.note)p.push(`<div class="full"><h4>Коротко</h4>${r.status==='sold'?'<b>ПРОДАНО / ЗНЯТО.</b> ':''}${r.note}</div>`);
-  return `<div class="dbox">${p.join('')}</div>`;
-}
-function toggle(e){
-  if(e.target.closest('a'))return;
-  const el=e.target.closest('[data-u]');if(!el)return;
-  const u=el.dataset.u;const was=OPEN.has(u);OPEN.clear();if(!was)OPEN.add(u);render();
-  if(!was){const t=[...document.querySelectorAll('[data-u]')].find(x=>x.dataset.u===u&&x.offsetParent);if(t)t.scrollIntoView({block:'nearest'});}
-}
+function lbClose(){$('lbx').innerHTML='';LB=null;}
 
-function render(){
-  const f=read();
-  $('vScore').textContent=f.minScore.toFixed(1);
-  $('vDist').textContent=f.maxDist>=650?'будь-яка':f.maxDist+' км';
-  $('vPrice').textContent=f.maxPrice>=45000?'будь-яка':fmt(f.maxPrice)+' zł';
-  try{localStorage.setItem('carsF',JSON.stringify(f));}catch(e){}
-  let rows=R.filter(r=>
-    (r.cat||'car')===CAT && (SHOWSOLD||r.status!=='sold') &&
-    r.score>=f.minScore-1e-9 && (f.maxDist>=650||r.dist<=f.maxDist) && (f.maxPrice>=45000||r.price<=f.maxPrice) &&
-    (!f.fuel||r.fuel===f.fuel) && (!f.gb||r.gb===f.gb) && (!f.seller||r.seller===f.seller) && (!f.brand||r.brand===f.brand) && (!f.yFrom||r.year>=+f.yFrom) && (!f.yTo||r.year<=+f.yTo) &&
-    (!f.origin|| (f.origin==='pl'&&r.origin==='Польща') || (f.origin==='imp'&&r.origin!=='Польща') || (f.origin==='noam'&&r.origin!=='США'&&r.origin!=='Канада')) &&
-    (!f.q||(r.n+' '+r.city+' '+r.eng+' '+(r.color||'')).toLowerCase().includes(f.q))
-  );
-  rows.sort((a,b)=>{const x=a[sortK]??0,y=b[sortK]??0;if(typeof x!==typeof y)return typeof x==='number'?-1:1;return (typeof x==='number'?x-y:String(x).localeCompare(String(y),'uk'))*sortDir;});
-  $('head').innerHTML=COLS.map(c=>`<th class="c-${c.k}" data-k="${c.k}">${c.t}${sortK===c.k?`<span class="arr">${sortDir>0?'▲':'▼'}</span>`:''}</th>`).join('');
-  document.querySelectorAll('th').forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(sortK===k)sortDir*=-1;else{sortK=k;sortDir=(['score','year','pot'].includes(k)?-1:1);}render();});
-  $('body').innerHTML=rows.length?rows.map(r=>`<tr class="main ${r.status==='sold'?'sold':''} ${OPEN.has(r.url)?'open':''}" data-u="${r.url}">
-    <td class="rank c-rank">${r.rank}</td>
-    <td class="c-n">${r.img?`<img class="thumb" src="${IM(r,'240x0')}" loading="lazy" referrerpolicy="no-referrer" alt="" onerror="this.remove()">`:''}<div class="nm"><span class="chev">▶</span><a class="car" href="${r.url}" target="_blank" rel="noopener">${r.n}</a>${clr(r)}${r.status==='sold'?'<span class="soldb">продано</span>':''}</div></td>
-    <td class="c-score"><span class="score" style="background:${color(r.score)}">${r.score.toFixed(1)}</span></td>
-    <td class="c-eng">${r.eng}<span class="s2"><span class="tag">${r.gb}</span></span></td>
-    <td class="num c-year">${r.year}<span class="s2">${fmt(r.km)} км</span></td>
-    <td class="num c-price">${fmt(r.price)}${pc(r)}</td>
-    <td class="num c-fc">${fct(r)}</td><td class="c-sv">${svt(r)}</td>
-    <td class="c-dist">${r.city}<span class="s2">~${r.dist} км</span></td>
-    <td class="c-seller">${r.seller}<span class="s2">${r.origin}</span></td></tr>${OPEN.has(r.url)?`<tr class="det"><td colspan="10">${det(r)}</td></tr>`:''}`).join(''):`<tr><td colspan="10" class="empty">Нічого не знайдено — послаб фільтри</td></tr>`;
-  $('mcards').innerHTML=rows.length?rows.map(r=>`<div class="mc ${r.status==='sold'?'sold':''} ${OPEN.has(r.url)?'open':''}" data-u="${r.url}">
-    ${r.img?`<img class="mc-img" src="${IM(r,'720x0')}" loading="lazy" referrerpolicy="no-referrer" alt="" onerror="this.remove()">`:''}
-    <div class="mc-top"><span class="rank">#${r.rank}</span><a class="car" href="${r.url}" target="_blank" rel="noopener">${r.n}</a>${clr(r)}${r.status==='sold'?'<span class="soldb">продано</span>':''}<span class="score" style="background:${color(r.score)}">${r.score.toFixed(1)}</span></div>
-    <div class="mc-grid">
-      <div><span>Ціна</span><b>${fmt(r.price)} zł</b>${pc(r)}</div>
-      <div><span>Рік</span><b>${r.year}</b></div>
-      <div><span>Пробіг</span><b>${fmt(r.km)} км</b></div>
-      <div><span>Місто</span><b>${r.city} · ~${r.dist} км</b></div>
-      <div><span>Мотор</span><b>${r.eng}</b></div>
-      <div><span>Коробка</span><b>${r.gb}</b></div>
-      <div><span>Обслуговування</span><b>${svt(r)}</b></div>
-      <div><span>Розхід (реальний)</span><b>${fct(r)}</b></div>
-      <div><span>Продавець</span><b>${r.seller}</b></div>
-      <div><span>Походження</span><b>${r.origin}</b></div>
-    </div>
-    ${OPEN.has(r.url)?det(r):`<div class="mc-note">${r.status==='sold'?'<b>ПРОДАНО / ЗНЯТО.</b> ':''}${r.note}</div>`}
-    <div class="more"><span class="chev">▶</span>${OPEN.has(r.url)?'Згорнути':'Плюси, мінуси, підсумок'}</div></div>`).join(''):'<div class="empty">Нічого не знайдено — послаб фільтри</div>';
-  const inC=R.filter(r=>(r.cat||'car')===CAT),ns=inC.filter(r=>r.status==='sold').length;$('count').textContent=`Показано ${rows.length} з ${inC.length}`+(ns?` · продано/знято: ${ns}`:'');
-}
-function opts(id,vals,all){const s=$(id);s.innerHTML='<option value="">'+all+'</option>'+vals.map(v=>`<option>${v}</option>`).join('');}
-function buildOpts(){
-opts('fuel',[...new Set(R.map(r=>r.fuel))],'Будь-яке');
-opts('gb',[...new Set(R.map(r=>r.gb))],'Будь-яка');
-opts('seller',[...new Set(R.map(r=>r.seller))],'Будь-який');
-$('origin').innerHTML='<option value="">Будь-яке</option><option value="pl">Тільки Польща</option><option value="imp">Тільки пригнані</option><option value="noam">Без США/Канади</option>';
-opts('brand',[...new Set(R.map(r=>r.brand))].sort(),'Усі марки');
-const YS=[...new Set(R.map(r=>r.year))].sort();opts('yFrom',YS,'Будь-який');opts('yTo',YS,'Будь-який');
-}
+// ================= ЕФЕКТИ =================
+function celebrate(t,s){const r=document.createElement('div');r.className='rays';document.body.appendChild(r);const b=document.createElement('div');b.className='badgeup';b.innerHTML=`<b>${esc(t)}</b><span>${esc(s)}</span>`;document.body.appendChild(b);setTimeout(()=>{r.remove();b.remove();},2100);confetti();}
+function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const cv=$('fx');cv.width=innerWidth;cv.height=innerHeight;const g=cv.getContext('2d');const P=[...Array(140)].map(()=>({x:innerWidth/2,y:innerHeight/2,vx:(Math.random()-.5)*16,vy:-Math.random()*14-4,r:Math.random()*7+3,c:['#f0c879','#ffdf9e','#5fd08a','#8fb3ff','#d2263c','#f4efe8'][Math.random()*6|0],a:Math.random()*6,va:(Math.random()-.5)*.4}));let f=0;
+ (function fr(){g.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.vx*=.99;p.a+=p.va;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle=p.c;g.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);g.restore();});if(++f<150)requestAnimationFrame(fr);else g.clearRect(0,0,cv.width,cv.height);})();}
 
-function prep(){
-  R.forEach(r=>{r.brand=r.n.split(' ')[0];});
-  ['car','suv'].forEach(c=>{R.filter(r=>r.status!=='sold'&&(r.cat||'car')===c).sort((a,b)=>b.score-a.score).forEach((r,i)=>r.rank=i+1);});
-  R.filter(r=>r.status==='sold').forEach(r=>r.rank='—');
-}
-function copyCheck(){
-  const links=R.filter(r=>r.status!=='sold').map(r=>r.url);
-  const txt='Перевір статус оголошень (активне / продано / видалене):\n'+links.join('\n');
-  const done=()=>toast('Скопійовано '+links.length+' посилань — встав у чат проєкту');
-  try{navigator.clipboard.writeText(txt).then(done,()=>fallback(txt));}catch(e){fallback(txt);}
-}
-function fallback(txt){$('cpbox').hidden=false;$('cptxt').value=txt;$('cptxt').select();toast('Скопіюй текст з поля нижче');}
-function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),3500);}
-
+// ================= СТАРТ =================
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('car=')){const r=BY[h.slice(4)];if(r){if(VIEW!=='table'&&!$('app').querySelector('.view')){T.cat=r.status==='sold'||!r.pot||r.cat?r.cat:'car';go('table',false);}openCar(r.id,false);return;}}
+ const v=h==='potential'?'table':h==='top'?'table':h;if(h==='potential')T.cat='pot';go(['showroom','table','board','map'].includes(v)?v:'showroom',false);}
 async function init(){
-  try{ R=await (await fetch('data.json',{cache:'no-store'})).json(); }
-  catch(e){ $('body').innerHTML='<tr><td colspan="10" class="empty">Не вдалося завантажити дані</td></tr>'; return; }
-  prep(); buildOpts(); renderCats(); fuelBar();
-  $('showSold').checked=SHOWSOLD;$('showSold').onchange=e=>{SHOWSOLD=e.target.checked;try{localStorage.setItem('carsSold',SHOWSOLD?'1':'0');}catch(_){}render();};
-  let saved=null;try{saved=JSON.parse(localStorage.getItem('carsF')||'null');}catch(e){}
-setUI(Object.assign({},D,saved||{}));
-['q','minScore','maxDist','maxPrice','fuel','gb','seller','origin','brand','yFrom','yTo'].forEach(id=>$(id).addEventListener('input',render));
-$('reset').onclick=()=>{setUI(D);render();};
-$('check').onclick=copyCheck;
-$('body').addEventListener('click',toggle);$('mcards').addEventListener('click',toggle);
-renderPot();lbInit();
-render();
-function show(v){if(v!=='potential')v='top';
-  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
-  $('v-top').hidden=v!=='top';$('v-potential').hidden=v!=='potential';}
-document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{show(b.dataset.v);try{location.hash=b.dataset.v;}catch(e){}});
-window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
-show(location.hash.slice(1));
-}
+ addEventListener('pointermove',e=>{const s=$('spot');s.style.setProperty('--x',e.clientX+'px');s.style.setProperty('--y',e.clientY+'px');},{passive:true});
+ addEventListener('scroll',()=>$('hdr').classList.toggle('sc2',scrollY>8),{passive:true});
+ try{R=await (await fetch('data.json',{cache:'no-store'})).json();}catch(e){$('app').innerHTML='<div class="empty"><b>Не вдалося завантажити дані</b>Онови сторінку. Якщо не допоможе — дані тимчасово недоступні.</div>';return;}
+ prep();counts();
+ document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{closeCar();go(b.dataset.v);});
+ document.querySelectorAll('[data-sw]').forEach(b=>b.onclick=swOpen);$('swOpen').onclick=swOpen;
+ $('dX').onclick=closeCar;$('scrim').onclick=closeCar;
+ $('cmpGo').onclick=cmpShow;$('cmpCl').onclick=()=>{CMP=[];LS.set('carsCmp',CMP);cmpBar();};
+ document.addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if(f){e.stopPropagation();const u=f.dataset.fav;setMy(u,'fav',!my(u).fav);toast(my(u).fav?'★ Додано в обране':'Прибрано з обраного');refresh();return;}
+  const c=e.target.closest('[data-cmp]');if(c){e.stopPropagation();cmpToggle(c.dataset.cmp);return;}
+  const o=e.target.closest('[data-open]');if(o){e.stopPropagation();closeModal();if(MAP)MAP.closePopup();openCar(o.dataset.open);}},true);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(LB)lbClose();else if($('modal').innerHTML)closeModal();else if($('swv').innerHTML)swClose();else if(DR)closeCar();return;}
+  if(LB){if(e.key==='ArrowLeft')lbGo(-1);if(e.key==='ArrowRight')lbGo(1);return;}
+  if($('swv').innerHTML){if(e.key==='ArrowLeft')swGo(-1);if(e.key==='ArrowRight')swGo(1);return;}
+  if(VIEW==='showroom'&&!DR&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){if(e.key==='ArrowLeft')shStep(-1);if(e.key==='ArrowRight')shStep(1);}});
+ addEventListener('resize',()=>{pillMove($('tabs'));document.querySelectorAll('.seg').forEach(pillMove);if(VIEW==='showroom')shShow();});
+ addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h.startsWith('car='))route();});
+ cmpBar();route();}
 init();
 </script>
-<div class="toast" id="toast"></div>
-<div class="lb" id="lb"><button class="lbx" id="lbX" aria-label="Закрити">×</button><button class="lbb lbp" id="lbP" aria-label="Назад">‹</button><img id="lbImg" alt="" referrerpolicy="no-referrer"><button class="lbb lbn" id="lbN" aria-label="Далі">›</button><div class="lbt" id="lbT"></div><div class="lbs" id="lbS"></div></div>
 </body>
 </html>
-
-</body></html>
