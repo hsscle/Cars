@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Шоурум машин</title>
+<title>Пошук авто</title>
 <meta name="color-scheme" content="dark light">
 <script>document.documentElement.dataset.theme="dark";try{var t=localStorage.getItem("carsTheme2");if(t==="\"light\"")document.documentElement.dataset.theme="light";else if(t==="\"auto\"")delete document.documentElement.dataset.theme;}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +36,7 @@ img{max-width:100%}
 /* ---------- header ---------- */
 header.top{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:26px;padding:16px 44px;background:linear-gradient(to bottom,rgba(var(--glass),.92),rgba(var(--glass),.75));backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
 header.top.sc2{border-color:var(--line)}
-.logo{font:23px var(--disp);letter-spacing:.02em;white-space:nowrap;text-decoration:none}.logo em{font-style:normal;color:var(--red)}
+.logo{font:700 19px var(--text);letter-spacing:0;white-space:nowrap;text-decoration:none}.logo em{font-style:normal;color:var(--red)}
 .tabs{display:flex;gap:2px;background:rgba(var(--hl),.04);border:1px solid var(--line);border-radius:999px;padding:4px;position:relative}
 .tabs .pill{position:absolute;top:4px;bottom:4px;border-radius:999px;background:var(--ink);transition:left .45s cubic-bezier(.3,1.3,.5,1),width .45s cubic-bezier(.3,1.3,.5,1);z-index:0}
 .tabs button{position:relative;z-index:1;border:0;background:none;padding:8px 16px;border-radius:999px;color:var(--mut);font-weight:700;font-size:14px;white-space:nowrap;transition:color .3s}
@@ -459,7 +459,7 @@ textarea.note:focus{border-color:var(--gold)}
   .stage{height:770px}
   .sinfo .acts .btn{padding:9px 13px;font-size:13.5px}
   .stage .bignum{display:none}
-  .ring{left:50%;top:175px}
+  .ring{left:50%;top:150px}
   .hang{left:-90px;width:180px}
   .tk{padding:8px 8px 10px;border-radius:13px}.tk .n{font-size:13px}.tk .m{font-size:11px}.tk .scn{font-size:16px;right:14px;top:26px}.tk .tg{display:none}
   .sinfo{left:12px;right:12px;bottom:16px;padding:14px 16px 16px}.sinfo h1{font-size:24px;margin:4px 0 6px}
@@ -729,14 +729,14 @@ body.inson{overflow:hidden}
 @media (min-width:980px){.col{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;align-content:start}.col h3,.col .cdrop{grid-column:1/-1}.col .bc{margin:0}}
 .mslot{flex-basis:66vw!important}.mtrack{padding-left:17vw!important;padding-right:17vw!important;gap:6px!important}
 
-#tbody{position:relative}.fbeam{position:absolute;pointer-events:none;border-radius:14px;z-index:2}.mc{position:relative}
+#tbody{position:relative}.tbl tbody tr.isfav td{background:rgba(240,200,121,.045)}.tbl tbody tr.isfav td:first-child{box-shadow:inset 3px 0 0 var(--gold)}.mc.isfav{border-color:color-mix(in srgb,var(--gold) 55%,transparent);box-shadow:inset 3px 0 0 var(--gold)}.fbeam{position:absolute;pointer-events:none;border-radius:14px;z-index:2}.mc{position:relative}
 .tbl .pr{white-space:nowrap;font-size:clamp(13px,1.15vw,17px)}.tbl td{overflow-wrap:normal}.tbl td.num .s2,.tbl td .m{white-space:nowrap}
 </style>
 </head>
 <body>
 <div class="spot" id="spot"></div><div class="grain"></div>
 <header class="top" id="hdr">
-  <a class="logo" href="#showroom">ШОУРУМ<em>.</em>45</a>
+  <a class="logo" href="#showroom">Пошук авто</a>
   <nav class="tabs" id="tabs"><span class="pill"></span>
     <button data-v="showroom">Вітрина</button><button data-v="table">Таблиця<span class="ct" id="ctAct"></span></button><button data-v="board">Дошка<span class="ct" id="ctMy"></span></button><button data-v="map">Карта</button><button data-v="trip">Поїздка<span class="ct ctTrip"></span></button>
   </nav>
@@ -811,7 +811,7 @@ function go(v,push=true){if(!['showroom','table','board','map','trip','xray','pi
 function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
 function counts(){tripBadge();const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
 
-const VER='08.12 · 00:20';
+const VER='08.12 · 00:40';
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
 function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
@@ -854,7 +854,7 @@ function mobInit(){const t=$('mtr');if(!t)return;cancelAnimationFrame(SH.raf);SH
  t.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&Math.abs(e.deltaY)>20&&!t._wl){t._wl=true;setTimeout(()=>t._wl=false,450);shStep(e.deltaY>0?1:-1);e.preventDefault();}},{passive:false});
  t.addEventListener('click',e=>{if(t._nc)return;const s=e.target.closest('.mslot');if(!s)return;const i=+s.dataset.i;if(i===SH.i)openCar(SH.list[i].id);else s.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});});
  const s0=t.children[SH.i]||t.children[0];if(s0)t.scrollLeft=s0.offsetLeft+s0.offsetWidth/2-t.clientWidth/2;flow();set(cur());}
-function ringGeom(){const m=innerWidth<860;SH.k=m?1:Math.max(1,Math.min(1.5,1+(innerWidth-1200)/1300,(innerHeight-260)/520));const sg=$('stage');if(sg)sg.style.height=m?'':Math.round(600+260*(SH.k-1))+'px';const hw=(document.querySelector('.hang')||{}).offsetWidth||(m?180:280);SH.R=Math.max(m?215:470,Math.round((hw+(m?14:24))/(2*Math.sin(Math.PI/Math.max(SH.N,3)))));const sc=$('scene');if(sc)sc.style.setProperty('--R',SH.R+'px');
+function ringGeom(){const m=innerWidth<860;SH.k=m?Math.max(1,Math.min(2,innerWidth*.54/180)):Math.max(1,Math.min(1.5,1+(innerWidth-1200)/1300,(innerHeight-260)/520));const sg=$('stage');if(sg)sg.style.height=Math.round(m?740+120*(SH.k-1):600+260*(SH.k-1))+'px';const hw=(document.querySelector('.hang')||{}).offsetWidth||(m?180:280);SH.R=Math.max(m?215:470,Math.round((hw+(m?14:24))/(2*Math.sin(Math.PI/Math.max(SH.N,3)))));const sc=$('scene');if(sc)sc.style.setProperty('--R',SH.R+'px');
  const st=360/Math.max(SH.N,1);document.querySelectorAll('.hang').forEach((h,i)=>h.style.transform=`rotateY(${i*st}deg) translateZ(${SH.R}px)`);}
 function ringInit(){SH.last=-1;ringGeom();const st=()=>360/Math.max(SH.N,1);
  // старт з тієї машини, що була спереду
@@ -1048,11 +1048,9 @@ function tRender(){const box=$('tbody');if(!box)return;const rows=sorted(filtere
  box.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(T.sort===k)T.dir*=-1;else{T.sort=k;T.dir=['score','year'].includes(k)?-1:1;}const ss=$('sortSel');if(ss&&[...ss.options].some(o=>o.value===k))ss.value=k;tRender();});
  box.querySelectorAll('tr[data-id],.mc').forEach(t=>t.onclick=e=>{if(e.target.closest('a,button'))return;openCar(t.dataset.id);});requestAnimationFrame(favBeams);}
 // обране в таблиці світиться тією ж рамкою
-function favBeams(){const box=$('tbody');if(!box)return;for(const b of [...BEAMS])if(!b.el.isConnected){b.cv.remove();b.gv.remove();BEAMS.delete(b);}box.querySelectorAll('.fbeam').forEach(x=>{if(x._beam){x._beam.cv.remove();x._beam.gv.remove();BEAMS.delete(x._beam);}x.remove();});
- const br=box.getBoundingClientRect();box.querySelectorAll('tr[data-id],.mc').forEach(t=>{const r=BY[t.dataset.id];if(!r||!my(r.url).fav||!t.offsetHeight)return;
-  if(t.tagName==='TR'){// offset*, а не getBoundingClientRect: рядки ще в'їжджають анімацією
-   const tb=t.closest('table');const o=document.createElement('div');o.className='fbeam';o.style.cssText=`left:${tb.offsetLeft+t.offsetLeft+4}px;top:${tb.offsetTop+t.offsetTop+3}px;width:${t.offsetWidth-8}px;height:${t.offsetHeight-6}px`;box.appendChild(o);beamAttach(o,r.score);}else{// картка на телефоні: обводка поверх, бо .mc обрізає все, що виходить за край
-   let x=0,y=0,e=t;while(e&&e!==box){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent;}const o=document.createElement('div');o.className='fbeam';o.style.cssText=`left:${x}px;top:${y}px;width:${t.offsetWidth}px;height:${t.offsetHeight}px;border-radius:${getComputedStyle(t).borderTopLeftRadius}`;box.appendChild(o);beamAttach(o,r.score);}});}
+function favBeams(){const box=$('tbody');if(!box)return;for(const b of [...BEAMS])if(!b.el.isConnected){b.cv.remove();b.gv.remove();BEAMS.delete(b);}box.querySelectorAll('.fbeam').forEach(x=>x.remove());
+ // обране — спокійно: тонка золота смужка зліва й ледь тепліший фон, без світної рамки
+ box.querySelectorAll('tr[data-id],.mc').forEach(t=>{const r=BY[t.dataset.id];t.classList.toggle('isfav',!!(r&&my(r.url).fav));});}
 
 // ================= КАРТКА МАШИНИ (шухляда) =================
 let DR=null;
