@@ -459,7 +459,7 @@ textarea.note:focus{border-color:var(--gold)}
   .stage{height:770px}
   .sinfo .acts .btn{padding:9px 13px;font-size:13.5px}
   .stage .bignum{display:none}
-  .ring{left:50%;top:150px}
+  .ring{left:50%;top:62px}
   .hang{left:-90px;width:180px}
   .tk{padding:8px 8px 10px;border-radius:13px}.tk .n{font-size:13px}.tk .m{font-size:11px}.tk .scn{font-size:16px;right:14px;top:26px}.tk .tg{display:none}
   .sinfo{left:12px;right:12px;bottom:16px;padding:14px 16px 16px}.sinfo h1{font-size:24px;margin:4px 0 6px}
@@ -811,7 +811,7 @@ function go(v,push=true){if(!['showroom','table','board','map','trip','xray','pi
 function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
 function counts(){tripBadge();const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
 
-const VER='08.12 · 00:40';
+const VER='08.12 · 00:50';
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
 function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
@@ -854,7 +854,7 @@ function mobInit(){const t=$('mtr');if(!t)return;cancelAnimationFrame(SH.raf);SH
  t.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&Math.abs(e.deltaY)>20&&!t._wl){t._wl=true;setTimeout(()=>t._wl=false,450);shStep(e.deltaY>0?1:-1);e.preventDefault();}},{passive:false});
  t.addEventListener('click',e=>{if(t._nc)return;const s=e.target.closest('.mslot');if(!s)return;const i=+s.dataset.i;if(i===SH.i)openCar(SH.list[i].id);else s.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});});
  const s0=t.children[SH.i]||t.children[0];if(s0)t.scrollLeft=s0.offsetLeft+s0.offsetWidth/2-t.clientWidth/2;flow();set(cur());}
-function ringGeom(){const m=innerWidth<860;SH.k=m?Math.max(1,Math.min(2,innerWidth*.54/180)):Math.max(1,Math.min(1.5,1+(innerWidth-1200)/1300,(innerHeight-260)/520));const sg=$('stage');if(sg)sg.style.height=Math.round(m?740+120*(SH.k-1):600+260*(SH.k-1))+'px';const hw=(document.querySelector('.hang')||{}).offsetWidth||(m?180:280);SH.R=Math.max(m?215:470,Math.round((hw+(m?14:24))/(2*Math.sin(Math.PI/Math.max(SH.N,3)))));const sc=$('scene');if(sc)sc.style.setProperty('--R',SH.R+'px');
+function ringGeom(){const m=innerWidth<860;SH.k=m?Math.max(1,Math.min(2,innerWidth*.54/180)):Math.max(1,Math.min(1.5,1+(innerWidth-1200)/1300,(innerHeight-260)/520));const sg=$('stage');if(sg)sg.style.height=Math.round(m?652+120*(SH.k-1):600+260*(SH.k-1))+'px';const hw=(document.querySelector('.hang')||{}).offsetWidth||(m?180:280);SH.R=Math.max(m?215:470,Math.round((hw+(m?14:24))/(2*Math.sin(Math.PI/Math.max(SH.N,3)))));const sc=$('scene');if(sc)sc.style.setProperty('--R',SH.R+'px');
  const st=360/Math.max(SH.N,1);document.querySelectorAll('.hang').forEach((h,i)=>h.style.transform=`rotateY(${i*st}deg) translateZ(${SH.R}px)`);}
 function ringInit(){SH.last=-1;ringGeom();const st=()=>360/Math.max(SH.N,1);
  // старт з тієї машини, що була спереду
