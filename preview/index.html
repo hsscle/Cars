@@ -630,16 +630,16 @@ function counts(){const a=active().length;$('ctAct').textContent=a;const m=R.fil
 
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
-function picks(){const a=active();const near=a.filter(r=>r.dist<=150&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
+function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
 const HOOK=`<svg class="hk" viewBox="0 0 120 54" aria-hidden="true"><path d="M60 4a7 7 0 1 1-7 7" fill="none" stroke="#7d6c52" stroke-width="3" stroke-linecap="round"/><path d="M60 18 L10 50 H110 Z" fill="none" stroke="#7d6c52" stroke-width="3" stroke-linejoin="round"/></svg>`;
 function tkHTML(r,i){return `<div class="hang" data-i="${i}">${HOOK}<div class="sw" style="animation-delay:${-i*.41}s"><div class="tk" style="--bc:${col(r.score)}"><span class="hole"></span><div class="tg">${badges(r)}</div><span class="scn sc" style="color:${col(r.score)}">${r.score.toFixed(1)}</span>${img(r,'640x0')}<div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div></div></div></div>`;}
 function vShow(el){SH.list=picks();SH.N=SH.list.length;
  const fresh=active().filter(isNew).sort((a,b)=>b.score-a.score);
  const mine=active().filter(isMine).filter(r=>my(r.url).st!=5).sort((a,b)=>b.score-a.score);
  const suvs=active().filter(r=>r.cat==='suv').sort((a,b)=>b.score-a.score).slice(0,8);
- const far=active().filter(r=>r.dist>150).sort((a,b)=>b.score-a.score).slice(0,8);
+ const far=active().filter(r=>r.dist>220).sort((a,b)=>b.score-a.score).slice(0,8);
  el.innerHTML=`<section class="stage" id="stage"><div class="cone"></div><div class="floor"></div>
-  <div class="htl"><h2>Найкращі поруч</h2><p>${SH.N} машин до 150 км від дому. Крути мишкою або пальцем, натисни на передню, щоб відкрити.</p></div>
+  <div class="htl"><h2>Найкращі поруч</h2><p>${SH.N} машин до 200 км від дому. Крути мишкою або пальцем, натисни на передню, щоб відкрити.</p></div>
   <div class="bignum" id="bn"></div>
   <div class="scene" id="scene"><div class="ring" id="ring"><div class="rail"></div>${SH.list.map(tkHTML).join('')}</div></div>
   <div class="sinfo beam" id="sinfo"></div><div class="sprice" id="sprice"></div>
@@ -648,7 +648,7 @@ function vShow(el){SH.list=picks();SH.N=SH.list.length;
   ${mine.length?row('Мої машини',`Обране й ті, кому писав`,mine,'board'):''}
   ${fresh.length?row('Нові в таблиці',`Додані за останні 3 дні`,fresh,'table:added'):''}
   ${row('Найкращі кросовери','Будь-яка відстань',suvs,'table:suv')}
-  ${row('Варто поїхати далі','Сильні машини за 150+ км',far,'table')}
+  ${row('Варто поїхати далі','Сильні машини за 200+ км',far,'table')}
   <div style="height:120px"></div>`;
  el.querySelectorAll('.rowh .more').forEach(b=>b.onclick=()=>{const [v,x]=b.dataset.go.split(':');if(x==='suv'){T.cat='suv';}if(x==='added'){T.sort='added';T.dir=-1;}go(v);});
  el.querySelectorAll('.mini').forEach(m=>m.onclick=()=>openCar(m.dataset.id));
