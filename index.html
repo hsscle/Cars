@@ -404,11 +404,7 @@ textarea.note:focus{border-color:var(--gold)}
 @property --bc{syntax:'<color>';inherits:true;initial-value:#f0c879}
 .stage,.tk,.mini,.facts{transition:--bc 1.2s ease}
 .facts.beam,.beamh{position:relative}
-.beam:before,.beamh:before,.hang.front .tk:before{content:'';position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--ba),transparent 0 62%,color-mix(in srgb,var(--bc) 40%,transparent) 74%,var(--bc) 86%,#fff8e6 90%,var(--bc) 94%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:beam 3.6s linear infinite;pointer-events:none;z-index:3}
-.beamh:before{opacity:0;transition:opacity .4s}
-.beamh:hover:before{opacity:1}
 .hang.front .tk{box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 46px color-mix(in srgb,var(--bc) 26%,transparent)}
-@keyframes beam{to{--ba:360deg}}
 /* ---------- вітрина: машини по колу ---------- */
 .htl{position:absolute;z-index:4;left:44px;top:26px;max-width:300px}
 .htl h2{font:26px/1.1 var(--disp);margin:0}
@@ -442,33 +438,12 @@ textarea.note:focus{border-color:var(--gold)}
 .fhead:hover .fgo{background:rgba(var(--hl),.06)}
 .fold.open .fgo{background:var(--gold);border-color:var(--gold);color:#121014}
 .fmap{height:0;transition:height .9s cubic-bezier(.3,.9,.3,1)}
-.fold.open .fmap{height:298px}
-.fpaper{position:relative;height:240px;margin:0 14px;perspective:900px}
-.fs{position:absolute;left:0;right:0;height:80px;overflow:hidden;background:var(--card);border:1px solid rgba(240,200,121,.12);transform-style:preserve-3d;transition:transform .55s cubic-bezier(.4,.2,.2,1),filter .55s;backface-visibility:hidden}
-.fs.s0{top:0;border-radius:12px 12px 0 0;transform-origin:50% 0;transform:rotateX(-90deg);filter:brightness(.4)}
-.fs.s1{top:80px;transform-origin:50% 0;transform:rotateX(90deg);filter:brightness(.4);transition-delay:.18s}
-.fs.s2{top:160px;border-radius:0 0 12px 12px;transform-origin:50% 0;transform:rotateX(-90deg);filter:brightness(.4);transition-delay:.36s}
-.fold.open .fs{transform:none;filter:none}
-.fs.s1{box-shadow:inset 0 8px 10px -8px rgba(0,0,0,.6)}.fs.s2{box-shadow:inset 0 8px 10px -8px rgba(0,0,0,.6)}
-.fin{position:absolute;left:0;right:0;height:240px}
-.fin svg{width:100%;height:100%;display:block}
-.fin .dots{fill:color-mix(in srgb,var(--gold) 30%,transparent)}
-.fin .lb{fill:var(--ink);font:700 13px var(--text);paint-order:stroke;stroke:var(--card);stroke-width:4px}
-.fin .rt0{fill:none;stroke:rgba(var(--hl),.08);stroke-width:7;stroke-linecap:round}
-.fin .rt{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-dasharray:3 5;stroke-dashoffset:100}
-.fold.open .fin .rt{animation:rtdraw 1.4s .8s cubic-bezier(.4,0,.2,1) both,rtmove 1.2s 2.2s linear infinite}
-@keyframes rtdraw{from{stroke-dasharray:0 100;stroke-dashoffset:0}to{stroke-dasharray:100 0;stroke-dashoffset:0}}
-@keyframes rtmove{from{stroke-dasharray:3 5;stroke-dashoffset:0}to{stroke-dasharray:3 5;stroke-dashoffset:-16}}
-.fin .ph circle{fill:var(--blue);stroke:#121014;stroke-width:2}
-.fin .pd circle{fill:var(--gold);stroke:#121014;stroke-width:2}
-.fin .pd .halo{fill:rgba(240,200,121,.18);stroke:none;animation:halo 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes halo{from{transform:scale(.4);opacity:1}to{transform:scale(1.6);opacity:0}}
+.fold.open .fmap{height:336px}
 .fcard{position:absolute;right:10px;bottom:10px;z-index:2;background:rgba(var(--glass),.85);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:12px;padding:8px 12px;display:flex;flex-direction:column;font-size:12px;opacity:0;transform:translateY(8px);transition:opacity .4s 1.2s,transform .4s 1.2s}
 .fcard b{font:22px var(--disp);color:var(--gold)}
 .fold.open .fcard{opacity:1;transform:none}
 .fold:not(.open) .fcard{transition-delay:0s}
 .fbar{display:flex;justify-content:flex-end;padding:10px 14px 14px}
-.fold:not(.open) .fs.s0{transition-delay:.36s}.fold:not(.open) .fs.s2{transition-delay:0s}
 /* ---------- значок, що наливається кольором ---------- */
 .badgeup .md{display:block;width:120px;height:120px;margin:0 auto 14px;filter:grayscale(1) brightness(.55);transform:scale(.8);animation:unlock .8s .3s cubic-bezier(.3,1.6,.5,1) forwards}
 @keyframes unlock{60%{filter:grayscale(0) brightness(1.35);transform:scale(1.12)}to{filter:none;transform:scale(1)}}
@@ -489,21 +464,57 @@ textarea.note:focus{border-color:var(--gold)}
   .sinfo{left:12px;right:12px;bottom:16px;padding:14px 16px 16px}.sinfo h1{font-size:24px;margin:4px 0 6px}
   .sprice{top:auto;bottom:auto;display:none}
   .sarr{display:flex;right:16px;top:auto;bottom:228px}
-  .fold.open .fmap{height:270px}.fpaper{height:210px}.fs{height:70px}.fs.s1{top:70px}.fs.s2{top:140px}.fin{height:210px}
+  .fold.open .fmap{height:306px}
 }
 
 .thb{width:40px;height:40px;padding:0;justify-content:center;font-size:17px}
 :root[data-theme=light] .grain{opacity:.035}
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]) .grain{opacity:.035}}
-/* ---------- желейні повзунки ---------- */
-.jelly{position:relative;height:34px;--p:50%;touch-action:pan-y}
-.jelly input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:2}
-.jelly .jt{position:absolute;left:0;right:0;top:50%;height:8px;margin-top:-4px;border-radius:99px;background:var(--bg3);box-shadow:inset 0 1px 2px rgba(0,0,0,.35)}
-.jelly .jf{position:absolute;left:0;top:50%;height:8px;margin-top:-4px;width:var(--p);border-radius:99px;background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 55%,transparent),var(--gold));transform-origin:0 50%}
-.jelly .jb{position:absolute;top:50%;left:var(--p);width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6dc,var(--gold) 55%,color-mix(in srgb,var(--gold) 70%,#000));box-shadow:0 4px 12px rgba(0,0,0,.35),0 0 0 4px color-mix(in srgb,var(--gold) 18%,transparent);will-change:transform;pointer-events:none}
-.jelly .jv{position:absolute;bottom:100%;left:var(--p);transform:translate(-50%,6px) scale(.6);opacity:0;background:var(--ink);color:var(--onink);font:700 12px var(--text);padding:3px 8px;border-radius:8px;white-space:nowrap;pointer-events:none;transition:opacity .2s,transform .35s cubic-bezier(.3,1.8,.5,1)}
-.jelly.act .jv{opacity:1;transform:translate(-50%,-2px) scale(1)}
-.jelly input:focus-visible~.jb{outline:2px solid var(--gold);outline-offset:3px}
+/* ---------- справжня карта ---------- */
+.leaflet-tile-pane{filter:sepia(.45) saturate(1.5) hue-rotate(-8deg) brightness(1.18) contrast(1.05)}
+:root[data-theme=light] .leaflet-tile-pane{filter:sepia(.22) saturate(.9) brightness(1.02)}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]) .leaflet-tile-pane{filter:sepia(.22) saturate(.9) brightness(1.02)}}
+.leaflet-container:after{content:'';position:absolute;inset:0;z-index:450;pointer-events:none;box-shadow:inset 0 0 90px rgba(var(--glass),.75)}
+.cpin .pp{position:absolute;transform:translate(-50%,calc(-100% - 7px));display:flex;align-items:center;justify-content:center;min-width:40px;height:26px;padding:0 8px;border-radius:9px;background:rgba(var(--glass),.94);border:2px solid var(--c);color:var(--c);font:13px var(--disp);box-shadow:0 6px 16px rgba(0,0,0,.4),0 0 16px color-mix(in srgb,var(--c) 35%,transparent);transition:transform .25s cubic-bezier(.3,1.6,.5,1);cursor:pointer;white-space:nowrap}
+.cpin .pp:after{content:'';position:absolute;left:50%;bottom:-8px;margin-left:-6px;border:6px solid transparent;border-top-color:var(--c);border-bottom:0}
+.cpin .pp b{font-weight:400}
+.cpin:hover .pp{transform:translate(-50%,calc(-100% - 7px)) scale(1.18)}
+.hpin .hd,.mepin .md2{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--blue);border:3px solid #fff;animation:hpulse 2s infinite}
+.mepin .md2{background:#ff5a6e}
+.hpin .hl{position:absolute;left:12px;top:-10px;font:700 12px var(--text);color:var(--ink);background:rgba(var(--glass),.85);padding:1px 7px;border-radius:7px;white-space:nowrap}
+@keyframes hpulse{0%{box-shadow:0 0 0 0 rgba(143,179,255,.6)}100%{box-shadow:0 0 0 18px rgba(143,179,255,0)}}
+.leaflet-pane path.rt-line{stroke:var(--gold);stroke-opacity:1}
+.leaflet-pane path.rt-glow{stroke:var(--gold);stroke-opacity:.28;filter:blur(3px)}
+.leaflet-pane path.rt-draw{stroke-dasharray:3000;stroke-dashoffset:3000;animation:rtd 1.6s .2s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes rtd{to{stroke-dashoffset:0}}
+.spin{display:inline-block;width:16px;height:16px;border-radius:50%;border:2px solid var(--line2);border-top-color:var(--gold);animation:spin 1s linear infinite;vertical-align:-3px;margin-right:8px}
+.mpop .pb{display:grid;gap:6px;margin-top:10px}.mpop .pb .btn{margin:0;width:100%;justify-content:center}
+.rpanel{position:absolute;left:16px;bottom:16px;z-index:1000;width:min(380px,calc(100% - 32px));background:rgba(var(--glass),.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line2);border-radius:18px;padding:14px 16px 16px;box-shadow:var(--sh);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .35s,transform .45s cubic-bezier(.3,1.4,.5,1)}
+.rpanel.on{opacity:1;transform:none;pointer-events:auto}
+.rp-b{display:flex;align-items:center;font-weight:700}
+.rp-h{display:flex;gap:10px;align-items:flex-start}.rp-h>div{flex:1}.rp-h span{display:block;font-size:12.5px}.rp-h b{display:block;margin-top:2px}
+.rp-n{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 8px}.rp-n span{display:block;color:var(--mut);font-size:12px}.rp-n b{font:30px/1.1 var(--disp);color:var(--gold)}
+.rp-s{font-size:12.5px;line-height:1.45}
+.rp-a{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.fpaper{position:relative;height:260px;margin:0 14px;border-radius:12px;overflow:hidden;transform-origin:50% 0;border:1px solid var(--line2);background:var(--bg3)}
+.fold.open .fpaper{animation:paper 1.1s cubic-bezier(.3,.9,.3,1) both}
+@keyframes paper{0%{transform:perspective(900px) rotateX(-85deg) scaleY(.35);filter:brightness(.35)}55%{transform:perspective(900px) rotateX(6deg) scaleY(1.03);filter:brightness(1)}100%{transform:none}}
+.fmini{position:absolute;inset:0}
+.crease{position:absolute;left:0;right:0;height:2px;z-index:500;pointer-events:none;background:linear-gradient(rgba(0,0,0,.3),rgba(255,255,255,.08));transition:opacity 1.5s 1s}
+.crease.c1{top:33.3%}.crease.c2{top:66.6%}
+.fold.open .crease{opacity:.45}
+.fpaper:after{content:'';position:absolute;inset:0;z-index:490;pointer-events:none;background:linear-gradient(rgba(0,0,0,.28),transparent 33.3%,rgba(0,0,0,.28) 33.4%,transparent 66.6%,rgba(0,0,0,.28) 66.7%,transparent);opacity:1;transition:opacity 1.2s .7s}
+.fold.open .fpaper:after{opacity:.18}
+.fcard{z-index:600}
+@media (max-width:860px){.rpanel{left:10px;right:10px;bottom:10px;width:auto}.fpaper{height:230px}}
+.bcv{position:absolute;left:-6px;top:-6px;pointer-events:none;z-index:3}
+.fwrap{position:relative;border-radius:var(--r2);margin:16px 0}.fwrap .facts{margin:0}
+.fpanel div:has(>.jelly) label.l b{display:none}
+.jelly{position:relative;height:72px;margin-top:-28px;touch-action:pan-y}
+.jelly canvas{position:absolute;inset:0;pointer-events:none}
+.jelly input[type=range]{position:absolute;left:0;right:0;bottom:0;height:34px;width:100%;margin:0;opacity:0;cursor:grab;z-index:2}
+.jelly input[type=range]:active{cursor:grabbing}
+.jelly:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px;border-radius:12px}
 /* ---------- bottom nav (mobile) ---------- */
 .bnav{display:none}
 @media (max-width:1180px){.tbl .c-sv,.tbl .c-fc{display:none}.bignum{font-size:180px}}
@@ -532,7 +543,7 @@ textarea.note:focus{border-color:var(--gold)}
   .toast{bottom:90px}
   .fan{height:240px}
   .facts{grid-template-columns:1fr 1fr}
-  .mapbox{height:calc(100vh - 230px)}
+  .mapbox{height:calc(100dvh - 300px);min-height:380px}
   .mv{padding-bottom:100px}
 }
 @media (max-width:520px){.hbtn .tx{display:none}.dtitle h3{font-size:24px}.dtitle .big{font-size:38px}.dbody{padding:16px 16px 40px}.pgrid{grid-template-columns:1fr}}
@@ -668,16 +679,83 @@ function ringLoop(){const ring=$('ring');if(!ring)return;
  document.querySelectorAll('.hang').forEach((h,i)=>{const a=((i*st+SH.rot)%360+540)%360-180,d=Math.abs(a);
   h.style.opacity=d>100?Math.max(0,1-(d-100)/25):1;h.style.filter=d<4?'':`brightness(${1-d/300}) blur(${Math.min(d/70,1.8)}px)`;h.style.pointerEvents=d>100?'none':'';
   h.classList.toggle('front',i===f);});
- if(f!==SH.last){SH.last=f;SH.i=f;shShow();}
+ if(f!==SH.last){const pv=document.querySelector(`.hang[data-i="${SH.last}"] .tk`);if(pv&&pv._beam){pv._beam.cv.remove();BEAMS.delete(pv._beam);pv._beam=null;}SH.last=f;SH.i=f;shShow();beamAttach(document.querySelector(`.hang[data-i="${f}"] .tk`),SH.list[f].score);}
  SH.raf=requestAnimationFrame(ringLoop);}
 function row(t,s,list,goto){return `<section class="rowsec"><div class="rowh"><h2 class="h">${t}</h2><span class="sub">${s}</span><button class="more" data-go="${goto}">Усі →</button></div><div class="hscroll">${list.map(mini).join('')}</div></section>`;}
 function mini(r){return `<div class="mini beamh" data-id="${r.id}" style="--bc:${col(r.score)}"><div class="im">${img(r,'480x0')}<div class="badges">${badges(r)}</div></div><div class="t"><div><div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div><div class="m">${esc(r.city)}, ${r.dist} км ${eqi(r)}</div></div><span class="s" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div></div>`;}
 function shShow(){const L=SH.list;if(!$('sinfo'))return;if(!L.length){$('sinfo').innerHTML='<h1>Поки порожньо</h1><div class="m">Поруч немає активних машин.</div>';return;}
  const r=L[SH.i];const bn=$('bn');bn.textContent=r.score.toFixed(1);bn.classList.remove('anim');void bn.offsetWidth;bn.classList.add('anim');
- const m=my(r.url);$('stage').style.setProperty('--bc',col(r.score));
+ const m=my(r.url);$('stage').style.setProperty('--bc',col(r.score));beamAttach($('sinfo'),r.score);
  $('spos').textContent=`${SH.i+1} з ${L.length}`;
  $('sinfo').innerHTML=`<div class="k">№${SH.i+1} поруч · ${esc(r.city)}, ${r.dist} км від дому</div><h1>${esc(r.n)}</h1><div class="m">${r.year} · ${fmt(r.km)} км · ${esc(r.eng)} · ${gbS(r.gb)}</div><div class="acts"><button class="btn gold" data-open="${r.id}">Детальніше</button><button class="btn ${m.fav?'on':''}" data-fav="${r.url}">${m.fav?'★ В обраному':'☆ В обране'}</button><a class="btn" href="${r.url}" target="_blank" rel="noopener">OTOMOTO ↗</a></div>`;
  $('sprice').innerHTML=`<b>${fmt(r.price)} zł</b><span>оцінка ${r.score.toFixed(1)} з 10</span>`;}
+
+// ---- піксельний промінь по краю (за рефом Mood-Reactive Border Beam) ----
+const BAYER=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5].map(v=>(v+.5)/16);
+const MOODS={calm:{c:['#eafff3','#3ee07a','#38d6d0','#5aa0ff','#b07cff'],v:.3,n:2},ok:{c:['#fffbe8','#9be15d','#3fd0c8','#c77dff','#ff6fb1'],v:.4,n:2},tense:{c:['#fff1e6','#ffb347','#ff6a5a','#ff4fa0','#a66bff'],v:.6,n:3}};
+const moodOf=s=>s>=9?'calm':s>=8?'ok':'tense';
+const hexRgb=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
+const BEAMS=new Set();let BRAF=0;
+function beamAttach(el,score){if(!el)return;let b=el._beam;if(!b){const cv=document.createElement('canvas');cv.className='bcv';cv.setAttribute('aria-hidden','true');el.appendChild(cv);b=el._beam={el,cv,cells:null,w:0,h:0,h0:Math.random(),mix:null};BEAMS.add(b);}
+ if(!b.cv.isConnected)el.appendChild(b.cv);BEAMS.add(b);
+ const m=MOODS[moodOf(score)];b.target=m;if(!b.mix)b.mix={c:m.c.map(hexRgb),v:m.v,n:m.n};b.boost=1.6;if(!BRAF&&!RM.matches)BRAF=requestAnimationFrame(beamLoop);}
+function beamLayout(b){const W=b.el.offsetWidth,H=b.el.offsetHeight;if(!W||!H)return false;if(W===b.w&&H===b.h&&b.cells)return true;b.w=W;b.h=H;
+ const pad=6,dpr=Math.min(devicePixelRatio||1,2);b.cv.width=(W+pad*2)*dpr;b.cv.height=(H+pad*2)*dpr;b.cv.style.width=W+pad*2+'px';b.cv.style.height=H+pad*2+'px';b.ctx=b.cv.getContext('2d');b.ctx.setTransform(dpr,0,0,dpr,0,0);b.pad=pad;
+ const rad=parseFloat(getComputedStyle(b.el).borderTopLeftRadius)||14;const st=3,P=2*(W+H);b.P=P;const cells=[];
+ for(let y=-pad+1;y<H+pad;y+=st)for(let x=-pad+1;x<W+pad;x+=st){
+  // відстань до краю заокругленого прямокутника
+  const qx=Math.max(rad-x,0,x-(W-rad)),qy=Math.max(rad-y,0,y-(H-rad));let d;
+  if(qx>0&&qy>0)d=Math.hypot(qx,qy)-rad;else d=Math.max(-x,x-W,-y,y-H);
+  if(d<-3.5||d>4.5)continue;
+  // координата вздовж периметра
+  const cx=Math.min(Math.max(x,0),W),cy=Math.min(Math.max(y,0),H);const dl=cx,dr=W-cx,dt=cy,db=H-cy;const mn=Math.min(dl,dr,dt,db);let p;
+  if(mn===dt)p=cx;else if(mn===dr)p=W+cy;else if(mn===db)p=W+H+(W-cx);else p=2*W+H+(H-cy);
+  cells.push([x+pad,y+pad,d,p/P,BAYER[((x/st|0)&3)+((y/st|0)&3)*4]]);}
+ b.cells=cells;return true;}
+function beamLoop(t){BRAF=0;let any=false;
+ for(const b of BEAMS){if(!b.el.isConnected){BEAMS.delete(b);continue;}if(!beamLayout(b))continue;any=true;
+  const m=b.mix,tg=b.target;m.c=m.c.map((c,i)=>{const g=hexRgb(tg.c[i]);return c.map((v,k)=>v+(g[k]-v)*.04);});m.v+=(tg.v-m.v)*.04;m.n=tg.n;b.boost=Math.max(1,b.boost*.985);
+  const ctx=b.ctx;ctx.clearRect(0,0,b.cv.width,b.cv.height);const T=.36,head=(b.h0+t/1000*m.v*.18)%1;const fl=(t/90|0);
+  for(const [x,y,d,p,th] of b.cells){let best=0,sb=0;for(let k=0;k<m.n;k++){let s=(head+k/m.n-p)%1;if(s<0)s+=1;if(s<T){const I=Math.pow(1-s/T,1.6);if(I>best){best=I;sb=s/T;}}}
+   let I=best*Math.exp(-Math.abs(d-.5)/3.2)*1.8*b.boost;const sp=((x*13+y*7+fl)%97)/97;I+=sp>.985?.5:0;
+   if(I<=th*.9)continue;const cs=m.c,f=sb*(cs.length-1),i=Math.min(cs.length-2,f|0),u=f-i;const c=cs[i].map((v,k)=>v+(cs[i+1][k]-v)*u|0);
+   ctx.fillStyle=`rgba(${c[0]},${c[1]},${c[2]},${Math.min(1,.45+I*.6)})`;ctx.fillRect(x-1,y-1,2.2,2.2);}}
+ if(any&&!RM.matches)BRAF=requestAnimationFrame(beamLoop);}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!BRAF&&BEAMS.size&&!RM.matches)BRAF=requestAnimationFrame(beamLoop);});
+// ---- желейний повзунок (за рефом Jelly Slider) ----
+function jellyInit(box){box.querySelectorAll('input[type=range]').forEach(inp=>{if(inp.parentNode.classList.contains('jelly'))return;
+ const w=document.createElement('div');w.className='jelly';inp.parentNode.insertBefore(w,inp);w.append(inp);const cv=document.createElement('canvas');cv.setAttribute('aria-hidden','true');w.prepend(cv);
+ const lab=w.parentNode.querySelector('label b');const ctx=cv.getContext('2d');
+ const pc=()=>(inp.value-inp.min)/(inp.max-inp.min);
+ let x=pc(),vx=0,lift=0,vl=0,press=0,raf=0,last=pc(),W=0,H=0,dpr=1,wob=0;
+ const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=w.clientWidth;H=w.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';};
+ const draw=()=>{if(!W)size();if(!W)return;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+  const light=isLight();const th=20,ty=H-th-6,r=th/2,x0=r+2,x1=W-r-2,ex=x0+(x1-x0)*Math.max(0,Math.min(1,x));
+  // жолоб, втиснутий у поверхню
+  ctx.beginPath();ctx.roundRect(2,ty,W-4,th,r);const gg=ctx.createLinearGradient(0,ty,0,ty+th);gg.addColorStop(0,light?'#3d3a40':'#070608');gg.addColorStop(.55,light?'#5a565e':'#1a171c');gg.addColorStop(1,light?'#8d8890':'#2b272e');ctx.fillStyle=gg;ctx.fill();
+  ctx.save();ctx.clip();ctx.fillStyle='rgba(0,0,0,.45)';ctx.fillRect(2,ty,W,3);ctx.restore();
+  ctx.strokeStyle=light?'rgba(255,255,255,.9)':'rgba(255,255,255,.10)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(2+r,ty+th+.5);ctx.lineTo(W-2-r,ty+th+.5);ctx.stroke();
+  // желе: заповнення до значення + горб на кінці, який піднімається від швидкості
+  const L=Math.max(0,Math.min(1,lift)),bh=6+L*30+Math.sin(wob)*3*Math.min(1,Math.abs(vx)*40+L),bw=26+L*22,top=ty+2;
+  const jx0=x0-r+3;ctx.beginPath();ctx.moveTo(jx0,ty+th-2);ctx.lineTo(jx0,top+r-2);ctx.quadraticCurveTo(jx0,top,jx0+r,top);
+  const sx=Math.max(jx0+r,ex-bw);ctx.lineTo(sx,top);ctx.bezierCurveTo(sx+bw*.35,top,ex-bw*.25,top-bh,ex,top-bh);ctx.bezierCurveTo(ex+bw*.35,top-bh,ex+12,top-bh*.4,ex+12,top+r-1);ctx.quadraticCurveTo(ex+12,ty+th-2,ex+4,ty+th-2);ctx.closePath();
+  const jg=ctx.createLinearGradient(0,top-bh,0,ty+th);jg.addColorStop(0,'rgba(255,240,200,.97)');jg.addColorStop(.3,'rgba(246,200,105,.9)');jg.addColorStop(.75,'rgba(200,130,30,.9)');jg.addColorStop(1,'rgba(120,70,10,.95)');
+  ctx.save();ctx.shadowColor='rgba(240,180,70,.55)';ctx.shadowBlur=14+L*10;ctx.fillStyle=jg;ctx.fill();ctx.restore();
+  const hz=ctx.createLinearGradient(jx0,0,ex+12,0);hz.addColorStop(0,'rgba(120,70,10,.55)');hz.addColorStop(.7,'rgba(255,255,255,0)');ctx.fillStyle=hz;ctx.fill();
+  ctx.strokeStyle='rgba(255,246,220,.7)';ctx.lineWidth=1.2;ctx.stroke();
+  // блиск
+  ctx.beginPath();ctx.ellipse(ex-2,top-bh+5+L*3,7+L*5,2.2+L*1.5,-.12,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,.85)';ctx.fill();
+  ctx.beginPath();ctx.moveTo(jx0+r,top+2.5);ctx.lineTo(Math.max(jx0+r,sx-4),top+2.5);ctx.strokeStyle='rgba(255,255,255,.45)';ctx.lineWidth=1.5;ctx.stroke();
+  // значення в жолобі
+  ctx.font='700 11px Manrope,system-ui,sans-serif';ctx.textBaseline='middle';const txt=lab?lab.textContent:String(inp.value);const tw=ctx.measureText(txt).width;
+  const tx=ex+18+tw<W-8?ex+18:Math.max(jx0+8,ex-bw-tw-6);ctx.fillStyle=tx>ex?(light?'rgba(255,255,255,.85)':'rgba(255,255,255,.7)'):'rgba(60,35,0,.85)';ctx.fillText(txt,tx,ty+th/2+.5);};
+ const tick=()=>{const tgt=pc();const f=(tgt-x)*.16;vx=vx*.72+f;x+=vx;const sp=Math.min(1,Math.abs(vx)*55);const lt=Math.max(press?.18:0,sp);vl=vl*.78+(lt-lift)*.2;lift+=vl;wob+=.35;draw();
+  if(Math.abs(tgt-x)>.0005||Math.abs(vx)>.0003||Math.abs(vl)>.0005||Math.abs(lift-(press?.18:0))>.004)raf=requestAnimationFrame(tick);else{raf=0;x=tgt;lift=press?.18:0;draw();}};
+ const kick=()=>{if(RM.matches){x=pc();draw();return;}if(!raf)raf=requestAnimationFrame(tick);};
+ inp.addEventListener('input',kick);
+ const on=()=>{press=1;kick();},off=()=>{press=0;kick();};
+ inp.addEventListener('pointerdown',on);inp.addEventListener('pointerup',off);inp.addEventListener('pointercancel',off);inp.addEventListener('blur',off);
+ new ResizeObserver(()=>{size();draw();}).observe(w);requestAnimationFrame(()=>{size();draw();});});}
 
 // ================= ТАБЛИЦЯ =================
 const TD={q:'',minScore:5,maxDist:650,maxPrice:45000,fuel:'',gb:'',seller:'',origin:'',brand:'',yFrom:'',yTo:''};
@@ -715,21 +793,6 @@ function vTable(el){const c=k=>R.filter(r=>r.cat===k&&r.status!=='sold').length;
  $('onlyMy').onchange=e=>{T.onlyMy=e.target.checked;LS.set('carsOnlyMy',T.onlyMy);tRender();};
  fPanel();tRender();}
 function saveF(){LS.set('carsF',T.f);}
-// ---- желейні повзунки ----
-function jellyInit(box){box.querySelectorAll('input[type=range]').forEach(inp=>{if(inp.parentNode.classList.contains('jelly'))return;
- const w=document.createElement('div');w.className='jelly';inp.parentNode.insertBefore(w,inp);w.append(inp);w.insertAdjacentHTML('beforeend','<span class="jt"></span><span class="jf"></span><span class="jb"></span><span class="jv"></span>');
- const jb=w.querySelector('.jb'),jf=w.querySelector('.jf'),jv=w.querySelector('.jv'),lab=w.parentNode.querySelector('label b');
- const pc=()=>(inp.value-inp.min)/(inp.max-inp.min)*100;let last=pc(),lt=performance.now(),s=0,v=0,raf=0,press=0,pv=0;
- const set=()=>{w.style.setProperty('--p',pc()+'%');jv.textContent=lab?lab.textContent:inp.value;};
- const tick=()=>{v+=(-s*.18);v*=.78;s+=v;pv+=((press?1:0)-pv)*.2;
-  const a=Math.max(-.6,Math.min(.6,s));jb.style.transform=`translateX(${-a*6}px) scale(${(1+Math.abs(a)*.9)*(1+pv*.18)},${(1-Math.abs(a)*.45)*(1+pv*.18)}) skewX(${-a*14}deg)`;
-  jf.style.transform=`scaleY(${1+Math.abs(a)*.5})`;
-  if(Math.abs(s)>.002||Math.abs(v)>.002||Math.abs(pv-(press?1:0))>.01)raf=requestAnimationFrame(tick);else{raf=0;jb.style.transform='';jf.style.transform='';}};
- const kick=()=>{if(!raf&&!RM.matches)raf=requestAnimationFrame(tick);};
- inp.addEventListener('input',()=>{const p=pc(),t=performance.now();const vel=(p-last)/Math.max(t-lt,8);last=p;lt=t;s+=Math.max(-.35,Math.min(.35,vel*.9));set();kick();});
- const on=()=>{press=1;w.classList.add('act');kick();},off=()=>{press=0;w.classList.remove('act');s+=.08;kick();};
- inp.addEventListener('pointerdown',on);inp.addEventListener('pointerup',off);inp.addEventListener('pointercancel',off);inp.addEventListener('blur',off);
- set();});}
 function fPanel(){const box=$('fp');if(!box)return;if(!T.open){box.innerHTML='';return;}const f=T.f;const ys=[...new Set(R.map(r=>r.year))].sort();
  box.innerHTML=`<div class="fpanel">
  <div><label class="l">Мін. оцінка <b id="vS">${(+f.minScore).toFixed(1)}</b></label><input type="range" id="minScore" min="5" max="10" step="0.1" value="${f.minScore}"></div>
@@ -824,28 +887,14 @@ function fanHTML(r){const g=GAL(r).slice(0,6);if(!g.length)return '';const n=g.l
 function stampHTML(r,anim){const s=my(r.url).st;if(!s)return r.status==='sold'?'<span class="stamp" style="color:var(--bad)">Продано або знято</span>':'';const [t,c]=STAMP[s];return `<span class="stamp ${anim?'in':''}" id="stamp" style="color:${c}">${t}</span>`;}
 function routeSVG(d){const w=86,h=46;return `<svg width="${w}" height="${h}" viewBox="0 0 86 46"><path d="M8 38 C 26 38, 24 10, 44 14 S 66 34, 78 8" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="6" stroke-linecap="round"/><path d="M8 38 C 26 38, 24 10, 44 14 S 66 34, 78 8" fill="none" stroke="#f0c879" stroke-width="2" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" from="0" to="-18" dur="1s" repeatCount="indefinite"/></path><circle cx="8" cy="38" r="5" fill="#8fb3ff"/><circle cx="78" cy="8" r="5" fill="#f0c879"/></svg>`;}
 // ---- маршрут, що розгортається як паперова карта ----
-const PLB=[[14.1,53.9],[14.6,52.6],[14.7,52.1],[15.0,51.1],[16.4,50.6],[16.9,50.2],[17.8,50.0],[18.8,49.5],[19.4,49.6],[20.3,49.4],[21.6,49.4],[22.6,49.1],[23.0,49.4],[22.7,49.9],[24.1,50.8],[23.6,51.6],[23.9,52.7],[23.5,53.5],[23.4,54.1],[22.8,54.4],[19.6,54.45],[18.6,54.4],[17.8,54.8],[16.2,54.4],[14.2,53.9]];
-function inPoly(x,y,P){let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++){const [xi,yi]=P[i],[xj,yj]=P[j];if(((yi>y)!==(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi))c=!c;}return c;}
-function mapSVG(r){const mob=innerWidth<860;const W=mob?Math.max(300,innerWidth-60):800,H=mob?210:240,K=.616;const hm=[HOME[1],HOME[0]];const c=CITY[r.city];const ds=c?[c[1],c[0]]:null;
- let x0=hm[0],x1=hm[0],y0=hm[1],y1=hm[1];if(ds){x0=Math.min(x0,ds[0]);x1=Math.max(x1,ds[0]);y0=Math.min(y0,ds[1]);y1=Math.max(y1,ds[1]);}
- const cx=(x0+x1)/2,cy=(y0+y1)/2;const s=Math.min((W-(mob?90:160))/Math.max((x1-x0)*K,.6),(H-70)/Math.max(y1-y0,.35),260);
- const P=(lon,lat)=>[W/2+(lon-cx)*K*s,H/2-(lat-cy)*s];
- const B=PLB.map(q=>P(q[0],q[1]));let dots='';const st=10;for(let y=5;y<H;y+=st)for(let x=5;x<W;x+=st)if(inPoly(x,y,B))dots+=`<circle cx="${x}" cy="${y}" r="1.6"/>`;
- const h=P(hm[0],hm[1]);let route='',lab='';
- if(ds){const d=P(ds[0],ds[1]);const mx=(h[0]+d[0])/2,my2=(h[1]+d[1])/2,dx=d[0]-h[0],dy=d[1]-h[1],L=Math.hypot(dx,dy)||1,k=Math.min(50,L*.25);const qx=mx-dy/L*k,qy=my2+dx/L*k;
-  route=`<path class="rt0" d="M${h[0]} ${h[1]} Q${qx} ${qy} ${d[0]} ${d[1]}"/><path class="rt" pathLength="100" d="M${h[0]} ${h[1]} Q${qx} ${qy} ${d[0]} ${d[1]}"/><g class="pin pd" transform="translate(${d[0]} ${d[1]})"><circle r="14" class="halo"/><circle r="6"/></g>`;
-  lab=`<text class="lb" x="${d[0]}" y="${d[1]-16}" text-anchor="middle">${esc(r.city)}</text>`;}
- return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="dots">${dots}</g>${route}<g class="pin ph" transform="translate(${h[0]} ${h[1]})"><circle r="6"/></g><text class="lb" x="${h[0]+(ds&&P(ds[0],ds[1])[0]<h[0]?14:-14)}" y="${h[1]+5}" text-anchor="${ds&&P(ds[0],ds[1])[0]<h[0]?'start':'end'}">Ruda Śląska</text>${lab}</svg>`;}
-function foldHTML(r){const t=r.dist?Math.round(r.dist/80*60):null;const tt=t==null?'':t<60?`≈${t} хв`:`≈${Math.floor(t/60)} год ${String(t%60).padStart(2,'0')} хв`;
- const m=mapSVG(r);const strip=i=>`<div class="fs s${i}"><div class="fin" style="top:${-i*80}px">${m}</div></div>`;
- return `<div class="fold" id="fold"><button class="fhead" id="fHead" aria-expanded="false"><span class="fic">${routeSVG(r.dist)}</span><span class="t"><b>${esc(r.city)}</b><span class="muted">~${r.dist} км від Rudy Śląskiej · ${esc(r.seller)}</span></span><span class="fgo">Маршрут</span></button>
- <div class="fmap"><div class="fpaper">${[0,1,2].map(strip).join('')}<div class="fcard"><span class="muted">Ruda Śląska → ${esc(r.city)}</span><b>${r.dist} км</b><span class="muted">${tt} трасою, приблизно</span></div></div><div class="fbar"><button class="btn" id="dMap">Відкрити велику карту</button></div></div></div>`;}
+function foldHTML(r){return `<div class="fold" id="fold"><button class="fhead" id="fHead" aria-expanded="false"><span class="fic">${routeSVG(r.dist)}</span><span class="t"><b>${esc(r.city)}</b><span class="muted">~${r.dist} км від Rudy Śląskiej · ${esc(r.seller)}</span></span><span class="fgo">Маршрут</span></button>
+ <div class="fmap"><div class="fpaper"><div class="fmini" id="fmini"></div><span class="crease c1"></span><span class="crease c2"></span><div class="fcard" id="fcard"><span class="muted">Ruda Śląska → ${esc(r.city)}</span><b>~${r.dist} км</b><span class="muted">рахую маршрут…</span></div></div><div class="fbar"><button class="btn" id="dMap">Маршрут від мене на великій карті</button></div></div></div>`;}
 function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url);const d=days(r);const ck=m.ck||[];const L=ckList(r);
  $('dhk').textContent=`${r.cat==='suv'?'Кросовер':'Легкова'}${r.rank?` · №${r.rank} у рейтингу`:''}${d!=null?` · у таблиці ${d===0?'з сьогодні':d+' дн.'}`:''}`;
  $('dbody').innerHTML=`${fanHTML(r)}
  <div><div class="dtitle"><h3>${esc(r.n)}</h3><span class="big" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div>
  <div class="dmeta">${esc(r.eng)} · ${esc(r.gb)} · ${esc(r.fuel)}${r.color?` · ${esc(r.color)}`:''}</div><div style="display:flex;gap:6px;flex-wrap:wrap">${badges(r,{nofav:1})}${r.pot?`<span class="bd st3">може бути ${r.pot.toFixed(1)}</span>`:''}</div></div>
- <div class="facts beam" style="--bc:${col(r.score)}"><div><span>Ціна</span><b>${fmt(r.price)} zł</b>${r.pp&&r.pp!==r.price?`<span>було ${fmt(r.pp)}</span>`:''}</div><div><span>Рік</span><b>${r.year}</b></div><div><span>Пробіг</span><b>${fmt(r.km)} км</b></div><div><span>Розхід</span><b>${r.fc!=null?r.fc.toFixed(1)+' л':'—'}</b>${fuelZl(r)!=null?`<span>≈${Math.round(fuelZl(r))} zł / 100 км</span>`:''}</div><div><span>Обслуговування</span><b>${r.sv!=null?SVL[r.sv]:'—'}</b></div><div><span>Походження</span><b>${esc(r.origin)}</b></div></div>
+ <div class="fwrap" id="fwrap"><div class="facts"><div><span>Ціна</span><b>${fmt(r.price)} zł</b>${r.pp&&r.pp!==r.price?`<span>було ${fmt(r.pp)}</span>`:''}</div><div><span>Рік</span><b>${r.year}</b></div><div><span>Пробіг</span><b>${fmt(r.km)} км</b></div><div><span>Розхід</span><b>${r.fc!=null?r.fc.toFixed(1)+' л':'—'}</b>${fuelZl(r)!=null?`<span>≈${Math.round(fuelZl(r))} zł / 100 км</span>`:''}</div><div><span>Обслуговування</span><b>${r.sv!=null?SVL[r.sv]:'—'}</b></div><div><span>Походження</span><b>${esc(r.origin)}</b></div></div></div>
  <div class="dacts"><a class="btn gold" href="${r.url}" target="_blank" rel="noopener">Оголошення на OTOMOTO ↗</a><button class="btn fav ${m.fav?'on':''}" id="dFav"><span class="film"></span><span class="lbl">${m.fav?'★ В обраному':'☆ В обране'}</span></button><button class="btn ${CMP.includes(r.url)?'on':''}" data-cmp="${r.url}" id="dCmp">⚖ ${CMP.includes(r.url)?'У порівнянні':'Порівняти'}</button><button class="btn" id="dPl">🇵🇱 Питання продавцю</button><button class="btn" id="dSh">🔗 Посилання</button></div>
  <div class="sect"><h4>Мій статус</h4><div class="stsel" id="dSt">${STL.map((t,i)=>`<button data-s="${i}" class="${(+m.st||0)===i?'on':''}">${i?STI[i]+' '+t:'Без статусу'}</button>`).join('')}</div><textarea class="note" id="dNote" placeholder="Моя нотатка: що сказав продавець, що побачив на огляді…">${esc(m.note||'')}</textarea></div>
  ${r.sum?`<div class="sect"><h4>Підсумок</h4><div class="sumbox">${r.sum}</div></div>`:''}
@@ -856,6 +905,7 @@ function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url
  <div class="sect"><h4>Де</h4>${foldHTML(r)}</div>
  <div class="sect"><h4>Чекліст огляду <span class="c" id="ckN">${ck.length} з ${L.length}</span></h4><ul class="ck" id="dCk">${L.map((t,i)=>`<li class="${ck.includes(i)?'on':''}" data-i="${i}"><span class="bx"></span><span>${t}</span></li>`).join('')}</ul></div>
  ${r.note?`<div class="sect"><h4>Коротко</h4><div class="muted" style="line-height:1.55">${r.status==='sold'?'<b style="color:var(--bad)">Продано або знято.</b> ':''}${r.note}</div></div>`:''}`;
+ beamAttach($('fwrap'),r.score);
  $('drawer').classList.add('on');$('scrim').classList.add('on');$('drawer').setAttribute('aria-hidden','false');$('dbody').scrollTop=0;
  const fan=$('fan');if(fan)fan.onclick=e=>{const fi=e.target.closest('.fi');if(fan.classList.contains('open')&&fi){lbOpen(r,+fi.dataset.i);return;}fan.classList.toggle('open');};
  $('dFav').onclick=()=>{const b=$('dFav');const on=!my(r.url).fav;setMy(r.url,'fav',on);if(on){b.classList.add('peel');setTimeout(()=>{b.classList.add('on');b.querySelector('.lbl').textContent='★ В обраному';},380);}else{b.classList.remove('on','peel');b.querySelector('.lbl').textContent='☆ В обране';}toast(on?'★ Додано в обране':'Прибрано з обраного');refresh();};
@@ -866,8 +916,8 @@ function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url
  $('dNote').onchange=()=>refresh();
  $('dPl').onclick=()=>copyTxt(plText(r),'Питання скопійовано — встав у чат OTOMOTO');
  $('dSh').onclick=()=>copyTxt(SHARE+'#car='+r.id,'Посилання на цю машину скопійовано');
- $('fHead').onclick=()=>{const f=$('fold');const o=f.classList.toggle('open');$('fHead').setAttribute('aria-expanded',o);if(o)setTimeout(()=>f.scrollIntoView({block:'nearest',behavior:'smooth'}),500);};
- $('dMap').onclick=()=>{closeCar();MAPFOCUS=r.id;go('map');};
+ $('fHead').onclick=()=>{const f=$('fold');const o=f.classList.toggle('open');$('fHead').setAttribute('aria-expanded',o);if(o){if(!MINI||MINI._container!==$('fmini'))setTimeout(()=>miniMap(r),350);else setTimeout(()=>MINI.invalidateSize(),900);setTimeout(()=>f.scrollIntoView({block:'nearest',behavior:'smooth'}),500);}};
+ $('dMap').onclick=()=>{closeCar();MAPROUTE=r.id;go('map');};
  $('dCk').querySelectorAll('li').forEach(li=>li.onclick=()=>{const i=+li.dataset.i;let c=(my(r.url).ck||[]).slice();c=c.includes(i)?c.filter(x=>x!==i):c.concat(i);setMy(r.url,'ck',c);li.classList.toggle('on');$('ckN').textContent=`${c.length} з ${L.length}`;if(c.length===L.length)celebrate('Огляд пройдено!','Усі пункти перевірено','✅');});
  if(push){try{history.replaceState(null,'','#car='+r.id);}catch(e){}}
  document.querySelectorAll('tr.act').forEach(t=>t.classList.remove('act'));document.querySelectorAll(`tr[data-id="${r.id}"]`).forEach(t=>t.classList.add('act'));}
@@ -901,22 +951,63 @@ const HOME=[50.256,18.856];
 const CITY={'Aleksandrów (Мазовія)':[52.17,21.33],'Biała (świdnicki)':[50.86,16.55],'Biele (Konin)':[52.2,18.2],'Bielsko-Biała':[49.82,19.05],'Biskupice (Poznań)':[52.45,17.12],'Brodowo':[52.2,17.4],'Bydgoszcz':[53.12,18.01],'Bytom':[50.35,18.92],'Charzyny':[52.6,20.75],'Chocznia':[49.87,19.45],'Chwaszczyno':[54.44,18.43],'Chwałków':[50.85,16.86],'Czarnków':[52.9,16.56],'Czyżowice':[49.99,18.48],'Częstochowa':[50.81,19.12],'Długołęka (Wrocław)':[51.18,17.19],'Elbląg':[54.16,19.4],'Gardzko':[52.62,15.11],'Garwolin':[51.9,21.61],'Gdańsk':[54.35,18.65],'Gieczno':[51.93,19.47],'Giżycko':[54.04,21.76],'Gniechowice (Wrocław)':[51.05,16.83],'Gniezno':[52.54,17.58],'Gorzów Wielkopolski':[52.73,15.24],'Grajewo':[53.65,22.45],'Jankowice':[50.02,18.98],'Jastrzębie-Zdrój':[49.95,18.6],'Jaworzno':[50.2,19.27],'Jerzykowo (Poznań)':[52.5,17.07],'Kaniów':[49.93,19.05],'Katowice':[50.26,19.02],'Kielce':[50.87,20.63],'Kleczew':[52.37,18.18],'Knurów':[50.22,18.67],'Koniówka':[49.43,19.85],'Koło':[52.2,18.64],'Kraków':[50.06,19.94],'Krzyszkowice (Myślenice)':[49.86,19.95],'Legionowo (Warszawa)':[52.4,20.93],'Legnica':[51.21,16.16],'Lipsko':[51.16,21.65],'Lipówki (Mazowsze)':[52.05,21.0],'Lublin':[51.25,22.57],'Marki':[52.32,21.1],'Międzyrzecz':[52.44,15.58],'Mysłowice':[50.21,19.13],'Nowa Słupia':[50.86,21.09],'Nowe Opole':[52.17,22.33],'Orneta':[54.11,20.13],'Ostrołęka':[53.08,21.57],'Ostrów Mazowiecka':[52.8,21.89],'Pabianice (Łódź)':[51.66,19.35],'Pierzchnia':[50.68,20.83],'Poznań':[52.41,16.93],'Prochowice':[51.27,16.37],'Przegędza':[50.11,18.48],'Przemyśl':[49.78,22.77],'Psary':[50.37,19.1],'Puławy':[51.42,21.97],'Racibórz':[50.09,18.22],'Rokietnica':[52.51,16.75],'Ruda Śląska':[50.26,18.86],'Rumia':[54.57,18.39],'Rybnik':[50.1,18.55],'Rzeszów':[50.04,22.0],'Rzuchowa (Tarnów)':[50.05,20.95],'Rzuchów':[50.07,18.4],'Siedlce':[52.17,22.29],'Skierniewice':[51.96,20.15],'Smolec':[51.08,16.88],'Sobótka':[50.9,16.75],'Sosnowiec':[50.29,19.1],'Stalowa Wola':[50.58,22.05],'Stara Wieś (Підкарпаття)':[49.72,22.0],'Strzałkowo':[52.31,17.82],'Suchedniów':[51.05,20.83],'Swarzędz':[52.41,17.08],'Szczecin':[53.43,14.55],'Tczew':[54.09,18.78],'Trzemeszno':[52.56,17.82],'Tychy':[50.12,19.0],'Ustka':[54.58,16.86],'Warszawa':[52.23,21.01],'Warszawa (Autohero)':[52.2,20.95],'Widawa':[51.43,18.95],'Wieliczka':[49.99,20.06],'Wrocław':[51.11,17.03],'Września':[52.32,17.57],'Wygoda (Мазовія)':[52.4,21.3],'Zabrze':[50.32,18.79],'Zamość':[50.72,23.25],'Zawiercie':[50.49,19.42],'Zblewo':[53.93,18.33],'Zielona Góra':[51.94,15.51],'Ząbki':[52.29,21.11],'Łódź':[51.76,19.46],'Łętowe (Małopolska)':[49.7,20.0],'Środa Wielkopolska':[52.23,17.28],'Środa Śląska':[51.16,16.6],'Świdnica':[50.84,16.49],'Żabia Wola':[52.03,20.69],'Żarki':[50.63,19.36]};
 let MAP=null,MAPFOCUS=null,MAPCAT='all';
 function loadLeaflet(){return new Promise((ok,no)=>{if(window.L)return ok();const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';s.onload=()=>ok();s.onerror=no;document.head.appendChild(s);});}
-function vMap(el){el.innerHTML=`<section class="mv"><div style="display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap"><div><h2 class="h">Карта</h2><div class="sub" style="margin-top:6px">Усі машини в продажу навколо Rudy Śląskiej. Колір — оцінка, розмір — наскільки вона висока.</div></div><div class="seg" id="mSeg" style="margin-left:auto"><span class="pill"></span><button data-c="all">Усі</button><button data-c="car">Легкові</button><button data-c="suv">Кросовери</button><button data-c="my">Мої</button></div></div>
- <div class="mapbox"><div id="map"></div><div class="mapmsg" id="mapmsg"><div><i class="spin"></i>Завантажую карту…</div></div><div class="maplg"><span><i style="background:var(--good)"></i>9+</span><span><i style="background:var(--ok)"></i>8+</span><span><i style="background:var(--mid)"></i>7+</span><span><i style="background:var(--bad)"></i>нижче</span><span><i style="background:#8fb3ff"></i>дім</span></div></div></section>`;
+function vMap(el){el.innerHTML=`<section class="mv"><div style="display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap"><div><h2 class="h">Карта</h2><div class="sub" style="margin-top:6px">Усі машини в продажу. Натисни на машину, щоб побачити її і прокласти маршрут.</div></div><div class="seg" id="mSeg" style="margin-left:auto"><span class="pill"></span><button data-c="all">Усі</button><button data-c="car">Легкові</button><button data-c="suv">Кросовери</button><button data-c="my">Мої</button></div></div>
+ <div class="mapbox"><div id="map"></div><div class="mapmsg" id="mapmsg"><div><i class="spin"></i>Завантажую карту…</div></div><div class="maplg"><span><i style="background:var(--good)"></i>9+</span><span><i style="background:var(--ok)"></i>8+</span><span><i style="background:var(--mid)"></i>7+</span><span><i style="background:var(--bad)"></i>нижче</span><span><i style="background:var(--blue)"></i>дім</span></div><div class="rpanel" id="rpanel"></div></div></section>`;
  const seg=$('mSeg');seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.c===MAPCAT);b.onclick=()=>{MAPCAT=b.dataset.c;seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pillMove(seg);drawMarkers();};});requestAnimationFrame(()=>pillMove(seg));
  loadLeaflet().then(()=>{if(VIEW!=='map')return;$('mapmsg').remove();MAP=L.map('map',{zoomControl:true,attributionControl:true}).setView([51.3,19.2],6);
   TILE=L.tileLayer(tileUrl(),{maxZoom:18,subdomains:'abcd',attribution:'© OpenStreetMap, © CARTO'}).addTo(MAP);
   drawMarkers();}).catch(()=>{const m=$('mapmsg');if(m)m.innerHTML='<div><b>Карта не завантажилась</b><br>Перевір інтернет і відкрий вкладку ще раз.</div>';});}
-let LAY=null;
+let LAY=null,RTL=null,ME=null,MELAY=null,MAPROUTE=null;
+const scCol=s=>s>=9?'var(--good)':s>=8?'var(--ok)':s>=7?'var(--mid)':'var(--bad)';
+function carLL(r){const c=CITY[r.city];return c?[c[0],c[1]]:null;}
+function pinIcon(r){return L.divIcon({className:'cpin',iconSize:[0,0],html:`<span class="pp" style="--c:${scCol(r.score)}"><b>${r.score.toFixed(1)}</b></span>`});}
 function drawMarkers(){if(!MAP||!window.L)return;if(LAY)LAY.remove();LAY=L.layerGroup().addTo(MAP);
- L.circleMarker(HOME,{radius:9,color:'#8fb3ff',weight:3,fillColor:'#8fb3ff',fillOpacity:.9,className:'pulse'}).addTo(LAY).bindTooltip('Дім — Ruda Śląska');
+ L.marker(HOME,{icon:L.divIcon({className:'hpin',iconSize:[0,0],html:'<span class="hd"></span><span class="hl">Дім</span>'}),zIndexOffset:900}).addTo(LAY);
  const list=active().filter(r=>MAPCAT==='all'||(MAPCAT==='my'?isMine(r):r.cat===MAPCAT));const seen={};let focusM=null;
  list.sort((a,b)=>a.score-b.score).forEach(r=>{const c=CITY[r.city];if(!c)return;const k=r.city;const n=seen[k]=(seen[k]||0)+1;const ll=[c[0]+(n-1)*.03*Math.cos(n*2.1),c[1]+(n-1)*.045*Math.sin(n*2.1)];
-  const cl=r.score>=9?'#5fd08a':r.score>=8?'#a8d46f':r.score>=7?'#f0c879':'#ff7a6b';
-  const mk=L.circleMarker(ll,{radius:4+(Math.max(0,r.score-6))*3,color:'#121014',weight:1.5,fillColor:cl,fillOpacity:.92}).addTo(LAY);
-  mk.bindPopup(`<div class="mpop">${img(r,'480x0')}<div class="b"><div style="display:flex;justify-content:space-between;gap:8px"><span class="n">${esc(r.n)}</span><span class="sc" style="color:${cl};font-size:20px">${r.score.toFixed(1)}</span></div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div><div class="m">${esc(r.city)}, ~${r.dist} км</div><button class="btn gold" data-open="${r.id}">Детальніше</button></div></div>`);
+  const mk=L.marker(ll,{icon:pinIcon(r),zIndexOffset:Math.round(r.score*50)}).addTo(LAY);
+  mk.bindPopup(`<div class="mpop">${img(r,'480x0')}<div class="b"><div style="display:flex;justify-content:space-between;gap:8px"><span class="n">${esc(r.n)}</span><span class="sc" style="color:${scCol(r.score)};font-size:20px">${r.score.toFixed(1)}</span></div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div><div class="m">${esc(r.city)}</div><div class="pb"><button class="btn gold" data-route="${r.id}">Маршрут від мене</button><button class="btn" data-open="${r.id}">Детальніше</button></div></div></div>`,{maxWidth:270,minWidth:250});
   if(MAPFOCUS===r.id)focusM=[mk,ll];});
- if(focusM){MAP.flyTo(focusM[1],9,{duration:1.2});setTimeout(()=>focusM[0].openPopup(),1300);MAPFOCUS=null;}}
+ if(focusM){MAP.flyTo(focusM[1],9,{duration:1.2});setTimeout(()=>focusM[0].openPopup(),1300);MAPFOCUS=null;}
+ if(MAPROUTE){const id=MAPROUTE;MAPROUTE=null;setTimeout(()=>routeTo(id),500);}}
+// ---- маршрут: геолокацію питаємо лише після натискання ----
+function myPos(){return new Promise(ok=>{if(ME)return ok(ME);if(!navigator.geolocation)return ok(null);
+ navigator.geolocation.getCurrentPosition(p=>{ME={ll:[p.coords.latitude,p.coords.longitude],me:true};ok(ME);},()=>ok(null),{enableHighAccuracy:false,timeout:12000,maximumAge:300000});});}
+async function osrm(a,b){try{const u=`https://router.project-osrm.org/route/v1/driving/${a[1]},${a[0]};${b[1]},${b[0]}?overview=full&geometries=geojson`;
+ const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),9000);const j=await (await fetch(u,{signal:ctl.signal})).json();clearTimeout(t);
+ const rt=j.routes&&j.routes[0];if(!rt)return null;return {km:rt.distance/1000,min:rt.duration/60,line:rt.geometry.coordinates.map(c=>[c[1],c[0]])};}catch(e){return null;}}
+function hav(a,b){const R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r;const x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(x));}
+const hm=m=>{m=Math.round(m);return m<60?`${m} хв`:`${Math.floor(m/60)} год ${String(m%60).padStart(2,'0')} хв`;};
+const gmaps=(a,b)=>`https://www.google.com/maps/dir/?api=1&origin=${a[0].toFixed(5)},${a[1].toFixed(5)}&destination=${b[0].toFixed(5)},${b[1].toFixed(5)}&travelmode=driving`;
+async function routeTo(id){const r=BY[id];const to=r&&carLL(r);if(!to||!MAP)return;MAP.closePopup();
+ const pan=$('rpanel');pan.innerHTML=`<div class="rp-b"><i class="spin"></i>${navigator.geolocation&&!ME?'Дозволь доступ до місця, щоб прокласти маршрут від тебе…':'Прокладаю маршрут…'}</div>`;pan.classList.add('on');
+ const me=await myPos();const from=me?me.ll:HOME;
+ if(MELAY)MELAY.remove();MELAY=L.marker(from,{icon:L.divIcon({className:'mepin',iconSize:[0,0],html:`<span class="md2"></span>`}),zIndexOffset:1000}).addTo(MAP);
+ pan.innerHTML=`<div class="rp-b"><i class="spin"></i>Прокладаю маршрут по дорогах…</div>`;
+ const rt=await osrm(from,to);if(RTL)RTL.remove();RTL=L.layerGroup().addTo(MAP);
+ const line=rt?rt.line:[from,to];const km=rt?rt.km:hav(from,to)*1.25,min=rt?rt.min:km/75*60;
+ L.polyline(line,{color:'#000',opacity:.35,weight:11,lineCap:'round'}).addTo(RTL);
+ L.polyline(line,{className:'rt-glow',weight:8,lineCap:'round'}).addTo(RTL);
+ L.polyline(line,{className:'rt-line',weight:3.5,lineCap:'round',dashArray:rt?null:'6 8'}).addTo(RTL);
+ MAP.flyToBounds(L.latLngBounds(line).pad(.18),{duration:1.1,paddingBottomRight:[0,innerWidth<860?170:0]});
+ pan.innerHTML=`<div class="rp-h"><div><span class="muted">${me?'Від тебе':'Від Rudy Śląskiej'} до ${esc(r.city)}</span><b>${esc(r.n)} · ${r.score.toFixed(1)}</b></div><button class="cbtn x" id="rpX" aria-label="Сховати маршрут">×</button></div>
+ <div class="rp-n"><div><span>Відстань</span><b>${Math.round(km)} км</b></div><div><span>Час</span><b>${hm(min)}</b></div></div>
+ <div class="rp-s muted">${rt?'По дорогах, без заторів, до центру міста.':'Сервер маршрутів не відповів, тому це пряма лінія і приблизний час.'}${me?'':' Доступ до місця не дано, тому рахую від дому.'}</div>
+ <div class="rp-a"><a class="btn gold" href="${gmaps(from,to)}" target="_blank" rel="noopener">Відкрити в Google Maps ↗</a><button class="btn" data-open="${r.id}">Картка машини</button></div>`;
+ $('rpX').onclick=()=>{pan.classList.remove('on');if(RTL){RTL.remove();RTL=null;}if(MELAY){MELAY.remove();MELAY=null;}};}
+// ---- міні-карта в картці машини ----
+let MINI=null;
+async function miniMap(r){const box=$('fmini');if(!box)return;try{await loadLeaflet();}catch(e){box.innerHTML='<div class="mapmsg"><div>Карта не завантажилась</div></div>';return;}
+ if(MINI){MINI.remove();MINI=null;}const to=carLL(r);if(!to)return;
+ MINI=L.map(box,{zoomControl:false,attributionControl:false,scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false}).fitBounds(L.latLngBounds([HOME,to]).pad(.35));
+ L.tileLayer(tileUrl(),{maxZoom:18,subdomains:'abcd'}).addTo(MINI);
+ L.marker(HOME,{icon:L.divIcon({className:'hpin',iconSize:[0,0],html:'<span class="hd"></span><span class="hl">Дім</span>'})}).addTo(MINI);
+ L.marker(to,{icon:pinIcon(r)}).addTo(MINI);
+ const rt=await osrm(HOME,to);if(!MINI)return;const line=rt?rt.line:[HOME,to];
+ L.polyline(line,{className:'rt-glow',weight:7,lineCap:'round'}).addTo(MINI);L.polyline(line,{className:'rt-line rt-draw',weight:3,lineCap:'round'}).addTo(MINI);
+ MINI.fitBounds(L.latLngBounds(line).pad(.2));
+ const km=rt?rt.km:hav(HOME,to)*1.25,min=rt?rt.min:km/75*60;const fc=$('fcard');
+ if(fc)fc.innerHTML=`<span class="muted">Ruda Śląska → ${esc(r.city)}</span><b>${Math.round(km)} км</b><span class="muted">≈${hm(min)} ${rt?'по дорогах':'приблизно'}</span>`;}
 
 // ================= СВАЙПИ =================
 let SW={list:[],i:0,hist:[],ph:0};
@@ -981,8 +1072,8 @@ const TI={auto:'<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor
 const THEMES=['auto','light','dark'],THN={auto:['auto','Тема як на пристрої'],light:['light','Світла тема'],dark:['dark','Темна тема']};
 let THEME=LS.get('carsTheme','auto');if(!THEMES.includes(THEME))THEME='auto';
 const isLight=()=>THEME==='light'||(THEME==='auto'&&matchMedia('(prefers-color-scheme: light)').matches);
-function themeApply(){const e=document.documentElement;if(THEME==='auto')delete e.dataset.theme;else e.dataset.theme=THEME;const b=$('thBtn');if(b){b.innerHTML=`<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">${TI[THEME]}</svg>`;b.title=THN[THEME][1];b.setAttribute('aria-label',THN[THEME][1]);}if(MAP&&TILE){TILE.setUrl(tileUrl());}}
-const tileUrl=()=>`https://{s}.basemaps.cartocdn.com/${isLight()?'light_all':'dark_all'}/{z}/{x}/{y}{r}.png`;
+function themeApply(){const e=document.documentElement;if(THEME==='auto')delete e.dataset.theme;else e.dataset.theme=THEME;const b=$('thBtn');if(b){b.innerHTML=`<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">${TI[THEME]}</svg>`;b.title=THN[THEME][1];b.setAttribute('aria-label',THN[THEME][1]);}if(MAP&&TILE){TILE.setUrl(tileUrl());}if(MINI)MINI.eachLayer(l=>{if(l.setUrl)l.setUrl(tileUrl());});}
+const tileUrl=()=>`https://{s}.basemaps.cartocdn.com/${isLight()?'rastertiles/voyager':'dark_all'}/{z}/{x}/{y}{r}.png`;
 let TILE=null;
 matchMedia('(prefers-color-scheme: light)').addEventListener('change',()=>{if(THEME==='auto')themeApply();});
 async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.indexOf(THEME)+1)%3];LS.set('carsTheme',THEME);themeApply();toast(THN[THEME][1]);};
@@ -996,6 +1087,7 @@ async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.
  $('cmpGo').onclick=cmpShow;$('cmpCl').onclick=()=>{CMP=[];LS.set('carsCmp',CMP);cmpBar();};
  document.addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if(f){e.stopPropagation();const u=f.dataset.fav;setMy(u,'fav',!my(u).fav);toast(my(u).fav?'★ Додано в обране':'Прибрано з обраного');refresh();return;}
   const c=e.target.closest('[data-cmp]');if(c){e.stopPropagation();cmpToggle(c.dataset.cmp);return;}
+  const ro=e.target.closest('[data-route]');if(ro){e.stopPropagation();routeTo(ro.dataset.route);return;}
   const o=e.target.closest('[data-open]');if(o){e.stopPropagation();closeModal();if(MAP)MAP.closePopup();openCar(o.dataset.open);}},true);
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(LB)lbClose();else if($('modal').innerHTML)closeModal();else if($('swv').innerHTML)swClose();else if(DR)closeCar();return;}
   if(LB){if(e.key==='ArrowLeft')lbGo(-1);if(e.key==='ArrowRight')lbGo(1);return;}
