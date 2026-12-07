@@ -404,7 +404,7 @@ textarea.note:focus{border-color:var(--gold)}
 @property --bc{syntax:'<color>';inherits:true;initial-value:#f0c879}
 .stage,.tk,.mini,.facts{transition:--bc 1.2s ease}
 .facts.beam,.beamh{position:relative}
-.hang.front .tk{box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 46px color-mix(in srgb,var(--bc) 26%,transparent)}
+.hang.front .tk{box-shadow:0 12px 22px rgba(0,0,0,.5)}
 /* ---------- вітрина: машини по колу ---------- */
 .htl{position:absolute;z-index:4;left:44px;top:26px;max-width:300px}
 .htl h2{font:26px/1.1 var(--disp);margin:0}
@@ -418,7 +418,7 @@ textarea.note:focus{border-color:var(--gold)}
 .hang .hk{display:block;margin:0 auto -4px;width:92px;height:42px}
 .sw{transform-origin:50% 0;animation:swing 3.6s ease-in-out infinite}
 @keyframes swing{0%,100%{transform:rotateZ(1.4deg)}50%{transform:rotateZ(-1.4deg)}}
-.tk{position:relative;background:linear-gradient(170deg,var(--bg3),var(--bg2));border:1px solid var(--line2);border-radius:16px;padding:12px 12px 14px;backface-visibility:hidden;box-shadow:0 24px 40px rgba(0,0,0,.55);cursor:pointer}
+.tk{position:relative;background:linear-gradient(170deg,var(--bg3),var(--bg2));border:1px solid var(--line2);border-radius:16px;padding:12px 12px 14px;box-shadow:0 12px 22px rgba(0,0,0,.5);cursor:pointer}
 .tk .hole{position:absolute;left:50%;top:7px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--bg);box-shadow:inset 0 2px 3px rgba(0,0,0,.6),0 0 0 1px rgba(240,200,121,.25)}
 .tk img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-top:16px;background:var(--bg3);pointer-events:none}
 .tk .tg{position:absolute;left:18px;top:34px;z-index:2;display:flex;gap:4px;flex-wrap:wrap;max-width:70%}
@@ -471,7 +471,7 @@ textarea.note:focus{border-color:var(--gold)}
 :root[data-theme=light] .grain{opacity:.035}
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]) .grain{opacity:.035}}
 /* ---------- справжня карта ---------- */
-.leaflet-tile-pane{filter:sepia(.45) saturate(1.5) hue-rotate(-8deg) brightness(1.18) contrast(1.05)}
+.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.88) sepia(.38) saturate(1.35) hue-rotate(-10deg)}
 :root[data-theme=light] .leaflet-tile-pane{filter:sepia(.22) saturate(.9) brightness(1.02)}
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]) .leaflet-tile-pane{filter:sepia(.22) saturate(.9) brightness(1.02)}}
 .leaflet-container:after{content:'';position:absolute;inset:0;z-index:450;pointer-events:none;box-shadow:inset 0 0 90px rgba(var(--glass),.75)}
@@ -508,10 +508,12 @@ textarea.note:focus{border-color:var(--gold)}
 .fcard{z-index:600}
 @media (max-width:860px){.rpanel{left:10px;right:10px;bottom:10px;width:auto}.fpaper{height:230px}}
 .bcv{position:absolute;left:-6px;top:-6px;pointer-events:none;z-index:3}
+.bcv.bglow{z-index:2;opacity:.95}
+.bcv.bglow.bfloat{z-index:0;opacity:1}
 .fwrap{position:relative;border-radius:var(--r2);margin:16px 0}.fwrap .facts{margin:0}
 .fpanel div:has(>.jelly) label.l b{display:none}
 .jelly{position:relative;height:72px;margin-top:-28px;touch-action:pan-y}
-.jelly canvas{position:absolute;inset:0;pointer-events:none}
+.jelly canvas{position:absolute;pointer-events:none}
 .jelly input[type=range]{position:absolute;left:0;right:0;bottom:0;height:34px;width:100%;margin:0;opacity:0;cursor:grab;z-index:2}
 .jelly input[type=range]:active{cursor:grabbing}
 .jelly:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px;border-radius:12px}
@@ -679,7 +681,7 @@ function ringLoop(){const ring=$('ring');if(!ring)return;
  document.querySelectorAll('.hang').forEach((h,i)=>{const a=((i*st+SH.rot)%360+540)%360-180,d=Math.abs(a);
   h.style.opacity=d>100?Math.max(0,1-(d-100)/25):1;h.style.filter=d<4?'':`brightness(${1-d/300}) blur(${Math.min(d/70,1.8)}px)`;h.style.pointerEvents=d>100?'none':'';
   h.classList.toggle('front',i===f);});
- if(f!==SH.last){const pv=document.querySelector(`.hang[data-i="${SH.last}"] .tk`);if(pv&&pv._beam){pv._beam.cv.remove();BEAMS.delete(pv._beam);pv._beam=null;}SH.last=f;SH.i=f;shShow();beamAttach(document.querySelector(`.hang[data-i="${f}"] .tk`),SH.list[f].score);}
+ if(f!==SH.last){const pv=document.querySelector(`.hang[data-i="${SH.last}"] .tk`);if(pv&&pv._beam){pv._beam.cv.remove();pv._beam.gv.remove();BEAMS.delete(pv._beam);pv._beam=null;}SH.last=f;SH.i=f;shShow();beamAttach(document.querySelector(`.hang[data-i="${f}"] .tk`),SH.list[f].score);}
  SH.raf=requestAnimationFrame(ringLoop);}
 function row(t,s,list,goto){return `<section class="rowsec"><div class="rowh"><h2 class="h">${t}</h2><span class="sub">${s}</span><button class="more" data-go="${goto}">Усі →</button></div><div class="hscroll">${list.map(mini).join('')}</div></section>`;}
 function mini(r){return `<div class="mini beamh" data-id="${r.id}" style="--bc:${col(r.score)}"><div class="im">${img(r,'480x0')}<div class="badges">${badges(r)}</div></div><div class="t"><div><div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div><div class="m">${esc(r.city)}, ${r.dist} км ${eqi(r)}</div></div><span class="s" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div></div>`;}
@@ -696,11 +698,11 @@ const MOODS={calm:{c:['#eafff3','#3ee07a','#38d6d0','#5aa0ff','#b07cff'],v:.3,n:
 const moodOf=s=>s>=9?'calm':s>=8?'ok':'tense';
 const hexRgb=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
 const BEAMS=new Set();let BRAF=0;
-function beamAttach(el,score){if(!el)return;let b=el._beam;if(!b){const cv=document.createElement('canvas');cv.className='bcv';cv.setAttribute('aria-hidden','true');el.appendChild(cv);b=el._beam={el,cv,cells:null,w:0,h:0,h0:Math.random(),mix:null};BEAMS.add(b);}
- if(!b.cv.isConnected)el.appendChild(b.cv);BEAMS.add(b);
+function beamAttach(el,score){if(!el)return;let b=el._beam;if(!b){const cv=document.createElement('canvas');cv.className='bcv';cv.setAttribute('aria-hidden','true');const gv=document.createElement('canvas');gv.className='bcv bglow';gv.setAttribute('aria-hidden','true');b=el._beam={el,cv,gv,cells:null,w:0,h:0,h0:Math.random(),mix:null,host:el.closest('.ring')?el.closest('.scene'):null};if(b.host)gv.classList.add('bfloat');BEAMS.add(b);}
+ if(!b.cv.isConnected){if(b.host)b.host.prepend(b.gv);else el.appendChild(b.gv);el.appendChild(b.cv);}BEAMS.add(b);
  const m=MOODS[moodOf(score)];b.target=m;if(!b.mix)b.mix={c:m.c.map(hexRgb),v:m.v,n:m.n};b.boost=1.6;if(!BRAF&&!RM.matches)BRAF=requestAnimationFrame(beamLoop);}
 function beamLayout(b){const W=b.el.offsetWidth,H=b.el.offsetHeight;if(!W||!H)return false;if(W===b.w&&H===b.h&&b.cells)return true;b.w=W;b.h=H;
- const pad=6,dpr=Math.min(devicePixelRatio||1,2);b.cv.width=(W+pad*2)*dpr;b.cv.height=(H+pad*2)*dpr;b.cv.style.width=W+pad*2+'px';b.cv.style.height=H+pad*2+'px';b.ctx=b.cv.getContext('2d');b.ctx.setTransform(dpr,0,0,dpr,0,0);b.pad=pad;
+ const pad=6,dpr=Math.min(devicePixelRatio||1,2);b.cv.width=(W+pad*2)*dpr;b.cv.height=(H+pad*2)*dpr;b.cv.style.width=W+pad*2+'px';b.cv.style.height=H+pad*2+'px';b.ctx=b.cv.getContext('2d');const GP=48;b.GP=GP;b.gv.width=W+GP*2;b.gv.height=H+GP*2;b.gv.style.width=W+GP*2+'px';b.gv.style.height=H+GP*2+'px';if(!b.host)b.gv.style.left=b.gv.style.top=-GP+'px';b.gctx=b.gv.getContext('2d');b.ctx.setTransform(dpr,0,0,dpr,0,0);b.pad=pad;
  const rad=parseFloat(getComputedStyle(b.el).borderTopLeftRadius)||14;const st=3,P=2*(W+H);b.P=P;const cells=[];
  for(let y=-pad+1;y<H+pad;y+=st)for(let x=-pad+1;x<W+pad;x+=st){
   // відстань до краю заокругленого прямокутника
@@ -713,13 +715,16 @@ function beamLayout(b){const W=b.el.offsetWidth,H=b.el.offsetHeight;if(!W||!H)re
   cells.push([x+pad,y+pad,d,p/P,BAYER[((x/st|0)&3)+((y/st|0)&3)*4]]);}
  b.cells=cells;return true;}
 function beamLoop(t){BRAF=0;let any=false;
- for(const b of BEAMS){if(!b.el.isConnected){BEAMS.delete(b);continue;}if(!beamLayout(b))continue;any=true;
+ for(const b of BEAMS){if(!b.el.isConnected){b.gv.remove();BEAMS.delete(b);continue;}if(!beamLayout(b))continue;any=true;
   const m=b.mix,tg=b.target;m.c=m.c.map((c,i)=>{const g=hexRgb(tg.c[i]);return c.map((v,k)=>v+(g[k]-v)*.04);});m.v+=(tg.v-m.v)*.04;m.n=tg.n;b.boost=Math.max(1,b.boost*.985);
   const ctx=b.ctx;ctx.clearRect(0,0,b.cv.width,b.cv.height);const T=.36,head=(b.h0+t/1000*m.v*.18)%1;const fl=(t/90|0);
   for(const [x,y,d,p,th] of b.cells){let best=0,sb=0;for(let k=0;k<m.n;k++){let s=(head+k/m.n-p)%1;if(s<0)s+=1;if(s<T){const I=Math.pow(1-s/T,1.6);if(I>best){best=I;sb=s/T;}}}
    let I=best*Math.exp(-Math.abs(d-.5)/3.2)*1.8*b.boost;const sp=((x*13+y*7+fl)%97)/97;I+=sp>.985?.5:0;
    if(I<=th*.9)continue;const cs=m.c,f=sb*(cs.length-1),i=Math.min(cs.length-2,f|0),u=f-i;const c=cs[i].map((v,k)=>v+(cs[i+1][k]-v)*u|0);
-   ctx.fillStyle=`rgba(${c[0]},${c[1]},${c[2]},${Math.min(1,.45+I*.6)})`;ctx.fillRect(x-1,y-1,2.2,2.2);}}
+   ctx.fillStyle=`rgba(${c[0]},${c[1]},${c[2]},${Math.min(1,.45+I*.6)})`;ctx.fillRect(x-1,y-1,2.2,2.2);}
+  const g=b.gctx;let ox=b.GP-b.pad,oy=ox,ow=b.w+b.pad*2,oh=b.h+b.pad*2;
+  if(b.host){const er=b.el.getBoundingClientRect(),hr=b.host.getBoundingClientRect(),sx=er.width/b.w,sy=er.height/b.h,GW=Math.round(er.width+b.GP*2),GH=Math.round(er.height+b.GP*2);if(b.gv.width!==GW||b.gv.height!==GH){b.gv.width=GW;b.gv.height=GH;b.gv.style.width=GW+'px';b.gv.style.height=GH+'px';}b.gv.style.left=(er.left-hr.left-b.GP)+'px';b.gv.style.top=(er.top-hr.top-b.GP)+'px';ox=b.GP-b.pad*sx;oy=b.GP-b.pad*sy;ow=er.width+b.pad*2*sx;oh=er.height+b.pad*2*sy;}
+  g.clearRect(0,0,b.gv.width,b.gv.height);g.globalCompositeOperation=isLight()?'source-over':'lighter';g.filter='blur(18px)';g.drawImage(b.cv,ox,oy,ow,oh);g.drawImage(b.cv,ox,oy,ow,oh);g.filter='blur(7px)';g.drawImage(b.cv,ox,oy,ow,oh);g.drawImage(b.cv,ox,oy,ow,oh);g.filter='blur(2px)';g.drawImage(b.cv,ox,oy,ow,oh);g.globalCompositeOperation='source-over';g.filter='none';}
  if(any&&!RM.matches)BRAF=requestAnimationFrame(beamLoop);}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!BRAF&&BEAMS.size&&!RM.matches)BRAF=requestAnimationFrame(beamLoop);});
 // ---- желейний повзунок (за рефом Jelly Slider) ----
@@ -728,15 +733,15 @@ function jellyInit(box){box.querySelectorAll('input[type=range]').forEach(inp=>{
  const lab=w.parentNode.querySelector('label b');const ctx=cv.getContext('2d');
  const pc=()=>(inp.value-inp.min)/(inp.max-inp.min);
  let x=pc(),vx=0,lift=0,vl=0,press=0,raf=0,last=pc(),W=0,H=0,dpr=1,wob=0;
- const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=w.clientWidth;H=w.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';};
- const draw=()=>{if(!W)size();if(!W)return;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+ const OX=24,OY=40;const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=w.clientWidth;H=w.clientHeight;cv.width=(W+OX*2)*dpr;cv.height=(H+OY+16)*dpr;cv.style.width=W+OX*2+'px';cv.style.height=H+OY+16+'px';cv.style.left=-OX+'px';cv.style.top=-OY+'px';};
+ const draw=()=>{if(!W)size();if(!W)return;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W+OX*2,H+OY+16);ctx.translate(OX,OY);
   const light=isLight();const th=20,ty=H-th-6,r=th/2,x0=r+2,x1=W-r-2,ex=x0+(x1-x0)*Math.max(0,Math.min(1,x));
   // жолоб, втиснутий у поверхню
   ctx.beginPath();ctx.roundRect(2,ty,W-4,th,r);const gg=ctx.createLinearGradient(0,ty,0,ty+th);gg.addColorStop(0,light?'#3d3a40':'#070608');gg.addColorStop(.55,light?'#5a565e':'#1a171c');gg.addColorStop(1,light?'#8d8890':'#2b272e');ctx.fillStyle=gg;ctx.fill();
   ctx.save();ctx.clip();ctx.fillStyle='rgba(0,0,0,.45)';ctx.fillRect(2,ty,W,3);ctx.restore();
   ctx.strokeStyle=light?'rgba(255,255,255,.9)':'rgba(255,255,255,.10)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(2+r,ty+th+.5);ctx.lineTo(W-2-r,ty+th+.5);ctx.stroke();
   // желе: заповнення до значення + горб на кінці, який піднімається від швидкості
-  const L=Math.max(0,Math.min(1,lift)),bh=6+L*30+Math.sin(wob)*3*Math.min(1,Math.abs(vx)*40+L),bw=26+L*22,top=ty+2;
+  const L=Math.max(0,Math.min(1,lift)),top=ty+2,bh=Math.max(4,Math.min(top+OY-26,6+L*30+Math.sin(wob)*3*Math.min(1,Math.abs(vx)*40+L))),bw=26+L*22;
   const jx0=x0-r+3;ctx.beginPath();ctx.moveTo(jx0,ty+th-2);ctx.lineTo(jx0,top+r-2);ctx.quadraticCurveTo(jx0,top,jx0+r,top);
   const sx=Math.max(jx0+r,ex-bw);ctx.lineTo(sx,top);ctx.bezierCurveTo(sx+bw*.35,top,ex-bw*.25,top-bh,ex,top-bh);ctx.bezierCurveTo(ex+bw*.35,top-bh,ex+12,top-bh*.4,ex+12,top+r-1);ctx.quadraticCurveTo(ex+12,ty+th-2,ex+4,ty+th-2);ctx.closePath();
   const jg=ctx.createLinearGradient(0,top-bh,0,ty+th);jg.addColorStop(0,'rgba(255,240,200,.97)');jg.addColorStop(.3,'rgba(246,200,105,.9)');jg.addColorStop(.75,'rgba(200,130,30,.9)');jg.addColorStop(1,'rgba(120,70,10,.95)');
@@ -759,7 +764,7 @@ function jellyInit(box){box.querySelectorAll('input[type=range]').forEach(inp=>{
 
 // ================= ТАБЛИЦЯ =================
 const TD={q:'',minScore:5,maxDist:650,maxPrice:45000,fuel:'',gb:'',seller:'',origin:'',brand:'',yFrom:'',yTo:''};
-let T=Object.assign({cat:LS.get('carsCat','car'),sort:'score',dir:-1,open:false,sold:LS.get('carsSold',true)!==false,onlyMy:!!LS.get('carsOnlyMy',false),eq:LS.get('carsEq',[])||[]},{f:Object.assign({},TD,LS.get('carsF',{})||{})});
+let T=Object.assign({cat:LS.get('carsCat','car'),sort:'score',dir:-1,open:false,sold:LS.get('carsSold2',false)===true,onlyMy:!!LS.get('carsOnlyMy',false),eq:LS.get('carsEq',[])||[]},{f:Object.assign({},TD,LS.get('carsF',{})||{})});
 if(!['car','suv','pot'].includes(T.cat))T.cat='car';
 function nFilters(){const f=T.f;let n=0;for(const k in TD)if(k!=='q'&&f[k]!=TD[k])n++;return n+T.eq.length+(T.onlyMy?1:0);}
 function filtered(){const f=T.f,q=(f.q||'').toLowerCase();
@@ -782,7 +787,7 @@ function vTable(el){const c=k=>R.filter(r=>r.cat===k&&r.status!=='sold').length;
  <label class="search"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="q" placeholder="Модель, місто, колір, моя нотатка" value="${esc(T.f.q)}" aria-label="Пошук"></label>
  <select class="sel" id="sortSel" aria-label="Сортування"><option value="score">За оцінкою</option><option value="added">Спершу нові</option><option value="price">Спершу дешевші</option><option value="dist">Спершу ближчі</option><option value="year">Спершу новіші</option><option value="km">Менший пробіг</option></select>
  <button class="btn fbtn" id="fTog">Фільтри${nFilters()?`<span class="n">${nFilters()}</span>`:''}</button>
- <label class="sw"><input type="checkbox" id="onlyMy" ${T.onlyMy?'checked':''}><span class="trk"></span>Тільки мої</label>
+ <label class="sw"><input type="checkbox" id="onlyMy" ${T.onlyMy?'checked':''}><span class="trk"></span>Тільки мої</label><label class="sw"><input type="checkbox" id="showSold" ${T.sold?'checked':''}><span class="trk"></span>Показати продані</label>
  <span class="count" id="count"></span></div>
  <div id="fp"></div><div id="tbody"></div></section>`;
  const seg=$('catSeg');seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.c===T.cat);b.onclick=()=>{T.cat=b.dataset.c;LS.set('carsCat',T.cat);seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pillMove(seg);tRender();};});
@@ -791,6 +796,7 @@ function vTable(el){const c=k=>R.filter(r=>r.cat===k&&r.status!=='sold').length;
  const ss=$('sortSel');ss.value=['score','added','price','dist','year','km'].includes(T.sort)?T.sort:'score';ss.onchange=()=>{T.sort=ss.value;T.dir=['score','year'].includes(T.sort)?-1:1;tRender();};
  $('fTog').onclick=()=>{T.open=!T.open;fPanel();};
  $('onlyMy').onchange=e=>{T.onlyMy=e.target.checked;LS.set('carsOnlyMy',T.onlyMy);tRender();};
+ $('showSold').onchange=e=>{T.sold=e.target.checked;LS.set('carsSold2',T.sold);tRender();};
  fPanel();tRender();}
 function saveF(){LS.set('carsF',T.f);}
 function fPanel(){const box=$('fp');if(!box)return;if(!T.open){box.innerHTML='';return;}const f=T.f;const ys=[...new Set(R.map(r=>r.year))].sort();
@@ -806,7 +812,7 @@ function fPanel(){const box=$('fp');if(!box)return;if(!T.open){box.innerHTML='';
  <div><label class="l">Рік від</label><select id="yFrom">${opts(ys,'Будь-який',f.yFrom)}</select></div>
  <div><label class="l">Рік до</label><select id="yTo">${opts(ys,'Будь-який',f.yTo)}</select></div>
  <div class="full"><span class="muted" style="font-size:13px;margin-right:4px">Обов'язково є:</span>${EQF.map(k=>`<button class="chip ${T.eq.includes(k)?'on':''}" data-eq="${k}">${EQ[k][0]} ${EQ[k][1]}</button>`).join('')}</div>
- <div class="full" style="justify-content:space-between"><label class="sw"><input type="checkbox" id="showSold" ${T.sold?'checked':''}><span class="trk"></span>Показувати продані</label>
+ <div class="full" style="justify-content:space-between"><span></span>
  <div class="fuelp">Пальне, zł/л: <label>бенз. <input type="number" step="0.01" id="fpB" value="${FP['Бензин']}"></label><label>диз. <input type="number" step="0.01" id="fpD" value="${FP['Дизель']}"></label><label>газ <input type="number" step="0.01" id="fpL" value="${FP.LPG}"></label></div>
  <div style="display:flex;gap:8px"><button class="btn" id="chk">Перевірити, що продано</button><button class="btn" id="rst">Скинути фільтри</button></div></div></div>`;
  $('origin').value=f.origin||'';
@@ -814,7 +820,7 @@ function fPanel(){const box=$('fp');if(!box)return;if(!T.open){box.innerHTML='';
   $('vS').textContent=(+f.minScore).toFixed(1);$('vD').textContent=f.maxDist>=650?'будь-яка':f.maxDist+' км';$('vP').textContent=f.maxPrice>=45000?'будь-яка':fmt(f.maxPrice)+' zł';saveF();tRender();fCount();};
  box.querySelectorAll('input[type=range],select').forEach(i=>i.addEventListener('input',upd));jellyInit(box);
  box.querySelectorAll('[data-eq]').forEach(b=>b.onclick=()=>{const k=b.dataset.eq;T.eq=T.eq.includes(k)?T.eq.filter(x=>x!==k):T.eq.concat(k);LS.set('carsEq',T.eq);b.classList.toggle('on');tRender();fCount();});
- $('showSold').onchange=e=>{T.sold=e.target.checked;LS.set('carsSold',T.sold);tRender();};
+
  ['fpB','fpD','fpL'].forEach(id=>$(id).onchange=()=>{const g=id=>{const v=parseFloat(String($(id).value).replace(',','.'));return v>0?v:null;};if(g('fpB'))FP['Бензин']=FP['Гібрид']=g('fpB');if(g('fpD'))FP['Дизель']=g('fpD');if(g('fpL'))FP.LPG=g('fpL');LS.set('carsFP',{'Бензин':FP['Бензин'],'Дизель':FP['Дизель'],'LPG':FP.LPG});tRender();toast('Ціни пального застосовано');});
  $('rst').onclick=()=>{T.f=Object.assign({},TD);T.eq=[];LS.set('carsEq',[]);saveF();$('q').value='';fPanel();tRender();fCount();};
  $('chk').onclick=()=>{const l=active().map(r=>r.url);copyTxt('Перевір статус оголошень (активне / продано / видалене):\n'+l.join('\n'),`Скопійовано ${l.length} посилань — встав у чат проєкту`);};}
@@ -955,7 +961,7 @@ function vMap(el){el.innerHTML=`<section class="mv"><div style="display:flex;ali
  <div class="mapbox"><div id="map"></div><div class="mapmsg" id="mapmsg"><div><i class="spin"></i>Завантажую карту…</div></div><div class="maplg"><span><i style="background:var(--good)"></i>9+</span><span><i style="background:var(--ok)"></i>8+</span><span><i style="background:var(--mid)"></i>7+</span><span><i style="background:var(--bad)"></i>нижче</span><span><i style="background:var(--blue)"></i>дім</span></div><div class="rpanel" id="rpanel"></div></div></section>`;
  const seg=$('mSeg');seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.c===MAPCAT);b.onclick=()=>{MAPCAT=b.dataset.c;seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pillMove(seg);drawMarkers();};});requestAnimationFrame(()=>pillMove(seg));
  loadLeaflet().then(()=>{if(VIEW!=='map')return;$('mapmsg').remove();MAP=L.map('map',{zoomControl:true,attributionControl:true}).setView([51.3,19.2],6);
-  TILE=L.tileLayer(tileUrl(),{maxZoom:18,subdomains:'abcd',attribution:'© OpenStreetMap, © CARTO'}).addTo(MAP);
+  TILE=L.tileLayer(tileUrl(),{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(MAP);
   drawMarkers();}).catch(()=>{const m=$('mapmsg');if(m)m.innerHTML='<div><b>Карта не завантажилась</b><br>Перевір інтернет і відкрий вкладку ще раз.</div>';});}
 let LAY=null,RTL=null,ME=null,MELAY=null,MAPROUTE=null;
 const scCol=s=>s>=9?'var(--good)':s>=8?'var(--ok)':s>=7?'var(--mid)':'var(--bad)';
@@ -1000,7 +1006,7 @@ let MINI=null;
 async function miniMap(r){const box=$('fmini');if(!box)return;try{await loadLeaflet();}catch(e){box.innerHTML='<div class="mapmsg"><div>Карта не завантажилась</div></div>';return;}
  if(MINI){MINI.remove();MINI=null;}const to=carLL(r);if(!to)return;
  MINI=L.map(box,{zoomControl:false,attributionControl:false,scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false}).fitBounds(L.latLngBounds([HOME,to]).pad(.35));
- L.tileLayer(tileUrl(),{maxZoom:18,subdomains:'abcd'}).addTo(MINI);
+ L.tileLayer(tileUrl(),{maxZoom:18,attribution:''}).addTo(MINI);
  L.marker(HOME,{icon:L.divIcon({className:'hpin',iconSize:[0,0],html:'<span class="hd"></span><span class="hl">Дім</span>'})}).addTo(MINI);
  L.marker(to,{icon:pinIcon(r)}).addTo(MINI);
  const rt=await osrm(HOME,to);if(!MINI)return;const line=rt?rt.line:[HOME,to];
@@ -1073,7 +1079,7 @@ const THEMES=['auto','light','dark'],THN={auto:['auto','Тема як на пр�
 let THEME=LS.get('carsTheme','auto');if(!THEMES.includes(THEME))THEME='auto';
 const isLight=()=>THEME==='light'||(THEME==='auto'&&matchMedia('(prefers-color-scheme: light)').matches);
 function themeApply(){const e=document.documentElement;if(THEME==='auto')delete e.dataset.theme;else e.dataset.theme=THEME;const b=$('thBtn');if(b){b.innerHTML=`<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">${TI[THEME]}</svg>`;b.title=THN[THEME][1];b.setAttribute('aria-label',THN[THEME][1]);}if(MAP&&TILE){TILE.setUrl(tileUrl());}if(MINI)MINI.eachLayer(l=>{if(l.setUrl)l.setUrl(tileUrl());});}
-const tileUrl=()=>`https://{s}.basemaps.cartocdn.com/${isLight()?'rastertiles/voyager':'dark_all'}/{z}/{x}/{y}{r}.png`;
+const tileUrl=()=>'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 let TILE=null;
 matchMedia('(prefers-color-scheme: light)').addEventListener('change',()=>{if(THEME==='auto')themeApply();});
 async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.indexOf(THEME)+1)%3];LS.set('carsTheme',THEME);themeApply();toast(THN[THEME][1]);};
