@@ -610,6 +610,7 @@ textarea.note:focus{border-color:var(--gold)}
 .bnav button em{position:absolute;margin:-4px 0 0 22px;font-style:normal;font-size:10px;background:var(--bad);color:#fff;border-radius:9px;padding:0 5px;line-height:15px}.bnav button em:empty{display:none}.bnav button{position:relative}
 @media (max-width:860px){.trv{padding:18px 16px 120px}.trgrid{grid-template-columns:1fr}.trmapw{position:relative;top:0;order:-1}.tmap{height:300px;min-height:0}
  .trnums{grid-template-columns:repeat(2,1fr)}.trcard{grid-template-columns:56px minmax(0,1fr) auto}.trimg{display:none}.trset input,.trset select{min-width:0;width:100%}.trset label{flex:1 1 140px}}
+.ver{text-align:center;color:var(--dim);font-size:12px;margin-top:30px}
 /* ---------- bottom nav (mobile) ---------- */
 .bnav{display:none}
 @media (max-width:1180px){.tbl .c-sv,.tbl .c-fc{display:none}.bignum{font-size:180px}}
@@ -725,6 +726,7 @@ function go(v,push=true){if(!['showroom','table','board','map','trip'].includes(
 function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
 function counts(){tripBadge();const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
 
+const VER='07.12 · 21:00';
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
 function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
@@ -746,7 +748,7 @@ function vShow(el){SH.list=picks();SH.N=SH.list.length;SH.mob=innerWidth<860;if(
   ${fresh.length?row('Нові в таблиці',`Додані за останні 3 дні`,fresh,'table:added'):''}
   ${row('Найкращі кросовери','Будь-яка відстань',suvs,'table:suv')}
   ${row('Варто поїхати далі','Сильні машини за 200+ км',far,'table')}
-  <div style="height:120px"></div>`;
+  <div class="ver">Версія сайту ${VER}</div><div style="height:120px"></div>`;
  el.querySelectorAll('.rowh .more').forEach(b=>b.onclick=()=>{const [v,x]=b.dataset.go.split(':');if(x==='suv'){T.cat='suv';}if(x==='added'){T.sort='added';T.dir=-1;}go(v);});
  el.querySelectorAll('.mini').forEach(m=>m.onclick=()=>openCar(m.dataset.id));
  $('sPv').onclick=()=>shStep(-1);$('sNx').onclick=()=>shStep(1);
