@@ -476,7 +476,7 @@ textarea.note:focus{border-color:var(--gold)}
 
 
 .leaflet-container:after{content:'';position:absolute;inset:0;z-index:450;pointer-events:none;box-shadow:inset 0 0 90px rgba(var(--glass),.75)}
-.cpin .pp{position:absolute;transform:translate(-50%,calc(-100% - 7px));display:flex;align-items:center;justify-content:center;min-width:40px;height:26px;padding:0 8px;border-radius:9px;background:rgba(var(--glass),.94);border:2px solid var(--c);color:var(--c);font:13px var(--disp);box-shadow:0 6px 16px rgba(0,0,0,.4),0 0 16px color-mix(in srgb,var(--c) 35%,transparent);transition:transform .25s cubic-bezier(.3,1.6,.5,1);cursor:pointer;white-space:nowrap}
+.cpin .pp{position:absolute;width:max-content;transform:translate(-50%,calc(-100% - 7px));display:flex;align-items:center;justify-content:center;min-width:40px;height:26px;padding:0 8px;border-radius:9px;background:rgba(var(--glass),.94);border:2px solid var(--c);color:var(--c);font:13px var(--disp);box-shadow:0 6px 16px rgba(0,0,0,.4),0 0 16px color-mix(in srgb,var(--c) 35%,transparent);transition:transform .25s cubic-bezier(.3,1.6,.5,1);cursor:pointer;white-space:nowrap}
 .cpin .pp:after{content:'';position:absolute;left:50%;bottom:-8px;margin-left:-6px;border:6px solid transparent;border-top-color:var(--c);border-bottom:0}
 .cpin .pp b{font-weight:400}
 .pl-mask{fill:var(--mapout);fill-opacity:1}
@@ -493,6 +493,8 @@ textarea.note:focus{border-color:var(--gold)}
 .ct.t2{display:none}.z7 .ct.t2{display:block}.ct.t3{display:none}.z8 .ct.t3{display:block}.z10 .ct{display:none}
 .cpin .pp s{display:none;text-decoration:none;font:700 11px var(--text);color:var(--ink);margin-left:6px;white-space:nowrap}.z8 .cpin .pp s{display:inline}
 .mpl .mpc{font:700 11px var(--text);color:var(--gold);padding:8px 6px 2px}.mpl .zb{width:100%;margin:2px 0 6px}
+.cpin .pp .pth{display:none}.z95 .cpin .pp .pth{display:block;width:46px;height:30px;object-fit:cover;border-radius:5px;margin:0 7px 0 -4px}.z95 .cpin .pp{height:40px;padding:0 9px 0 6px}
+.cpin .pp s u{text-decoration:none;color:var(--ink);font-weight:800}
 .cpin .pp i{font:700 11px var(--text);font-style:normal;opacity:.7;margin-left:4px}
 .mpl{padding:10px 8px 8px;max-height:340px;overflow:auto;width:300px;max-width:78vw}
 .mpl .mh{font-weight:800;padding:0 6px 8px}.mpl .mh .muted{font-weight:500;font-size:12px;margin-left:6px}
@@ -646,6 +648,71 @@ textarea.note:focus{border-color:var(--gold)}
 }
 @media (max-width:520px){.hbtn .tx{display:none}.dtitle h3{font-size:24px}.dtitle .big{font-size:38px}.dbody{padding:16px 16px 40px}.pgrid{grid-template-columns:1fr}}
 
+/* ===== Рентген ===== */
+.xr{max-width:1100px;margin:0 auto;padding:28px 24px 140px}
+.xhead{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:18px}.xhead h2{font:30px var(--disp);margin:0 0 6px}.xhead p{margin:0;max-width:640px;line-height:1.5}
+.xbadge{flex:none;border:1px solid var(--line2);border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px;color:var(--gold)}
+.xin{border:1.5px dashed var(--line2);border-radius:18px;padding:14px;background:rgba(var(--hl),.03);transition:border-color .2s,background .2s}.xin.drag{border-color:var(--gold);background:rgba(var(--hl),.07)}
+.xin textarea{width:100%;min-height:96px;resize:vertical;border:1px solid var(--line);border-radius:12px;background:var(--inp);color:var(--ink);padding:12px;font:15px/1.45 var(--text);box-sizing:border-box}
+.xbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}.xfile{cursor:pointer}
+.xdrop{margin-top:8px;font-size:13px;color:var(--dim)}
+.xprog{position:relative;margin-top:12px;height:30px;border-radius:9px;background:rgba(var(--hl),.06);overflow:hidden}.xprog i{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));opacity:.35;transition:width .3s}.xprog span{position:relative;display:block;padding:6px 12px;font-size:13px;font-weight:700}
+#xres{margin-top:18px;display:grid;gap:14px}
+.xgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}
+.xcard{position:relative;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:16px 18px;min-width:0}.xcard h4{margin:0 0 10px;font:16px var(--disp);display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.xcard h4 .c{font:12px var(--text);color:var(--dim)}
+.xempty{line-height:1.55}
+.xbig{font:64px/1 var(--disp);margin:6px 0 4px}.xbig.sm{font-size:34px;margin:8px 0}
+.xcon{display:grid;gap:6px;margin-top:12px}.xcon div{display:grid;grid-template-columns:minmax(0,1fr) 90px 42px;gap:8px;align-items:center;font-size:13px}.xcon span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xcon i{height:6px;border-radius:4px;background:rgba(var(--hl),.08);position:relative}.xcon i:after{content:'';position:absolute;top:0;bottom:0;left:0;width:var(--w);background:var(--c);border-radius:4px}.xcon b{text-align:right}
+.xgauge{position:relative;height:10px;border-radius:6px;margin:12px 0 22px;background:linear-gradient(90deg,var(--good),var(--gold) 50%,var(--bad))}.xgauge i{position:absolute;top:-5px;width:4px;height:20px;margin-left:-2px;border-radius:3px;background:var(--ink);box-shadow:0 0 0 2px var(--card)}.xgauge span{position:absolute;top:14px;font-size:11px;color:var(--dim)}.xgauge span:last-child{right:0}
+.xoff{margin-top:10px;font-size:15px}.xoff b{color:var(--gold);font-size:18px}
+.xform{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.xform label{display:grid;gap:3px;font-size:12px;color:var(--dim);min-width:0}.xform input{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:9px;background:var(--inp);color:var(--ink);padding:8px 9px;font:600 14px var(--text)}.xform input:placeholder-shown{border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+.xfl{list-style:none;margin:0;padding:0;display:grid;gap:8px}.xfl li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}.xfl i{flex:none;width:20px;height:20px;border-radius:50%;color:#fff;font:800 11px/20px var(--text);text-align:center;font-style:normal;margin-top:1px}
+.xvin{margin:8px 0 0;padding-left:18px;line-height:1.5}
+.xdup{border:1.5px solid var(--gold);border-radius:16px;padding:12px 16px;background:color-mix(in srgb,var(--gold) 10%,transparent);line-height:1.6}
+.xsim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.xsim .mini{display:grid;gap:3px;text-align:left;border:1px solid var(--line);border-radius:12px;padding:8px;background:transparent;color:var(--ink);cursor:pointer;min-width:0}.xsim img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px}.xsim span,.xsim em{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.xsim em{color:var(--dim);font-style:normal}
+.xadd{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.xadd>div{flex:1 1 220px}.xadd label{cursor:pointer}
+.xacts{display:flex;flex-wrap:wrap;gap:8px}
+.xhist{margin-top:26px}.xhist #xhl{display:grid;gap:6px}.xh{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);border-radius:12px;padding:9px 12px;background:transparent;color:var(--ink);cursor:pointer}.xh b{font:18px var(--disp)}.xh span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.xh em{font-style:normal;font-size:12px;color:var(--dim)}
+.xfoot{margin-top:16px;font-size:12.5px;line-height:1.5}
+.xtab{animation:xglow 2.4s ease-in-out 3}@keyframes xglow{50%{box-shadow:0 0 18px color-mix(in srgb,var(--gold) 60%,transparent)}}
+.bd.loc{background:color-mix(in srgb,var(--blue) 18%,transparent);color:var(--blue)}
+.dloc{border:1px dashed var(--blue);border-radius:14px;padding:12px 14px;display:grid;gap:4px;line-height:1.45}
+.dmk{border:1px solid var(--line);border-radius:14px;padding:12px 14px}.dmk>div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.dmk>div:first-child b{font:20px var(--disp)}.dmk .xgauge{margin:10px 0 20px}.dmk-r{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.btn.sm{padding:7px 12px;font-size:13px}.btn[disabled]{opacity:.5;pointer-events:none}
+body.xun .bnav button{min-width:0}
+@media (max-width:860px){.xr{padding:18px 16px 120px}.xgrid{grid-template-columns:1fr}.xform{grid-template-columns:repeat(2,minmax(0,1fr))}.xsim{grid-template-columns:repeat(3,minmax(0,1fr))}.xbig{font-size:52px}.xhead h2{font-size:24px}body.xun .bnav button{font-size:10px;padding-left:0;padding-right:0}}
+@media (max-width:420px){.xsim{grid-template-columns:1fr 1fr}.xsim .mini:nth-child(3){display:none}}
+/* ===== Режим огляду ===== */
+#insp{position:fixed;inset:0;z-index:90;display:none;background:var(--bg)}#insp.on{display:block;animation:ifade .25s ease}@keyframes ifade{from{opacity:0;transform:translateY(12px)}}
+body.inson{overflow:hidden}
+.iwrap{height:100%;display:flex;flex-direction:column;max-width:1000px;margin:0 auto}
+.ihead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px 8px}.ihead>div{display:grid;gap:2px;min-width:0}.ihead b{font:18px var(--disp);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.itabs{display:flex;gap:6px;padding:4px 18px 10px}.itabs button{flex:1;border:1px solid var(--line2);background:transparent;color:var(--ink);border-radius:12px;padding:10px 6px;font:700 14px var(--text);cursor:pointer}.itabs button.on{background:var(--gold);border-color:var(--gold);color:var(--onink)}
+.ibody{flex:1;overflow:auto;padding:6px 18px 40px;-webkit-overflow-scrolling:touch}
+.ibodywrap{display:grid;grid-template-columns:minmax(220px,320px) minmax(0,1fr);gap:22px;align-items:start}
+.icar{width:100%;max-height:calc(100dvh - 170px)}.ishell{fill:rgba(var(--hl),.05);stroke:var(--line2);stroke-width:1.5}.iglass{fill:rgba(var(--hl),.12)}
+.ipan{fill:color-mix(in srgb,var(--pc) 55%,rgba(var(--hl),.06));stroke:var(--line2);stroke-width:1.2;cursor:pointer;transition:fill .25s}.ipan:hover{stroke:var(--gold)}.ipan.sel{stroke:var(--gold);stroke-width:3}
+.ipt{font:700 13px var(--text);fill:var(--ink);text-anchor:middle;dominant-baseline:middle;pointer-events:none}
+.iside{display:grid;gap:12px;min-width:0}.ilg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mut)}.ilg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.ihint{line-height:1.5;color:var(--mut)}
+.ipop{border:1px solid var(--gold);border-radius:16px;padding:14px;background:var(--card);display:grid;gap:10px}.ipop-h{display:flex;justify-content:space-between;align-items:center}.ipop-h b{font:17px var(--disp)}
+.ith{display:grid;gap:4px;font-size:12px;color:var(--dim)}.ith input{font:700 22px var(--text);padding:10px 12px;border-radius:10px;border:1px solid var(--line2);background:var(--inp);color:var(--ink);width:100%;box-sizing:border-box}
+.ichips,.idef{display:flex;flex-wrap:wrap;gap:6px}.ichips button,.idef button{border:1px solid var(--line2);background:transparent;color:var(--ink);border-radius:999px;padding:7px 12px;font:600 13px var(--text);cursor:pointer}.ichips button.on,.idef button.on{background:var(--gold);border-color:var(--gold);color:var(--onink)}
+.iph{display:flex;gap:6px;flex-wrap:wrap}.iph img{width:76px;height:56px;object-fit:cover;border-radius:8px}
+.isum{line-height:1.6}
+.iprog{position:sticky;top:0;z-index:2;height:28px;border-radius:9px;background:var(--bg3);overflow:hidden;margin-bottom:10px}.iprog i{position:absolute;inset:0 auto 0 0;background:var(--good);opacity:.45;transition:width .3s}.iprog span{position:relative;display:block;padding:5px 12px;font:700 13px var(--text)}
+.isec{margin:14px 0}.isec h4{font:16px var(--disp);margin:0 0 8px}
+.iit{display:flex;gap:12px;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:6px;transition:border-color .2s,background .2s}.iit>div:first-child{display:grid;gap:2px;min-width:0;line-height:1.35}.iit .muted{font-size:12.5px}
+.iit.v1{border-color:color-mix(in srgb,var(--good) 50%,transparent)}.iit.v2{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 7%,transparent)}
+.iyn{display:flex;gap:6px;flex:none}.iyn button{width:44px;height:40px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--ink);font:800 17px var(--text);cursor:pointer}.iyn button[data-v="1"].on{background:var(--good);border-color:var(--good);color:#fff}.iyn button[data-v="2"].on{background:var(--bad);border-color:var(--bad);color:#fff}
+.iverd{border:2px solid var(--vc);border-radius:18px;padding:16px 18px;background:color-mix(in srgb,var(--vc) 9%,transparent);display:grid;gap:4px}.iverd b{font:30px var(--disp);color:var(--vc)}.iverd p{margin:0;line-height:1.5}
+.igrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.igrid>div{border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:3px;min-width:0}.igrid b{font:22px var(--disp)}.igrid em{font-style:normal;font-size:12px;color:var(--dim)}
+.ixc{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);border-radius:12px;padding:9px 12px;margin-bottom:6px;background:transparent;color:var(--ink);cursor:pointer}.ixc.on{border-color:var(--gold)}.ixc b{font:18px var(--disp)}.ixc span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ixc em{font-style:normal;font-size:12px;font-weight:700}
+.insb{border-color:color-mix(in srgb,var(--gold) 55%,transparent)}
+@media (max-width:700px){.ibodywrap{grid-template-columns:1fr}.icar{max-height:52dvh;display:block;margin:0 auto}.igrid{grid-template-columns:1fr 1fr}.igrid>div:last-child{grid-column:1/-1}.ihead{padding:12px 16px 6px}.itabs{padding:4px 16px 8px}.ibody{padding:4px 16px 40px}.iverd b{font-size:24px}}
+
+@media (max-width:1320px){body.xun .hstat{display:none}}@media (max-width:1100px){body.xun .tabs button{padding:8px 11px;font-size:13.5px}}
 </style>
 </head>
 <body>
@@ -662,7 +729,7 @@ textarea.note:focus{border-color:var(--gold)}
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-hidden="true"><div class="dhead"><span id="dhk" class="muted"></span><button class="x" id="dX" aria-label="Закрити">×</button></div><div class="dbody" id="dbody"></div></aside>
 <div class="cmpbar" id="cmpbar"><span id="cmpn"></span><button class="go" id="cmpGo">Порівняти</button><button class="cl" id="cmpCl">Очистити</button></div>
-<div id="modal"></div><div id="lbx"></div><div id="swv"></div>
+<div id="insp"></div><div id="modal"></div><div id="lbx"></div><div id="swv"></div>
 <div class="toast" id="toast" role="status"></div>
 <canvas id="fx"></canvas>
 <script>
@@ -676,7 +743,7 @@ let R=[];const BY={};
 const TODAY=Date.now();
 const idOf=u=>(u.match(/ID[0-9A-Za-z]+/)||[u])[0];
 const col=s=>s>=9?'var(--good)':s>=8?'var(--ok)':s>=7?'var(--mid)':'var(--bad)';
-const IM=(u,s)=>u?u+';s='+s:'';
+const IM=(u,s)=>u?(/^(blob|data):/.test(u)?u:u+';s='+s):'';
 const GAL=r=>(r.imgs&&r.imgs.length)?r.imgs:(r.img?[r.img]:[]);
 const PH='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 10"><rect width="16" height="10" fill="#241f27"/></svg>');
 const img=(r,s,cls='')=>`<img ${cls?`class="${cls}"`:''} src="${r.img?IM(r.img,s):PH}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='${PH}'">`;
@@ -698,7 +765,7 @@ const STAMP={1:['✉️ Написав','var(--blue)'],2:['📞 Дзвонив',
 const isMine=r=>{const m=my(r.url);return !!(m.fav||m.st||m.note);};
 function badges(r,o={}){const m=my(r.url);const b=[];
  if(r.status==='sold')b.push('<span class="bd sold">продано</span>');
- if(isNew(r))b.push('<span class="bd new">нове</span>');
+ if(r.loc)b.push(`<span class="bd loc">🩻 ${r.cloud?'додано тобою':'лише в тебе'}</span>`);else if(isNew(r))b.push('<span class="bd new">нове</span>');
  if(r.pp&&r.pp!==r.price)b.push(`<span class="bd ${r.price<r.pp?'dn':'up'}" title="Було ${fmt(r.pp)} zł">${r.price<r.pp?'↓':'↑'} ${fmt(Math.abs(r.price-r.pp))}</span>`);
  if(m.st)b.push(`<span class="bd st st${m.st}">${STI[m.st]} ${STL[m.st]}</span>`);
  else if(m.fav&&!o.nofav)b.push('<span class="bd fv">★ обране</span>');
@@ -717,16 +784,16 @@ const active=()=>R.filter(r=>r.status!=='sold');
 
 // ================= НАВІГАЦІЯ =================
 let VIEW='showroom';
-function go(v,push=true){if(!['showroom','table','board','map','trip'].includes(v))v='showroom';VIEW=v;if(v!=='trip'&&TMAP){TMAP.remove();TMAP=null;}
+function go(v,push=true){if(!['showroom','table','board','map','trip','xray'].includes(v)||(v==='xray'&&!XU))v='showroom';VIEW=v;if(v!=='trip'&&TMAP){TMAP.remove();TMAP=null;}
  document.querySelectorAll('[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===v));pillMove($('tabs'));
  const a=$('app');a.innerHTML='';const d=document.createElement('div');d.className='view';a.appendChild(d);
- ({showroom:vShow,table:vTable,board:vBoard,map:vMap,trip:vTrip})[v](d);
+ ({showroom:vShow,table:vTable,board:vBoard,map:vMap,trip:vTrip,xray:vXray})[v](d);
  if(push){try{history.replaceState(null,'','#'+v);}catch(e){}}
  window.scrollTo({top:0});}
 function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
 function counts(){tripBadge();const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
 
-const VER='07.12 · 21:00';
+const VER='07.12 · 21:30';
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
 function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
@@ -805,7 +872,7 @@ const MOODS={calm:{c:['#eafff3','#3ee07a','#38d6d0','#5aa0ff','#b07cff'],v:.3,n:
 const moodOf=s=>s>=9?'calm':s>=8?'ok':'tense';
 const hexRgb=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
 const BEAMS=new Set();let BRAF=0;
-function beamAttach(el,score){if(!el)return;let b=el._beam;if(!b){const cv=document.createElement('canvas');cv.className='bcv';cv.setAttribute('aria-hidden','true');const gv=document.createElement('canvas');gv.className='bcv bglow';gv.setAttribute('aria-hidden','true');b=el._beam={el,cv,gv,cells:null,w:0,h:0,h0:Math.random(),mix:null,host:el.closest('.ring')?el.closest('.scene'):null};if(b.host){gv.classList.add('bfloat');gv.style.visibility='hidden';}BEAMS.add(b);}
+function beamAttach(el,score){if(!el)return;let b=el._beam;if(!b){const cv=document.createElement('canvas');cv.className='bcv';cv.style.visibility='hidden';cv.setAttribute('aria-hidden','true');const gv=document.createElement('canvas');gv.className='bcv bglow';gv.setAttribute('aria-hidden','true');b=el._beam={el,cv,gv,cells:null,w:0,h:0,h0:Math.random(),mix:null,host:el.closest('.ring')?el.closest('.scene'):null};if(b.host){gv.classList.add('bfloat');gv.style.visibility='hidden';}BEAMS.add(b);}
  if(!b.cv.isConnected){if(b.host)b.host.prepend(b.gv);else el.appendChild(b.gv);el.appendChild(b.cv);}BEAMS.add(b);
  const m=MOODS[moodOf(score)];b.target=m;if(!b.mix)b.mix={c:m.c.map(hexRgb),v:m.v,n:m.n};b.boost=1.6;if(!BRAF)BRAF=requestAnimationFrame(beamLoop);}
 function beamLayout(b){const W=b.el.offsetWidth,H=b.el.offsetHeight;if(!W||!H)return false;if(W===b.w&&H===b.h&&b.cells)return true;b.w=W;b.h=H;
@@ -824,7 +891,7 @@ function beamLayout(b){const W=b.el.offsetWidth,H=b.el.offsetHeight;if(!W||!H)re
 function beamLoop(t){BRAF=0;let any=false;
  for(const b of BEAMS){if(!b.el.isConnected){b.gv.remove();BEAMS.delete(b);continue;}if(!beamLayout(b))continue;any=true;
   const m=b.mix,tg=b.target;m.c=m.c.map((c,i)=>{const g=hexRgb(tg.c[i]);return c.map((v,k)=>v+(g[k]-v)*.04);});m.v+=(tg.v-m.v)*.04;m.n=tg.n;b.boost=Math.max(1,b.boost*.985);
-  const ctx=b.ctx;ctx.clearRect(0,0,b.cv.width,b.cv.height);const T=.36,head=(b.h0+t/1000*m.v*.18)%1;const fl=(t/90|0);
+  const ctx=b.ctx;ctx.clearRect(0,0,b.cv.width,b.cv.height);if(b.cv.style.visibility)b.cv.style.visibility='';const T=.36,head=(b.h0+t/1000*m.v*.18)%1;const fl=(t/90|0);
   for(const [x,y,d,p,th] of b.cells){let best=0,sb=0;for(let k=0;k<m.n;k++){let s=(head+k/m.n-p)%1;if(s<0)s+=1;if(s<T){const I=Math.pow(1-s/T,1.6);if(I>best){best=I;sb=s/T;}}}
    let I=best*Math.exp(-Math.abs(d-.5)/3.2)*1.8*b.boost;const sp=((x*13+y*7+fl)%97)/97;I+=sp>.985?.5:0;
    if(I<=th*.9)continue;const cs=m.c,f=sb*(cs.length-1),i=Math.min(cs.length-2,f|0),u=f-i;const c=cs[i].map((v,k)=>v+(cs[i+1][k]-v)*u|0);
@@ -1014,7 +1081,8 @@ function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url
  <div><div class="dtitle"><h3>${esc(r.n)}</h3><span class="big" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div>
  <div class="dmeta">${esc(r.eng)} · ${esc(r.gb)} · ${esc(r.fuel)}${r.color?` · ${esc(r.color)}`:''}</div><div style="display:flex;gap:6px;flex-wrap:wrap">${badges(r,{nofav:1})}${r.pot?`<span class="bd st3">може бути ${r.pot.toFixed(1)}</span>`:''}</div></div>
  <div class="fwrap" id="fwrap"><div class="facts"><div><span>Ціна</span><b>${fmt(r.price)} zł</b>${r.pp&&r.pp!==r.price?`<span>було ${fmt(r.pp)}</span>`:''}</div><div><span>Рік</span><b>${r.year}</b></div><div><span>Пробіг</span><b>${fmt(r.km)} км</b></div><div><span>Розхід</span><b>${r.fc!=null?r.fc.toFixed(1)+' л':'—'}</b>${fuelZl(r)!=null?`<span>≈${Math.round(fuelZl(r))} zł / 100 км</span>`:''}</div><div><span>Обслуговування</span><b>${r.sv!=null?SVL[r.sv]:'—'}</b></div><div><span>Походження</span><b>${esc(r.origin)}</b></div></div></div>
- <div class="dacts"><a class="btn gold" href="${r.url}" target="_blank" rel="noopener">Оголошення на OTOMOTO ↗</a><button class="btn fav ${m.fav?'on':''}" id="dFav"><span class="film"></span><span class="lbl">${m.fav?'★ В обраному':'☆ В обране'}</span></button><button class="btn ${CMP.includes(r.url)?'on':''}" data-cmp="${r.url}" id="dCmp">⚖ ${CMP.includes(r.url)?'У порівнянні':'Порівняти'}</button><button class="btn ${inTrip(r.url)?'on':''}" id="dTrip">🧭 ${inTrip(r.url)?'У поїздці':'В поїздку'}</button><button class="btn" id="dPl">🇵🇱 Питання продавцю</button><button class="btn" id="dSh">🔗 Посилання</button></div>
+ ${r.loc?`<div class="dloc"><b>Додано тобою через Рентген</b><span class="muted">${r.cloud?'Видно на всіх твоїх пристроях у claude.ai. На hsscle.github.io з\'явиться після нічного оновлення (щодня о 2:00), тоді ж я перевірю оцінку.':'Видно тільки на цьому пристрої. Перешли мені, і я закріплю її для всіх.'}</span><div class="xbtns"><button class="btn sm gold" id="dLocS">📨 Відправити Claude</button><button class="btn sm ghost" id="dLocX">Прибрати</button></div></div>`:''}${marketHTML(r)}
+ <div class="dacts"><a class="btn gold" href="${r.url}" target="_blank" rel="noopener">Оголошення на OTOMOTO ↗</a><button class="btn fav ${m.fav?'on':''}" id="dFav"><span class="film"></span><span class="lbl">${m.fav?'★ В обраному':'☆ В обране'}</span></button><button class="btn ${CMP.includes(r.url)?'on':''}" data-cmp="${r.url}" id="dCmp">⚖ ${CMP.includes(r.url)?'У порівнянні':'Порівняти'}</button><button class="btn ${inTrip(r.url)?'on':''}" id="dTrip">🧭 ${inTrip(r.url)?'У поїздці':'В поїздку'}</button><button class="btn" id="dPl">🇵🇱 Питання продавцю</button><button class="btn insb" id="dIns">🔦 Режим огляду${INS[r.url]?' · '+insVerdict(r).t.toLowerCase():''}</button><button class="btn" id="dSh">🔗 Посилання</button></div>
  <div class="sect"><h4>Мій статус</h4><div class="stsel" id="dSt">${STL.map((t,i)=>`<button data-s="${i}" class="${(+m.st||0)===i?'on':''}">${i?STI[i]+' '+t:'Без статусу'}</button>`).join('')}</div><textarea class="note" id="dNote" placeholder="Моя нотатка: що сказав продавець, що побачив на огляді…">${esc(m.note||'')}</textarea></div>
  ${r.sum?`<div class="sect"><h4>Підсумок</h4><div class="sumbox">${r.sum}</div></div>`:''}
  ${r.pros&&r.pros.length?`<div class="sect pros"><h4 style="color:var(--good)">Плюси</h4><ul>${r.pros.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
@@ -1033,7 +1101,7 @@ function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url
   if(s===3)celebrate('Огляд записано!',r.n);else if(s)toast(STI[s]+' '+STL[s]);refresh();});
  $('dNote').oninput=e=>{setMy(r.url,'note',e.target.value.trim()?e.target.value:'');};
  $('dNote').onchange=()=>refresh();
- $('dPl').onclick=()=>copyTxt(plText(r),'Питання скопійовано — встав у чат OTOMOTO');
+ $('dPl').onclick=()=>copyTxt(plText(r),'Питання скопійовано — встав у чат OTOMOTO');$('dIns').onclick=()=>insOpen(r.id);if($('dLocS'))$('dLocS').onclick=()=>{const X=xRun(Object.assign({},r.xo));copyTxt(toClaude(X),'Скопійовано — встав мені в чат, і я закріплю її для всіх');};if($('dLocX'))$('dLocX').onclick=()=>{const b=$('dLocX');if(b.dataset.c!=='1'){b.dataset.c='1';b.textContent='Точно прибрати?';return;}xRemove(r);};if($('dOff'))$('dOff').onclick=()=>copyTxt(plOfferCar(r),'Повідомлення для торгу скопійовано');
  $('dSh').onclick=()=>copyTxt(SHARE+'#car='+r.id,'Посилання на цю машину скопійовано');
  $('dTrip').onclick=()=>{if(tripToggle(r.url)){TRIP.auto=true;tripSave();const b=$('dTrip');b.classList.toggle('on',inTrip(r.url));b.textContent='🧭 '+(inTrip(r.url)?'У поїздці':'В поїздку');}};
  $('fHead').onclick=()=>{const f=$('fold');const o=f.classList.toggle('open');$('fHead').setAttribute('aria-expanded',o);if(o){if(!MINI||MINI._container!==$('fmini'))setTimeout(()=>miniMap(r),350);else setTimeout(()=>MINI.invalidateSize(),900);setTimeout(()=>f.scrollIntoView({block:'nearest',behavior:'smooth'}),500);}};
@@ -1096,7 +1164,7 @@ function declutter(c){const occ=[...c.querySelectorAll('.ct .n,.cpin .pp')].map(
  c.querySelectorAll('.vl span').forEach(s=>{s.style.visibility='';const r=s.getBoundingClientRect();if(!r.width)return;if(occ.some(q=>q.left<r.right+4&&q.right>r.left-4&&q.top<r.bottom+2&&q.bottom>r.top-2))s.style.visibility='hidden';});}
 let LAY=null,RTL=null,ME=null,MELAY=null,MAPROUTE=null;
 const scCol=s=>s>=9?'var(--good)':s>=8?'var(--ok)':s>=7?'var(--mid)':'var(--bad)';
-function carLL(r){const c=CITY[r.city];return c?[c[0],c[1]]:null;}
+function carLL(r){if(r.ll&&r.ll.length===2)return r.ll;const c=CITY[r.city];return c?[c[0],c[1]]:null;}
 function pinIcon(r){return L.divIcon({className:'cpin',iconSize:[0,0],html:`<span class="pp" style="--c:${scCol(r.score)}"><b>${r.score.toFixed(1)}</b></span>`});}
 let PINL=null,PINMK={};
 const carPop=r=>`<div class="mpop">${img(r,'480x0')}<div class="b"><div style="display:flex;justify-content:space-between;gap:8px"><span class="n">${esc(r.n)}</span><span class="sc" style="color:${scCol(r.score)};font-size:20px">${r.score.toFixed(1)}</span></div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div><div class="m">${esc(r.city)}</div><div class="pb"><button class="btn gold" data-route="${r.id}">Маршрут від мене</button><button class="btn" data-open="${r.id}">Детальніше</button></div></div></div>`;
@@ -1110,11 +1178,13 @@ function drawMarkers(){if(!MAP||!window.L)return;if(LAY)LAY.remove();LAY=L.layer
  MAP._groups=Object.values(by);MAP.off('zoomend',renderPins);MAP.on('zoomend',renderPins);renderPins();
  if(MAPFOCUS){const id=MAPFOCUS;MAPFOCUS=null;const r=BY[id];const c=r&&CITY[r.city];if(c){MAP.flyTo(c,10,{duration:1.2});setTimeout(()=>{const mk=PINMK[id];if(mk)mk.openPopup();},1400);}}
  if(MAPROUTE){const id=MAPROUTE;MAPROUTE=null;setTimeout(()=>routeTo(id),500);}}
+const shortN=n=>n.split(' ').slice(0,2).join(' ');
 function renderPins(){if(!MAP||!MAP._groups)return;if(PINL)PINL.remove();PINL=L.layerGroup().addTo(MAP);PINMK={};
+ const Z=MAP.getZoom(),TW=Z>=9.5?170:Z>=8?150:54,TH=Z>=9.5?78:34;MAP.getContainer().classList.toggle('z95',Z>=9.5);
  const gs=MAP._groups.map(g=>({ll:g.ll,cars:g.cars,best:Math.max(...g.cars.map(r=>r.score)),p:MAP.latLngToLayerPoint(g.ll)})).sort((a,b)=>b.best-a.best);const cl=[];
- gs.forEach(g=>{const t=cl.find(c=>Math.abs(c.p.x-g.p.x)<(MAP.getZoom()>=8?130:54)&&Math.abs(c.p.y-g.p.y)<34);if(t){t.cars.push(...g.cars);t.lls.push(g.ll);}else cl.push({p:g.p,ll:g.ll,lls:[g.ll],cars:[...g.cars],best:g.best});});
+ gs.forEach(g=>{const t=cl.find(c=>Math.abs(c.p.x-g.p.x)<TW&&Math.abs(c.p.y-g.p.y)<TH);if(t){t.cars.push(...g.cars);t.lls.push(g.ll);}else cl.push({p:g.p,ll:g.ll,lls:[g.ll],cars:[...g.cars],best:g.best});});
  cl.forEach(c=>{c.cars.sort((a,b)=>b.score-a.score);const n=c.cars.length;
-  const mk=L.marker(c.ll,{icon:L.divIcon({className:'cpin',iconSize:[0,0],html:`<span class="pp" style="--c:${scCol(c.best)}"><b>${c.best.toFixed(1)}</b>${n>1?`<i>+${n-1}</i>`:''}<s>${esc(c.cars[0].city.replace(/ \(.*\)/,''))}</s></span>`}),zIndexOffset:Math.round(c.best*50)}).addTo(PINL);
+  const mk=L.marker(c.ll,{icon:L.divIcon({className:'cpin',iconSize:[0,0],html:`<span class="pp" style="--c:${scCol(c.best)}">${c.cars[0].img?`<img class="pth" src="${IM(c.cars[0].img,'160x0')}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<b>${c.best.toFixed(1)}</b>${n>1?`<i>+${n-1}</i>`:''}<s><u>${esc(shortN(c.cars[0].n))}</u> ${esc(c.cars[0].city.replace(/ \(.*\)/,''))}</s></span>`}),zIndexOffset:Math.round(c.best*50)}).addTo(PINL);
   if(n===1)mk.bindPopup(carPop(c.cars[0]),{maxWidth:270,minWidth:250});
   else{const multi=c.lls.length>1;mk.bindPopup(listPop(c.cars,multi),{maxWidth:320,minWidth:270});if(multi)mk.on('popupopen',e=>{const z=e.popup.getElement().querySelector('[data-zoomin]');if(z)z.onclick=()=>{MAP.closePopup();MAP.flyToBounds(L.latLngBounds(c.lls).pad(.6),{maxZoom:11,duration:.8});};});}
   c.cars.forEach(r=>PINMK[r.id]=mk);});requestAnimationFrame(()=>declutter(MAP.getContainer()));}
@@ -1336,9 +1406,361 @@ function celebrate(t,s,ic='📅'){const r=document.createElement('div');r.classN
 function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const cv=$('fx');cv.width=innerWidth;cv.height=innerHeight;const g=cv.getContext('2d');const P=[...Array(140)].map(()=>({x:innerWidth/2,y:innerHeight/2,vx:(Math.random()-.5)*16,vy:-Math.random()*14-4,r:Math.random()*7+3,c:['#f0c879','#ffdf9e','#5fd08a','#8fb3ff','#d2263c','#f4efe8'][Math.random()*6|0],a:Math.random()*6,va:(Math.random()-.5)*.4}));let f=0;
  (function fr(){g.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.vx*=.99;p.a+=p.va;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle=p.c;g.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);g.restore();});if(++f<150)requestAnimationFrame(fr);else g.clearRect(0,0,cv.width,cv.height);})();}
 
+// ================= РЕНТГЕН ОГОЛОШЕННЯ (секрет: 3 рази натиснути на логотип) =================
+let XU=LS.get('carsXU',false),XH=LS.get('carsXr',[])||[],XCUR=null,XM=null;
+// ---- 1. ознаки машини: однакові для таблиці й для нового оголошення
+const FAMS=[['Mazda CX-5',/CX-?5/i],['Mazda CX-3',/CX-?3/i],['Mazda 6',/Mazda\s*6/i],['Mazda 3',/Mazda\s*3/i],['Kia Optima',/Optima|K5/i],['Kia Sportage',/Sportage/i],['Kia Ceed',/Ceed|Forte|Cee'd/i],['Hyundai Tucson',/Tucson|ix35/i],['Hyundai i40',/i40/i],['Hyundai i30',/i30/i],['Hyundai Elantra',/Elantra/i],['Hyundai Sonata',/Sonata/i],['Hyundai Ioniq',/Ioniq/i],['Ford Mondeo',/Mondeo/i],['Ford Fusion',/Fusion/i],['Ford Escape',/Escape|Kuga/i],['Renault Talisman',/Talisman/i],['VW Passat',/Passat/i],['Skoda Superb',/Superb/i],['Skoda Octavia',/Octavia/i],['Volvo S60',/S60|V60/i],['Toyota Corolla',/Corolla|Auris/i],['Toyota Avensis',/Avensis/i],['Toyota RAV4',/RAV-?4/i],['Toyota Camry',/Camry/i],['Honda Accord',/Accord/i],['Honda Civic',/Civic/i],['Fiat Tipo',/Tipo/i],['Subaru Legacy',/Legacy|Outback/i],['Nissan Qashqai',/Qashqai/i],['Suzuki Vitara',/Vitara|S-Cross/i],['Mitsubishi Outlander',/Outlander|ASX/i]];
+const BRANDS=['Mazda','Kia','Hyundai','Ford','Renault','Volkswagen','VW','Skoda','Škoda','Volvo','Toyota','Honda','Fiat','Subaru','Nissan','Suzuki','Mitsubishi','Opel','Peugeot','Citroen','Citroën','Seat','Audi','BMW','Mercedes-Benz','Mercedes','Cadillac','Lexus','Chevrolet','Dacia','Jeep','Chrysler','Dodge','Lincoln','Infiniti','Saab','Alfa Romeo','Mini','Cupra','Jaguar','Land Rover','Porsche','Tesla','SsangYong','Smart'];
+const brandN=b=>({VW:'Volkswagen','Škoda':'Skoda','Citroën':'Citroen','Mercedes':'Mercedes-Benz'}[b]||b);
+const famOf=(n,brand)=>{for(const [f,re] of FAMS)if(re.test(n)&&(!brand||f.split(' ')[0]===brandN(brand).replace('Volkswagen','VW')||f.startsWith(brand)))return f;for(const [f,re] of FAMS)if(re.test(n))return f;return (brand||n.split(' ')[0])+' *';};
+const gbT=(g,o)=>{g=g||'';if(/механ|Manual/i.test(g))return 'man';if(/PowerShift/i.test(g))return 'ps';if(/DSG|S.?tronic/i.test(g))return 'dsg';if(/DCT|EDC|робот|EGS|ETG/i.test(g))return 'dct';if(/CVT|варіатор|e-CVT|Multitronic|Lineartronic/i.test(g))return 'cvt';if(/Класичн|Автомат|Automat/i.test(g))return o&&o.infer?o.infer:'cls';return 'cls';};
+const GBN={cls:'класичний автомат',dct:'робот DCT',dsg:'DSG',ps:'PowerShift',cvt:'варіатор',man:'механіка'};
+function featOf(r){const e=r.eng||'';const cc=+(e.match(/(\d\.\d)/)||[0,0])[1]||null;const hp=+(e.match(/(\d{2,3})\s*к\.с/)||[0,0])[1]||null;
+ return {fam:r.fam||famOf(r.n),brand:brandN(r.brand||r.n.split(' ')[0]),year:r.year,km:r.km,cc,hp,fuel:/ГБО|LPG/.test(r.fuel)?'lpg':/Дизель/.test(r.fuel)?'d':/Гібрид/.test(r.fuel)?'h':'b',gb:gbT(r.gb),us:/США|Канада/.test(r.origin||''),turbo:/T-GDI|TSI|EcoBoost|турбо|TFSI|\bT[35]\b/i.test(e+' '+r.n),gdi:/GDI|TSI|EcoBoost|TFSI/i.test(e),suv:(r.cat||'car')==='suv',price:r.price,score:r.score};}
+// ---- 2. ридж-регресія (вчиться на всіх машинах, які я вже оцінив)
+function solve(A,b){const n=b.length;const M=A.map((r,i)=>r.concat([b[i]]));for(let c=0;c<n;c++){let p=c;for(let r=c+1;r<n;r++)if(Math.abs(M[r][c])>Math.abs(M[p][c]))p=r;[M[c],M[p]]=[M[p],M[c]];const d=M[c][c]||1e-9;for(let r=0;r<n;r++){if(r===c)continue;const f=M[r][c]/d;if(!f)continue;for(let k=c;k<=n;k++)M[r][k]-=f*M[c][k];}}return M.map((r,i)=>r[n]/(r[i]||1e-9));}
+function xBuild(){const rows=R.map(featOf);const famC={},brC={};rows.forEach(f=>{famC[f.fam]=(famC[f.fam]||0)+1;brC[f.brand]=(brC[f.brand]||0)+1;});
+ const fams=Object.keys(famC).filter(k=>famC[k]>=2),brs=Object.keys(brC).filter(k=>brC[k]>=2);
+ const names=['База','Рік','Пробіг','Дизель','Гібрид','ГБО','Робот DCT','DSG','PowerShift','Варіатор','Механіка','США/Канада','Турбо','Безпосередній впорск','Потужність','Кросовер',...brs.map(b=>'Марка '+b),...fams.map(f=>'Модель '+f)];
+ const vec=f=>{const hp=f.hp||(f.cc?f.cc*80:150);return [1,(f.year-2014),Math.log((f.km||150000)/150000),f.fuel==='d'?1:0,f.fuel==='h'?1:0,f.fuel==='lpg'?1:0,f.gb==='dct'?1:0,f.gb==='dsg'?1:0,f.gb==='ps'?1:0,f.gb==='cvt'?1:0,f.gb==='man'?1:0,f.us?1:0,f.turbo?1:0,f.gdi?1:0,(hp-150)/50,f.suv?1:0,...brs.map(b=>f.brand===b?1:0),...fams.map(x=>f.fam===x?1:0)];};
+ const X=rows.map(vec);
+ const fit=(idx,y,lam)=>{const p=X[0].length;const A=Array.from({length:p},()=>Array(p).fill(0)),b=Array(p).fill(0);idx.forEach(i=>{const x=X[i];for(let a=0;a<p;a++){b[a]+=x[a]*y[i];for(let c=0;c<p;c++)A[a][c]+=x[a]*x[c];}});for(let a=1;a<p;a++)A[a][a]+=a>=16?lam*1.6:lam;return solve(A,b);};
+ const ys=rows.map(f=>f.score),yp=rows.map(f=>Math.log(f.price));const all=rows.map((_,i)=>i);
+ const ws=fit(all,ys,1.2),wp=fit(all,yp,1.5);
+ // чесна похибка: кожну машину передбачаємо моделлю, яка її не бачила
+ let es=0,ep=0;const K=10;for(let k=0;k<K;k++){const tr=all.filter(i=>i%K!==k),te=all.filter(i=>i%K===k);const a=fit(tr,ys,1.2),c=fit(tr,yp,1.5);te.forEach(i=>{es+=Math.abs(dot(a,X[i])-ys[i]);ep+=Math.abs(Math.exp(dot(c,X[i]))-rows[i].price);});}
+ XM={vec,ws,wp,names,rows,X,maeS:es/rows.length,maeP:ep/rows.length,mean:X[0].map((_,j)=>X.reduce((s,x)=>s+x[j],0)/X.length)};return XM;}
+const dot=(w,x)=>w.reduce((s,v,i)=>s+v*x[i],0);
+function xPredict(f){const M=XM||xBuild();const x=M.vec(f);const s=Math.max(3,Math.min(9.9,dot(M.ws,x)));const p=Math.exp(dot(M.wp,x));
+ const con=x.map((v,j)=>({n:M.names[j],v:M.ws[j]*(v-M.mean[j]),on:j<=2||j===14||v!==0})).filter((c,j)=>j>0&&c.on&&Math.abs(c.v)>=.05).sort((a,b)=>Math.abs(b.v)-Math.abs(a.v)).slice(0,6);
+ return {s,p,con,maeS:M.maeS,maeP:M.maeP};}
+// ринкова ціна машини з таблиці (для картки)
+function fairOf(r){const M=XM||xBuild();return Math.exp(dot(M.wp,M.vec(featOf(r))));}
+// ---- 3. схожі й дублі
+function xNear(f,o){const sim=R.map(r=>{const g=featOf(r);let d=(g.fam===f.fam?0:g.brand===f.brand?3:6)+Math.abs(g.year-f.year)*.7+Math.abs(Math.log((g.km||1)/(f.km||1)))*2.2+(g.gb===f.gb?0:1.2)+(g.fuel===f.fuel?0:1.5);return {r,d};}).sort((a,b)=>a.d-b.d);
+ let dup=null;if(o.id&&BY[o.id])dup={r:BY[o.id],ex:true,why:'те саме оголошення (ID '+o.id+')'};
+ if(!dup)for(const {r} of sim.slice(0,25)){const g=featOf(r);if(g.fam===f.fam&&g.year===f.year&&f.km&&Math.abs(g.km-f.km)<=Math.max(1500,f.km*.015)){dup={r,why:`той самий рік і майже той самий пробіг (${fmt(r.km)} проти ${fmt(f.km)} км) — схоже, перевиставлена під новим ID`};break;}}
+ if(!dup&&o.vin){const h=XH.find(x=>x.o.vin===o.vin&&x.o.id!==o.id);if(h)dup={r:null,h,why:'цей VIN ти вже перевіряв в іншому оголошенні'};}
+ return {dup,sim:sim.filter(x=>!dup||x.r!==dup.r).slice(0,3).map(x=>x.r)};}
+// ---- 4. VIN
+const VW8=[8,7,6,5,4,3,2,10,0,9,8,7,6,5,4,3,2],VTR={A:1,B:2,C:3,D:4,E:5,F:6,G:7,H:8,J:1,K:2,L:3,M:4,N:5,P:7,R:9,S:2,T:3,U:4,V:5,W:6,X:7,Y:8,Z:9};
+const WMI=[['JM1','Mazda, Японія — версія для США/Канади','us'],['JM3','Mazda (кросовер), Японія — версія для США/Канади','us'],['3MZ','Mazda, Мексика — версія для США','us'],['JMZ','Mazda, Японія — європейська версія','eu'],['JMB','Mitsubishi, Японія','eu'],['KNA','Kia, Корея',''],['KND','Kia (кросовер), Корея',''],['KNE','Kia, Корея — європейська версія','eu'],['KNH','Kia, Корея',''],['U5Y','Kia, Словаччина — європейська версія','eu'],['U6Y','Kia, Словаччина — європейська версія','eu'],['5XX','Kia, США (Джорджія) — версія для США','us'],['5XY','Kia (кросовер), США — версія для США','us'],['KMH','Hyundai, Корея',''],['KMJ','Hyundai, Корея',''],['TMA','Hyundai, Чехія — європейська версія','eu'],['5NP','Hyundai, США (Алабама) — версія для США','us'],['5NM','Hyundai (кросовер), США — версія для США','us'],['KM8','Hyundai (кросовер), Корея — часто версія для США','us?'],['WF0','Ford, Німеччина — європейська версія','eu'],['WF1','Ford, Німеччина — європейська версія','eu'],['1FA','Ford, США — версія для США','us'],['3FA','Ford, Мексика — версія для США','us'],['1FM','Ford (кросовер), США — версія для США','us'],['1FT','Ford, США','us'],['VF1','Renault, Франція','eu'],['WVW','Volkswagen, Німеччина','eu'],['WV2','Volkswagen, Німеччина','eu'],['1VW','Volkswagen, США — версія для США','us'],['3VW','Volkswagen, Мексика — версія для США','us'],['TMB','Skoda, Чехія','eu'],['YV1','Volvo, Швеція',''],['LYV','Volvo, Китай',''],['JTD','Toyota, Японія',''],['JTN','Toyota, Японія',''],['JTM','Toyota (кросовер), Японія',''],['SB1','Toyota, Велика Британія — європейська версія','eu'],['NMT','Toyota, Туреччина — європейська версія','eu'],['4T1','Toyota, США — версія для США','us'],['2T1','Toyota, Канада — версія для США','us'],['JHM','Honda, Японія',''],['SHH','Honda, Велика Британія — європейська версія','eu'],['1HG','Honda, США — версія для США','us'],['ZFA','Fiat, Італія','eu'],['NM4','Fiat, Туреччина','eu'],['JF1','Subaru, Японія',''],['4S3','Subaru, США — версія для США','us'],['4S4','Subaru, США — версія для США','us'],['SJN','Nissan, Велика Британія','eu'],['1G6','Cadillac, США','us'],['WBA','BMW, Німеччина','eu'],['WDD','Mercedes-Benz, Німеччина','eu'],['WAU','Audi, Німеччина','eu'],['W0L','Opel, Німеччина','eu'],['VF3','Peugeot, Франція','eu'],['VF7','Citroen, Франція','eu'],['VSS','Seat, Іспанія','eu'],['TSM','Suzuki, Угорщина','eu']];
+const VYR='ABCDEFGHJKLMNPRSTVWXY123456789';
+function vinCheck(v,o){v=(v||'').toUpperCase();const out={v,ok:/^[A-HJ-NPR-Z0-9]{17}$/.test(v),notes:[],flags:[]};if(!out.ok){out.notes.push('VIN має бути 17 знаків без I, O, Q');return out;}
+ const w=WMI.find(x=>v.startsWith(x[0]))||WMI.find(x=>v.startsWith(x[0].slice(0,2))&&x[2]==='us'&&/^[1-5]/.test(v));out.who=w?w[1]:({J:'Японія',K:'Корея',W:'Німеччина',V:'Франція/Іспанія',T:'Чехія/Швейцарія',Y:'Швеція/Фінляндія',Z:'Італія',S:'Велика Британія',U:'Словаччина/Румунія',N:'Туреччина',L:'Китай','1':'США','4':'США','5':'США','2':'Канада','3':'Мексика'}[v[0]]||'невідома країна');
+ const spec=w?w[2]:(/^[1-5]/.test(v)?'us':'');
+ let sum=0;for(let i=0;i<17;i++){const c=v[i];sum+=(/\d/.test(c)?+c:VTR[c])*VW8[i];}const cd=sum%11===10?'X':String(sum%11);out.cdOk=cd===v[8];
+ if(spec.startsWith('us')||/^[1-5]/.test(v)){out.notes.push(out.cdOk?'Контрольна цифра правильна — VIN справжній за формулою.':'Контрольна цифра НЕ збігається — помилка в VIN або підробка. Перепиши VIN з фото.');if(!out.cdOk)out.flags.push(['bad','VIN не проходить перевірку контрольної цифри']);
+  const yi=VYR.indexOf(v[9]);if(yi>=0){const y=yi<=20?2010+yi:2001+yi-21;out.year=y;if(o.year&&Math.abs(y-o.year)>1)out.flags.push(['bad',`За VIN модельний рік ${y}, а в оголошенні ${o.year}`]);else if(o.year)out.notes.push(`Модельний рік за VIN: ${y} — збігається.`);}}
+ else out.notes.push('Європейський VIN: рік і контрольна цифра в ньому не обов\'язкові, тож їх не перевіряю.');
+ const claimed=(o.origin||'');if(spec==='us'&&/Польща|Німеччина|Франція|Бельгія|Італія|Нідерланди|Швейцарія|Австрія|Швеція|Данія|Чехія/.test(claimed)&&!/США|Канада/.test(claimed))out.flags.push(['bad',`VIN каже «${out.who}», а в оголошенні походження «${claimed}». Схоже, машина зі США — спитай документи ввезення.`]);
+ if(spec==='us'&&!/США|Канада/.test(claimed))out.us=true;if(spec==='eu'&&/США|Канада/.test(claimed))out.notes.push('VIN європейський, хоча в оголошенні вказано США — уточни.');
+ return out;}
+// ---- 5. розбір тексту оголошення (OTOMOTO / OLX / скріни)
+const CTRY={Polska:'Польща',Niemcy:'Німеччина','Stany Zjednoczone':'США',USA:'США',Kanada:'Канада',Francja:'Франція',Belgia:'Бельгія',Holandia:'Нідерланди',Włochy:'Італія',Szwajcaria:'Швейцарія',Austria:'Австрія',Szwecja:'Швеція',Dania:'Данія',Czechy:'Чехія',Hiszpania:'Іспанія',Norwegia:'Норвегія',Luksemburg:'Люксембург','Korea Południowa':'Корея',Korea:'Корея',Japonia:'Японія',Litwa:'Литва',Słowacja:'Словаччина',Finlandia:'Фінляндія',Irlandia:'Ірландія','Wielka Brytania':'Велика Британія'};
+const WOJ=['Śląskie','Małopolskie','Mazowieckie','Wielkopolskie','Dolnośląskie','Opolskie','Łódzkie','Pomorskie','Zachodniopomorskie','Kujawsko-pomorskie','Lubuskie','Lubelskie','Podkarpackie','Podlaskie','Świętokrzyskie','Warmińsko-mazurskie'];
+const num=s=>+String(s||'').replace(/[^\d]/g,'')||null;
+function xParse(raw){const t=String(raw||'').replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ');const L=t.split(/\n/).map(x=>x.trim()).filter(Boolean);const o={raw:t,got:[]};
+ const lab=(re,vre)=>{for(let i=0;i<L.length;i++){const m=L[i].match(re);if(m){const rest=L[i].slice(m.index+m[0].length).replace(/^[\s:–-]+/,'');let v=rest.match(vre);if(v)return v;if(L[i+1]){v=L[i+1].match(vre);if(v&&!re.test(L[i+1]))return v;}}}return null;};
+ const u=t.match(/https?:\/\/[^\s"'<>]*(otomoto\.pl|olx\.pl)[^\s"'<>]*/i);if(u){o.url=u[0].replace(/[).,]+$/,'');const id=o.url.match(/ID[0-9A-Za-z]{5,}/);if(id)o.id=id[0];o.got.push('посилання');}
+ else{const id=t.match(/\bID[0-9A-Za-z]{6,8}\b/);if(id)o.id=id[0];}
+ let m;
+ if((m=lab(/Marka( pojazdu)?/i,/^([A-ZŠ][\w\-ëé]+(?: [A-Z][a-z]+)?)/)))o.brand=m[1];
+ if((m=lab(/Model( pojazdu)?(?! ?nadw)/i,/^([\w\-]+(?: [\w\-]+)?)/)))o.model=m[1];
+ if((m=lab(/Wersja/i,/^([^\n]{2,40})/)))o.ver=m[1];
+ const slug=o.url&&o.url.match(/oferta\/([a-z0-9\-]+?)-ID/i);
+ if(!o.brand){const head=(slug?slug[1].replace(/-/g,' ')+' ':'')+t.slice(0,600);for(const b of BRANDS){const re=new RegExp('\\b'+b.replace(/[-.]/g,'.')+'\\b','i');const mm=head.match(re);if(mm){o.brand=b;const after=head.slice(mm.index+mm[0].length).trim().match(/^([\w\-]+(?: [\w\-]+)?)/);if(after&&!o.model)o.model=after[1];break;}}}
+ if(o.brand){o.brand=brandN(BRANDS.find(b=>b.toLowerCase()===o.brand.toLowerCase())||o.brand);o.got.push('марка');}
+ if((m=lab(/Rok produkcji|Rok/i,/(19[89]\d|20[0-2]\d)/))||(m=t.match(/\b(20[01]\d|202[0-6])\b/)))o.year=+m[1];
+ if((m=lab(/Przebieg/i,/(\d[\d \.]{2,8})\s*km/i))||(m=t.match(/(\d{1,3}[ \.]\d{3})\s*km\b/i)))o.km=num(m[1]);
+ if((m=lab(/Pojemno\S* skokow\S*/i,/(\d[\d \.]{2,5})\s*cm/i))||(m=t.match(/(\d[ \.]?\d{3})\s*cm3|(\d[ \.]?\d{3})\s*cm³/i)))o.cc=num(m[1]||m[2]);
+ if(!o.cc&&(m=t.match(/\b([12]\.\d)\s*(?:TDCi|CRDi|GDI|T-GDI|TSI|TDI|dCi|Skyactiv|SKYACTIV|MPI|i\b|D\b|EcoBoost)/)))o.cc=+m[1]*1000;
+ if((m=lab(/^Moc/i,/(\d{2,3})\s*KM/i))||(m=t.match(/\b(\d{2,3})\s*KM\b/)))o.hp=+m[1];
+ const fu=(lab(/Rodzaj paliwa|Paliwo/i,/(Benzyna\s*\+\s*LPG|Benzyna\s*\+\s*CNG|Benzyna|Diesel|Hybryda[\w ]*|Elektryczny)/i)||t.match(/(Benzyna\s*\+\s*LPG|Benzyna|Diesel|Hybryda)/i)||[])[1]||'';
+ if(fu)o.fuel=/LPG|CNG/i.test(fu)?'Бензин+ГБО':/Diesel/i.test(fu)?'Дизель':/Hybr/i.test(fu)?'Гібрид':/Elektr/i.test(fu)?'Електро':'Бензин';
+ if(!o.fuel&&/TDCi|CRDi|TDI|dCi|Skyactiv-D|\b2\.2D\b/i.test(t))o.fuel='Дизель';
+ if(/\bLPG\b|instalacj\w* gaz|gaz sekwencyj/i.test(t)&&o.fuel==='Бензин')o.fuel='Бензин+ГБО';
+ const sb=(lab(/Skrzynia bieg/i,/(Automatyczna|Manualna|Półautomatyczna)/i)||[])[1]||'';
+ o.gbRaw=/DSG|S.?tronic/i.test(t)?'DSG':/PowerShift/i.test(t)?'PowerShift':/\bDCT\b|dwusprzęgł/i.test(t)?'DCT':/\bEDC\b/.test(t)?'EDC':/\bCVT\b|bezstopniow|Multitronic|Lineartronic|e-CVT/i.test(t)?'CVT':/Manualna/i.test(sb)?'Механіка':/Automat|Półautomat/i.test(sb)||/automat/i.test(t)?'Автомат':'';
+ if((m=lab(/Kraj pochodzenia/i,/^([A-ZŁŚŻ][\wąćęłńóśźż]+(?: [A-Z][\wąćęłńóśźż]+)?)/)))o.origin=CTRY[m[1]]||CTRY[m[1].split(' ')[0]]||m[1];
+ if(!o.origin&&/sprowadzon\w* z USA|z USA|ze Stanów|USA\b/i.test(t))o.origin='США';
+ if(/salon(ie)? polsk|polski salon|Kupiony w polskim salonie/i.test(t))o.salon=true;
+ if((m=lab(/Napęd/i,/^([^\n]{3,40})/)))o.drive=m[1];if(/4x4|AWD|4WD|quattro|4motion|napęd na (wszystkie|cztery)/i.test(o.drive||t))o.awd=true;
+ if((m=lab(/Typ nadwozia/i,/^(SUV|Sedan|Kombi|Kompakt|Hatchback|Liftback|Coupe|Minivan|Auta małe|Auta miejskie)/i)))o.body=m[1];
+ if((m=lab(/^Kolor/i,/^([\wąćęłńóśźż]+)/i)))o.color=m[1];
+ const yes=re=>{const v=lab(re,/^(Tak|Nie)\b/i);return v?/Tak/i.test(v[1]):null;};
+ o.accFree=yes(/Bezwypadkowy/i);o.aso=yes(/Serwisowany w ASO/i);o.owner1=yes(/Pierwszy właściciel/i);o.regPL=yes(/Zarejestrowany w Polsce/i);o.damaged=yes(/^Uszkodzony/i);
+ const pc=[...t.matchAll(/(\d{1,3}(?:[ \.]\d{3})+|\d{4,6})(?:,00)?\s*(PLN|zł)/gi)].map(x=>num(x[1])).filter(x=>x>=3000&&x<=400000);if(pc.length)o.price=pc[0];
+ if((m=t.toUpperCase().replace(/[OQ]/g,'0').replace(/I/g,'1').match(/\b([A-HJ-NPR-Z0-9]{17})\b/))&&/\d/.test(m[1])&&/[A-Z]/.test(m[1]))o.vin=m[1];
+ for(const c of Object.keys(CITY)){const base=c.replace(/ \(.*\)/,'');if(base.length>3&&new RegExp('(^|[\\s,])'+base.replace(/[-.]/g,'.')+'($|[\\s,])','m').test(t)){o.city=c;break;}}
+ if(!o.city&&(m=t.match(new RegExp('([A-ZŁŚŻĆ][\\wąćęłńóśźżĄĆĘŁŃÓŚŹŻ\\-]+(?: [A-ZŁŚŻĆ][\\wąćęłńóśźż\\-]+)?),\\s*(?:[^,\\n]{2,30},\\s*)?('+WOJ.join('|')+')','i'))))o.city=m[1];
+ if((m=t.match(new RegExp('\\b('+WOJ.join('|')+')\\b','i'))))o.woj=m[1];
+ o.seller=/Osoba prywatna|Prywatny sprzedawca/i.test(t)?'Приватний':/Dealer|Firma|Autoryzowany|Komis|Sprzedawca od \d/i.test(t)?'Фірма':'';
+ const EQRE={scr:/ekran dotykowy|wyświetlacz|monitor/i,nav:/nawigac/i,cam:/kamera/i,aa:/Android Auto|CarPlay/i,lth:/skórzan|tapicerka skór/i,hs:/podgrzewane (przednie )?siedzeni|grzane fotele/i,hw:/podgrzewan\w* kierownic/i,awd:/4x4|AWD|napęd na wszystkie/i,led:/LED|ksenon|xenon|bi-xenon/i,acc:/aktywny tempomat|adaptacyjn\w* tempomat|tempomat adaptacyjny/i,pdc:/czujnik\w* parkowania/i};
+ o.eq=Object.keys(EQRE).filter(k=>EQRE[k].test(t));
+ o.kw=[];[[/uszkodzon|do naprawy|na części/i,'у тексті згадано пошкодження або ремонт'],[/do opłat|nieopłacon|bez akcyzy|akcyza do zapłaty/i,'«do opłat» — мито/акциз або реєстрація ще не сплачені, це додаткові витрати'],[/cesja|odstępne|leasing/i,'схоже на лізинг / цесію — реальна ціна може бути інша'],[/po wypadku|powypadk|po szkodzie/i,'у тексті: «після аварії»'],[/zamiana/i,'продавець хоче обмін — часто знак, що машину важко продати'],[/stan idealny|igła|perełka/i,'«ідеальний стан / igła» — шаблонна фраза, не довіряй без огляду'],[/bez wkładu|nic nie wymaga/i,'«не потребує вкладень» — перевіряй, а не вір'],[/przebieg\w* (nie)?udokument|przebieg potwierdz/i,'про пробіг є підтвердження — попроси роздруківку'],[/serwis\w* w ASO|książk\w* serwis/i,'є сервісна історія — добре']].forEach(([re,s])=>{if(re.test(t))o.kw.push(s);});
+ ['brand','model','year','km','price','fuel','gbRaw','cc','hp','origin','city','vin'].forEach(k=>{if(o[k]&&!o.got.includes(k))o.got.push(k);});
+ return o;}
+// коробка, якщо в оголошенні просто «Automatyczna»: вгадуємо за моделлю й двигуном (мої правила)
+function gbInfer(o){const f=o.fam||'',c=(o.cc||0)/1000,d=o.fuel==='Дизель',y=o.year||2015,g=o.gbRaw||'';
+ if(g&&g!=='Автомат')return {t:gbT(g),sure:true,why:'так написано в оголошенні'};if(g!=='Автомат')return {t:null};
+ if(/^Mazda/.test(f))return {t:'cls',sure:true,why:'у Mazda Skyactiv автомат завжди класичний 6-ступ.'};
+ if(/Toyota|Honda|Subaru|Nissan/.test(f)&&!/RAV4|Accord/.test(f))return {t:'cvt',sure:false,why:'у цієї марки автомат зазвичай варіатор'};
+ if(/Volvo/.test(f))return {t:'cls',sure:true,why:'Volvo Geartronic — класичний автомат'};
+ if(/Tucson|Sportage/.test(f)){if(c>=1.95)return {t:'cls',sure:true,why:'2.0 у Tucson/Sportage — класичний 6-ступ. автомат'};if(c>1.5)return {t:y>=2016?'dct':'cls',sure:y>=2016,why:y>=2016?'1.7 CRDi з 2016 — тільки робот DCT':'старший 1.7 — уточни коробку'};return {t:'dct',sure:true,why:'1.6 T-GDI — тільки робот DCT'};}
+ if(/Optima|i40/.test(f)&&c>1.5&&c<1.8)return {t:y>=2016?'dct':'cls',sure:y!==2015&&y!==2016,why:y>=2016?'1.7 CRDi після рестайлу (JF) — робот DCT':'1.7 CRDi до 2015 — класичний 6-ступ. автомат'};
+ if(/Kia|Hyundai/.test(f))return {t:(c&&c<=1.6&&o.turbo)?'dct':'cls',sure:false,why:'у Kia/Hyundai атмосферні мотори — класичний автомат, турбо 1.6 — DCT'};
+ if(/Ford/.test(f))return d?{t:'ps',sure:true,why:'дизель Ford з автоматом — PowerShift (у Mondeo мокрий)'}:{t:'cls',sure:true,why:'бензин EcoBoost з автоматом — класичний 6F'};
+ if(/VW|Skoda|Seat|Audi/.test(f))return {t:'dsg',sure:true,why:c&&c<=1.5||(d&&c<1.7)?'на слабких моторах — суха DSG7':'на 2.0 — мокра DSG6'};
+ if(/Renault|Peugeot|Citroen/.test(f))return {t:'dct',sure:false,why:'у французів автомат часто робот (EDC/EGS/ETG)'};
+ return {t:'cls',sure:false,why:'тип автомата не вказано'};}
+// ---- 6. червоні прапорці
+function xFlags(o,f,pr,vin){const F=[];const c=(o.cc||0)/1000;
+ if(f.gb==='man')F.push(['bad','Механіка — тобі потрібен тільки автомат']);
+ if(!o.gbRaw)F.push(['warn','Коробку не знайшов у тексті — перевір, що це автомат']);
+ if(f.gb==='dsg'&&c&&(c<=1.5||(f.fuel==='d'&&c<1.7)))F.push(['bad','Суха DSG7 (DQ200) — найслабша з DSG, дорогий ремонт зчеплення']);
+ if(f.gb==='ps'&&!/Mondeo|Escape/.test(f.fam))F.push(['bad','Сухий PowerShift — відомо проблемна коробка (Focus/Fiesta/C-Max)']);
+ if(f.gb==='ps'&&/Mondeo|Escape/.test(f.fam))F.push(['warn','PowerShift у Mondeo — мокрий MPS6, живе з заміною оливи кожні 60 тис.']);
+ if(/Nissan/.test(f.fam)&&f.gb==='cvt')F.push(['bad','Варіатор Nissan (Jatco) — найслабший варіатор, краще оминути']);
+ if(f.fuel==='lpg'&&(f.turbo||f.gdi))F.push(['bad','ГБО на турбо/безпосередньому впорску — ризик для мотора, я такі не раджу']);else if(f.fuel==='lpg')F.push(['warn','Є ГБО — потрібна гомологація і перевірка установки']);
+ if(f.us&&(f.turbo||f.gdi))F.push(['warn','US-машина з турбо/GDI — ці мотори в США частіше вбиті, будь уважним']);
+ if(f.us||vin&&vin.us)F.push(['info','Машина зі США/Канади — перевір VIN на bidfax / аукціонах (фото з аварії)']);
+ if(o.year){const age=Math.max(.6,(2026.95-o.year));const kpy=o.km/age;if(o.km&&kpy<7000)F.push(['warn',`Пробіг підозріло малий: ~${fmt(Math.round(kpy/100)*100)} км/рік. Попроси докази пробігу`]);if(kpy>28000)F.push(['info',`Їздила багато: ~${fmt(Math.round(kpy/100)*100)} км/рік`]);
+  if(o.year<2014)F.push(['info',`${o.year} рік — ти хотів 2014+`]);if(o.year>=2016)F.push(['good',`${o.year} рік — те, що ти хотів`]);}
+ if(o.price&&pr&&o.price<pr.p*.8)F.push(['warn',`Ціна на ${Math.round((1-o.price/pr.p)*100)}% нижча за ринок — або торг, або підвох (лізинг, пошкодження, «do opłat»)`]);
+ if(o.price>45000)F.push(['info',`Ціна ${fmt(o.price)} — вище бюджету 45 тис.`]);
+ if(o.accFree===false||o.damaged)F.push(['bad','В оголошенні: була аварія / пошкоджена']);if(o.accFree)F.push(['good','Продавець пише «безаварійна»']);
+ if(o.aso)F.push(['good','Обслуговувалась в ASO']);if(o.owner1)F.push(['good','Перший власник']);if(o.salon)F.push(['good','Польський салон']);
+ if(o.regPL===false)F.push(['info','Ще не зареєстрована в Польщі — реєстрація й можливий акциз за твій рахунок']);
+ (o.kw||[]).forEach(k=>F.push([/добре|підтвердж/.test(k)?'good':'warn',k]));
+ if(vin)vin.flags.forEach(x=>F.push(x));
+ const ord={bad:0,warn:1,info:2,good:3};return F.sort((a,b)=>ord[a[0]]-ord[b[0]]);}
+// ---- 7. відстань
+function xDist(o){let ll=null,approx=false;if(o.city&&CITY[o.city])ll=CITY[o.city];else if(o.woj){const v=PL.v.find(x=>x[0].toLowerCase()===o.woj.toLowerCase());if(v){ll=[v[1],v[2]];approx=true;}}
+ return ll?{km:Math.round(hav(HOME,ll)*1.25),approx}:null;}
+// ---- 8. повний розбір
+function xRun(o){const fam=famOf([o.brand,o.model,o.ver].filter(Boolean).join(' ')||'',o.brand);o.fam=fam;o.turbo=/T-GDI|TSI|EcoBoost|turbo|TFSI|\bT[35]\b/i.test(o.raw||'');
+ const gi=gbInfer(o);const f={fam,brand:o.brand?brandN(o.brand):fam.split(' ')[0],year:o.year||2014,km:o.km||160000,cc:o.cc?o.cc/1000:null,hp:o.hp,fuel:/ГБО/.test(o.fuel||'')?'lpg':o.fuel==='Дизель'?'d':o.fuel==='Гібрид'?'h':'b',gb:gi.t||'cls',us:/США|Канада/.test(o.origin||''),turbo:o.turbo,gdi:/GDI|TSI|EcoBoost|TFSI/i.test(o.raw||''),suv:/SUV/i.test(o.body||'')||/CX-|Sportage|Tucson|Escape|RAV|Vitara|Outlander|Qashqai/.test(fam)};
+ const vin=o.vin?vinCheck(o.vin,o):null;if(vin&&vin.us&&!f.us){f.us=true;}
+ const pr=xPredict(f);const nb=xNear(f,o);const fl=xFlags(o,f,pr,vin);const dist=xDist(o);
+ return {o,f,gi,pr,nb,fl,vin,dist};}
+// ---- 9. тексти польською
+const offerOf=X=>{const o=X.o;if(!o.price)return null;const base=Math.min(o.price,X.pr.p*1.03);const bad=X.fl.filter(x=>x[0]==='bad').length,warn=X.fl.filter(x=>x[0]==='warn').length;return Math.max(o.price*.85,Math.floor((base*(1-.035-bad*.02-warn*.01))/500)*500);};
+function plOffer(X){const o=X.o,off=offerOf(X);const arg=[];if(o.price>X.pr.p*1.02)arg.push(`podobne egzemplarze (${X.f.fam}, ${o.year}) są wystawione średnio za ok. ${fmt(Math.round(X.pr.p/500)*500)} zł`);
+ if(o.km>180000)arg.push(`przebieg ${fmt(o.km)} km oznacza, że wkrótce trzeba będzie zrobić większy serwis`);if(X.f.us)arg.push('auto pochodzi z USA, co obniża jego wartość przy odsprzedaży');
+ if(['dct','dsg','ps'].includes(X.f.gb))arg.push('skrzynia dwusprzęgłowa wymaga serwisu, który muszę doliczyć');if(o.regPL===false)arg.push('muszę doliczyć koszty rejestracji');
+ return `Dzień dobry, jestem zainteresowany ${[o.brand,o.model].filter(Boolean).join(' ')} ${o.year||''}${o.url?` (${o.url})`:''}.\nAuto mi się podoba, ale${arg.length?' '+arg.join(', ')+'.':' chciałbym zapytać o cenę.'}\nCzy byłaby możliwa cena ${fmt(off)} zł? Mogę przyjechać szybko i zdecydować na miejscu, płatność od ręki.\nPozdrawiam`;}
+function plAsk(X){const o=X.o;const r={n:[o.brand,o.model].filter(Boolean).join(' ')||'auto',year:o.year||'',price:o.price||0,url:o.url||'',gb:GBN[X.f.gb]==='робот DCT'?'DCT':X.f.gb==='dsg'?'DSG':X.f.gb==='ps'?'PowerShift':'Класичний',fuel:o.fuel||'',eng:(o.raw||'').slice(0,300),origin:o.origin||''};
+ const q=plq(r);if(X.vin&&X.vin.us||X.f.us)q.splice(1,0,'Czy ma Pan/Pani dokumenty importu z USA i zdjęcia z aukcji?');if(!o.vin)q.unshift('Czy może Pan/Pani podać numer VIN?');
+ return `Dzień dobry, piszę w sprawie ogłoszenia${o.url?': '+o.url:''}.\nMam kilka pytań:\n`+q.map((x,i)=>`${i+1}. ${x}`).join('\n')+'\nZ góry dziękuję za odpowiedź!';}
+function toClaude(X){const o=X.o;return `${o.url||'(без посилання)'}\n${[o.brand,o.model,o.ver].filter(Boolean).join(' ')}, ${o.year||'?'} р., ${o.km?fmt(o.km)+' км':'пробіг ?'}, ${o.price?fmt(o.price)+' zł':'ціна ?'}, ${o.fuel||''} ${o.cc?(o.cc/1000).toFixed(1):''} ${o.hp?o.hp+' KM':''}, ${GBN[X.f.gb]}, ${o.city||o.woj||''}${o.origin?', походження '+o.origin:''}${o.vin?', VIN '+o.vin:''}\nРентген сайту: ≈${X.pr.s.toFixed(1)}, ринок ≈${fmt(Math.round(X.pr.p/100)*100)} zł${X.nb.dup?'; можливий дубль: '+(X.nb.dup.r?X.nb.dup.r.n+' '+X.nb.dup.r.city:'VIN'):''}`;}
+// ---- 10. розпізнавання скрінів (Tesseract у браузері, нічого не відправляється на сервер)
+let OCRW=null;
+function loadJS(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s);});}
+async function ocrFiles(files,prog){if(!window.Tesseract)await loadJS('https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js');
+ if(!OCRW){prog(0,'Завантажую розпізнавання (перший раз ~11 МБ, потім з кешу)…');OCRW=await Tesseract.createWorker('pol',1,{workerPath:'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/worker.min.js',corePath:'https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1',langPath:'https://cdn.jsdelivr.net/npm/@tesseract.js-data/pol@1.0.0/4.0.0_best_int',logger:m=>{if(m.status==='recognizing text')prog(m.progress,'Читаю текст зі скріна…');else if(/load|init/.test(m.status))prog(m.progress||0,'Готую розпізнавання…');}});}
+ let out='';for(let i=0;i<files.length;i++){prog(0,`Скрін ${i+1} з ${files.length}…`);const img=await prepImg(files[i]);const {data}=await OCRW.recognize(img);out+='\n'+data.text;}return out;}
+// збільшуємо дрібні скріни й робимо контрастнішими — так розпізнається точніше
+function prepImg(file){return new Promise(ok=>{const u=URL.createObjectURL(file);const im=new Image();im.onload=()=>{const k=im.width<1000?2:1;const c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(im,0,0,c.width,c.height);
+  const d=g.getImageData(0,0,c.width,c.height),p=d.data;let s=0;for(let i=0;i<p.length;i+=4)s+=p[i]*.3+p[i+1]*.59+p[i+2]*.11;const dark=s/(p.length/4)<110;
+  for(let i=0;i<p.length;i+=4){let v=p[i]*.3+p[i+1]*.59+p[i+2]*.11;if(dark)v=255-v;v=v<150?Math.max(0,v*.6):Math.min(255,v*1.15);p[i]=p[i+1]=p[i+2]=v;}g.putImageData(d,0,0);URL.revokeObjectURL(u);ok(c);};im.onerror=()=>ok(file);im.src=u;});}
+// ---- 11. екран
+const XLV={bad:['var(--bad)','✖'],warn:['var(--gold)','!'],info:['var(--blue)','i'],good:['var(--good)','✓']};
+function vXray(el){if(!XM)xBuild();
+ el.innerHTML=`<section class="xr"><div class="xhead"><div><h2>Рентген оголошення</h2><p class="muted">Кинь скріни, встав посилання або текст з OTOMOTO. Сайт розбере машину за моїми правилами, навченими на ${R.length} оцінених машинах.</p></div><span class="xbadge">🩻 секрет</span></div>
+ <div class="xin" id="xin"><textarea id="xta" placeholder="Встав сюди посилання або весь текст оголошення (Ctrl+V)…"></textarea>
+  <div class="xbtns"><label class="btn gold xfile">📷 Скріни оголошення<input type="file" id="xfile" accept="image/*" multiple hidden></label><button class="btn" id="xgo">Розібрати текст</button><button class="btn ghost" id="xclr">Очистити</button></div>
+  <div class="xdrop" id="xdrop">або перетягни скріни сюди</div><div class="xprog" id="xprog" hidden><i id="xbar"></i><span id="xpt"></span></div></div>
+ <div id="xres"></div>
+ <div class="sect xhist"><h4>Мої перевірки <span class="c">${XH.length||''}</span></h4><div id="xhl">${XH.length?XH.map((h,i)=>`<button class="xh" data-xh="${i}"><b style="color:${col(h.s)}">${h.s.toFixed(1)}</b><span>${esc(h.t)}</span><em>${esc(h.d)}</em></button>`).join(''):'<div class="muted">Тут з\'являться машини, які ти проганяв через Рентген.</div>'}</div></div>
+ <div class="muted xfoot">Оцінка сайту — це моя модель: у середньому вона помиляється на ±${XM.maeS.toFixed(2)} бала, ціна — на ±${fmt(Math.round(XM.maeP/100)*100)} zł (перевірено на машинах, яких модель не бачила). Остаточну оцінку все одно даю я — кнопка «Відправити Claude».</div></section>`;
+ const ta=$('xta');$('xgo').onclick=()=>xGo(ta.value);$('xclr').onclick=()=>{ta.value='';XSHOTS=[];XPH=[];$('xres').innerHTML='';XCUR=null;};
+ $('xfile').onchange=e=>xImgs([...e.target.files]);
+ const dz=$('xin');['dragover','dragenter'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.add('drag');}));['dragleave','drop'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.remove('drag');}));
+ dz.addEventListener('drop',e=>{const fs=[...e.dataTransfer.files].filter(f=>/^image/.test(f.type));if(fs.length)xImgs(fs);else{const t=e.dataTransfer.getData('text');if(t){ta.value=t;xGo(t);}}});
+ ta.addEventListener('paste',e=>{const fs=[...(e.clipboardData||{}).files||[]].filter(f=>/^image/.test(f.type));if(fs.length){e.preventDefault();xImgs(fs);return;}setTimeout(()=>xGo(ta.value),30);});
+ el.querySelectorAll('[data-xh]').forEach(b=>b.onclick=()=>{const h=XH[+b.dataset.xh];ta.value=h.o.raw||'';xShow(xRun(Object.assign({},h.o)),false);});
+ if(XCUR){ta.value=XCUR.o.raw||'';xShow(XCUR,false);}}
+async function xImgs(fs){if(!fs.length)return;XSHOTS=fs;const pg=$('xprog'),bar=$('xbar'),pt=$('xpt');pg.hidden=false;
+ const prog=(p,t)=>{bar.style.width=Math.round((p||0)*100)+'%';if(t)pt.textContent=t;};
+ try{const txt=await ocrFiles(fs,prog);const ta=$('xta');ta.value=(ta.value?ta.value+'\n':'')+txt.trim();prog(1,'Готово');setTimeout(()=>pg.hidden=true,600);xGo(ta.value);}
+ catch(e){pt.textContent='Не вдалося розпізнати скрін. Спробуй вставити текст або посилання.';bar.style.width='0';}}
+function xGo(txt){if(!txt||!txt.trim())return toast('Встав посилання, текст або скрін');const o=xParse(txt);
+ if(!o.brand&&!o.year&&!o.km&&!o.price){if(o.id&&BY[o.id]){openCar(o.id);return toast('Ця машина вже є в таблиці');}
+  $('xres').innerHTML=`<div class="xcard xempty"><b>Не бачу даних машини.</b> ${o.url?'OTOMOTO не дає сайту прочитати сторінку за посиланням, тож скопіюй сюди текст оголошення або кинь скріни (там, де рік, пробіг, двигун, ціна).':'Встав повний текст оголошення або скріни.'}</div>`;return;}
+ xShow(xRun(o),true);}
+function xShow(X,save){XCUR=X;const {o,f,pr,nb,fl,vin,gi,dist}=X;const name=[o.brand,o.model].filter(Boolean).join(' ')||f.fam;
+ if(save){const t=`${name} ${o.year||''} · ${o.price?fmt(o.price)+' zł':''}`;XH=[{t,s:pr.s,d:new Date().toLocaleString('uk-UA',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}),o:Object.assign({},o)}].concat(XH.filter(h=>!(h.o.id&&h.o.id===o.id)&&!(h.o.raw===o.raw))).slice(0,30);LS.set('carsXr',XH);}
+ const miss=['year','km','price','gbRaw'].filter(k=>!o[k]);const diff=o.price?o.price-pr.p:null;const pct=o.price?Math.max(-40,Math.min(40,(o.price/pr.p-1)*100)):0;
+ const fld=(k,l,v,ph)=>`<label><span>${l}</span><input data-xk="${k}" value="${esc(v??'')}" placeholder="${ph||'?'}"></label>`;
+ $('xres').innerHTML=`${nb.dup?`<div class="xdup"><b>⚠ Схоже, це вже є:</b> ${nb.dup.why}.${nb.dup.r?` <button class="btn sm" data-open="${nb.dup.r.id}">${esc(nb.dup.r.n)} · ${esc(nb.dup.r.city)} · ${nb.dup.r.score.toFixed(1)}${nb.dup.r.status==='sold'?' (продана)':''}</button>${nb.dup.r.price&&o.price&&nb.dup.r.price!==o.price?` <span class="muted">Ціна в таблиці ${fmt(nb.dup.r.price)} → зараз ${fmt(o.price)} zł</span>`:''}`:''}</div>`:''}
+ <div class="xgrid"><div class="xcard xscore beam" id="xsc"><span class="muted">Оцінка за моїми правилами</span><div class="xbig" style="color:${col(pr.s)}">≈${pr.s.toFixed(1)}</div><div class="muted">${esc(name)}${o.year?' · '+o.year:''}${miss.length?` · <span style="color:var(--gold)">не знайшов: ${miss.map(k=>({year:'рік',km:'пробіг',price:'ціну',gbRaw:'коробку'}[k])).join(', ')}</span>`:''}</div>
+  <div class="xcon">${pr.con.map(c=>`<div><span>${esc(c.n.replace(/^Модель |^Марка /,''))}</span><i style="--w:${Math.min(100,Math.abs(c.v)*120)}%;--c:${c.v>0?'var(--good)':'var(--bad)'}" class="${c.v>0?'p':'n'}"></i><b style="color:${c.v>0?'var(--good)':'var(--bad)'}">${c.v>0?'+':''}${c.v.toFixed(1)}</b></div>`).join('')}</div></div>
+ <div class="xcard"><span class="muted">Ринок серед схожих у таблиці</span><div class="xbig sm">${fmt(Math.round(pr.p/100)*100)} zł</div>${o.price?`<div class="xgauge"><i style="left:${50+pct*1.2}%"></i><span>дешевше</span><span>дорожче</span></div><div><b style="color:${diff<=0?'var(--good)':'var(--bad)'}">${diff<=0?'Дешевше':'Дорожче'} ринку на ${fmt(Math.abs(Math.round(diff/100)*100))} zł</b> <span class="muted">(${pct>0?'+':''}${pct.toFixed(0)}%)</span></div>`:'<div class="muted">Ціни в тексті не знайшов</div>'}
+  ${o.price?`<div class="xoff">Пропонуй <b>${fmt(offerOf(X))} zł</b></div>`:''}${dist?`<div class="muted" style="margin-top:6px">📍 ${esc(o.city||o.woj)} — ${dist.approx?'~':''}${dist.km} км від дому${dist.approx?' (по воєводству)':''}</div>`:''}</div></div>
+ <div class="xcard"><h4>Що знайшов в оголошенні <span class="c">можна виправити — все перерахується</span></h4><div class="xform">${fld('brand','Марка',o.brand)}${fld('model','Модель',o.model)}${fld('year','Рік',o.year)}${fld('km','Пробіг, км',o.km)}${fld('price','Ціна, zł',o.price)}${fld('cc','Об\'єм, см³',o.cc)}${fld('hp','Потужність, KM',o.hp)}${fld('fuel','Паливо',o.fuel,'Бензин / Дизель')}${fld('gbRaw','Коробка',o.gbRaw,'Автомат / DCT / DSG')}${fld('origin','Походження',o.origin)}${fld('city','Місто',o.city)}${fld('vin','VIN',o.vin)}</div>
+  <div class="muted" style="margin-top:8px">Коробка: <b>${GBN[f.gb]}</b>${gi.why?` — ${gi.why}${gi.sure===false?' (не точно, уточни)':''}`:''}</div></div>
+ <div class="xcard"><h4>Прапорці</h4><ul class="xfl">${fl.length?fl.map(x=>`<li><i style="background:${XLV[x[0]][0]}">${XLV[x[0]][1]}</i><span>${esc(x[1])}</span></li>`).join(''):'<li><i style="background:var(--good)">✓</i><span>Нічого підозрілого не знайшов</span></li>'}</ul></div>
+ ${vin?`<div class="xcard"><h4>VIN ${esc(vin.v)}</h4><div>${vin.ok?`<b>${esc(vin.who)}</b>`:''}</div><ul class="xvin">${vin.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>${vin.ok?`<div class="xbtns"><button class="btn sm" id="xvc">Скопіювати VIN</button><a class="btn sm" href="https://www.google.com/search?q=${encodeURIComponent(vin.v)}" target="_blank" rel="noopener">Пошукати VIN ↗</a></div>`:''}</div>`:''}
+ <div class="xcard"><h4>Схожі в таблиці</h4><div class="xsim">${nb.sim.map(r=>`<button class="mini" data-open="${r.id}">${img(r,'320x0')}<b style="color:${col(r.score)}">${r.score.toFixed(1)}</b><span>${esc(r.n)} · ${r.year}</span><em>${fmt(r.km)} км · ${fmt(r.price)} zł${r.status==='sold'?' · продана':''}</em></button>`).join('')}</div></div>
+ <div class="xcard xadd"><div><b>${nb.dup&&nb.dup.ex&&!nb.dup.r.loc?'Вона вже є в таблиці':'Додати в таблицю?'}</b><div class="muted">${XPH.length?`Фото: ${XPH.length} шт.`:XSHOTS.length?'Фото машини виріжу зі скрінів автоматично.':'Можна додати фото машини (необов\'язково).'}</div></div><label class="btn ghost">📷 Фото<input type="file" id="xph" accept="image/*" multiple hidden></label><button class="btn gold" id="xadd" ${nb.dup&&nb.dup.ex&&!nb.dup.r.loc?'disabled':''}>➕ Додати в таблицю</button></div>
+ <div class="xcard xacts"><button class="btn" id="xcl">📨 Відправити Claude</button><button class="btn" id="xpl">✉️ Питання продавцю (PL)</button>${o.price?`<button class="btn" id="xof">🤝 Торг (PL)</button>`:''}${o.url?`<a class="btn" href="${esc(o.url)}" target="_blank" rel="noopener">Оголошення ↗</a>`:''}</div>`;
+ beamAttach($('xsc'),pr.s);
+ $('xcl').onclick=()=>copyTxt(toClaude(X),'Скопійовано — встав мені в чат');$('xadd').onclick=async()=>{const b=$('xadd');b.disabled=true;b.textContent='Додаю…';await xAdd(X);};$('xph').onchange=e=>{XPH=[...e.target.files];xShow(X,false);toast('Фото додано: '+XPH.length);};$('xpl').onclick=()=>copyTxt(plAsk(X),'Питання польською скопійовано');if($('xof'))$('xof').onclick=()=>copyTxt(plOffer(X),'Повідомлення для торгу скопійовано');if($('xvc'))$('xvc').onclick=()=>copyTxt(vin.v,'VIN скопійовано');
+ $('xres').querySelectorAll('[data-xk]').forEach(i=>i.onchange=()=>{const k=i.dataset.xk;let v=i.value.trim();if(['year','km','price','cc','hp'].includes(k))v=num(v);if(k==='vin')v=v.toUpperCase();const no=Object.assign({},X.o,{[k]:v||undefined});if(k==='brand'||k==='model')no.fam=null;xShow(xRun(no),true);});
+ if(save)$('xres').scrollIntoView({behavior:'smooth',block:'start'});}
+// ---- 12. секрет: три натискання на логотип; або просто встав посилання OTOMOTO будь-де
+function xUnlock(silent){if(!XU){XU=true;LS.set('carsXU',true);if(!silent)celebrate('Секрет відкрито','Рентген оголошень','🩻');}xNav();}
+function xNav(){if(!XU)return;if(!document.querySelector('#tabs [data-v="xray"]')){$('tabs').insertAdjacentHTML('beforeend','<button data-v="xray" class="xtab">🩻 Рентген</button>');$('bnav').insertAdjacentHTML('beforeend','<button data-v="xray"><i>🩻</i>Рентген</button>');document.querySelectorAll('[data-v="xray"]').forEach(b=>b.onclick=()=>{closeCar();go('xray');});document.body.classList.add('xun');}}
+function xInit(){xNav();let n=0,t=0;document.querySelector('.logo').addEventListener('click',e=>{const now=Date.now();n=now-t<600?n+1:1;t=now;if(n>=3){e.preventDefault();n=0;xUnlock();go('xray');}else if(n===2)e.preventDefault();});
+ document.addEventListener('paste',e=>{if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;const cd=e.clipboardData;if(!cd)return;const fs=[...cd.files||[]].filter(f=>/^image/.test(f.type));const tx=cd.getData('text')||'';
+  if(!fs.length&&!/otomoto\.pl|olx\.pl|Rok produkcji|Przebieg/i.test(tx))return;e.preventDefault();xUnlock(true);if(VIEW!=='xray')go('xray');setTimeout(()=>{if(fs.length)xImgs(fs);else{$('xta').value=tx;xGo(tx);}},50);});}
+// ---- 13. «Додати в таблицю»: одразу на цьому пристрої (фото — в IndexedDB), назавжди — коли перешле мені
+const IDB={db:null,open(){return this.db||(this.db=new Promise((ok,no)=>{try{const q=indexedDB.open('carsPh',1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error);}catch(e){no(e);}}));},
+ async put(k,v){const d=await this.open();return new Promise(ok=>{const t=d.transaction('p','readwrite');t.objectStore('p').put(v,k);t.oncomplete=()=>ok(true);t.onerror=()=>ok(false);});},
+ async get(k){const d=await this.open();return new Promise(ok=>{const q=d.transaction('p').objectStore('p').get(k);q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null);});},
+ async del(k){const d=await this.open();return new Promise(ok=>{const t=d.transaction('p','readwrite');t.objectStore('p').delete(k);t.oncomplete=()=>ok(true);t.onerror=()=>ok(false);});}};
+let XADD=LS.get('carsAdd',[])||[];
+// зі скріна вирізаємо саму фотографію машини: шукаємо найвищу смугу «кольорових» рядків (інтерфейс — сірий і однотонний)
+function cropPhoto(file){return new Promise(ok=>{const u=URL.createObjectURL(file);const im=new Image();im.onload=()=>{const W=Math.min(360,im.width),k=W/im.width,H=Math.round(im.height*k);const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');g.drawImage(im,0,0,W,H);const p=g.getImageData(0,0,W,H).data;
+  const rowS=[];for(let y=0;y<H;y++){let s=0,m=0,m2=0,n=0;for(let x=0;x<W;x+=3){const i=(y*W+x)*4,r=p[i],gg=p[i+1],b=p[i+2];const l=r*.3+gg*.59+b*.11;m+=l;m2+=l*l;n++;s+=Math.max(r,gg,b)-Math.min(r,gg,b);}const v=m2/n-(m/n)**2;rowS.push(v>220||s/n>28?1:0);}
+  // згладжуємо: текстові рядки дають короткі сплески, фото — довгу суцільну смугу
+  let best=[0,0],st=-1,gap=0;for(let y=0;y<=H;y++){if(y<H&&rowS[y]){if(st<0)st=y;gap=0;}else if(st>=0){gap++;if(gap>6||y===H){const en=y-gap;if(en-st>best[1]-best[0])best=[st,en];st=-1;gap=0;}}}
+  URL.revokeObjectURL(u);const h=best[1]-best[0];if(h<W*.35){ok(null);return;}
+  const sy=best[0]/k,sh=h/k,ow=Math.min(800,im.width),oh=Math.round(sh*ow/im.width);const o=document.createElement('canvas');o.width=ow;o.height=oh;o.getContext('2d').drawImage(im,0,sy,im.width,sh,0,0,ow,oh);o.toBlob(b=>ok(b),'image/jpeg',.82);};im.onerror=()=>ok(null);im.src=u;});}
+function shrink(file){return new Promise(ok=>{const u=URL.createObjectURL(file);const im=new Image();im.onload=()=>{const ow=Math.min(900,im.width),oh=Math.round(im.height*ow/im.width);const o=document.createElement('canvas');o.width=ow;o.height=oh;o.getContext('2d').drawImage(im,0,0,ow,oh);URL.revokeObjectURL(u);o.toBlob(b=>ok(b),'image/jpeg',.82);};im.onerror=()=>ok(null);im.src=u;});}
+let XSHOTS=[],XPH=[];// останні скріни й фото для «Додати»
+const GBD={cls:'Класичний',dct:'DCT',dsg:'DSG',ps:'PowerShift',cvt:'CVT',man:'Механіка'};
+function xCar(X){const o=X.o,f=X.f;const id=o.id||('LOC'+Date.now().toString(36));const url=o.url||('https://www.otomoto.pl/#'+id);
+ const near=R.filter(r=>featOf(r).fam===f.fam&&r.fc&&(r.fuel==='Дизель')===(f.fuel==='d'));const fc=near.length?Math.round(near.reduce((s,r)=>s+r.fc,0)/near.length*10)/10:null;
+ const base=/^(Kia|Hyundai|Toyota|Ford)/.test(f.fam)?0:/^(Mazda|VW|Skoda|Renault|Honda|Subaru|Fiat)/.test(f.fam)?1:/Volvo/.test(f.fam)?2:3;const sv=Math.min(3,Math.floor(base+(f.fuel==='d'||f.fuel==='h'?.5:0)+(['dct','dsg','ps'].includes(f.gb)?.5:0)+(f.turbo?.5:0)));
+ const fuelU=o.fuel||'Бензин';const eng=[o.cc?(o.cc/1000).toFixed(1):'',fuelU==='Дизель'?'дизель':fuelU==='Гібрид'?'гібрид':/ГБО/.test(fuelU)?'бензин+ГБО':'бензин',o.hp?o.hp+' к.с.':''].filter(Boolean).join(' ');
+ return {n:[o.brand,o.model].filter(Boolean).join(' ')||f.fam,url,eng,fuel:fuelU,gb:GBD[f.gb],year:o.year||null,km:o.km||null,price:o.price||null,city:o.city||o.woj||'—',dist:X.dist?X.dist.km:null,score:Math.round(X.pr.s*10)/10,
+  seller:o.seller||'Невідомо',origin:o.origin||'Не вказано',color:o.color||'',status:'active',note:'Додано через Рентген — оцінка сайту, Claude ще не перевіряв.',ask:'',
+  pros:X.fl.filter(x=>x[0]==='good').map(x=>x[1]),cons:X.fl.filter(x=>x[0]==='bad'||x[0]==='warn').map(x=>x[1]),sum:`Оцінка Рентгена ≈${X.pr.s.toFixed(1)} (точність ±${X.pr.maeS.toFixed(1)}). Ринок ≈${fmt(Math.round(X.pr.p/100)*100)} zł.`,
+  cat:f.suv?'suv':'car',sv,fc,added:new Date().toISOString().slice(0,10),eq:o.eq||[],loc:true,ll:X.dist&&o.city&&CITY[o.city]?null:(o.woj?(PL.v.find(v=>v[0].toLowerCase()===o.woj.toLowerCase())||[]).slice(1):null),xo:Object.assign({},o,{raw:(o.raw||'').slice(0,4000)})};}
+async function xAdd(X){const car=xCar(X);if(BY[idOf(car.url)]&&!BY[idOf(car.url)].loc){openCar(idOf(car.url));return toast('Вона вже є в таблиці');}
+ const keys=[];const srcs=XPH.length?XPH:[];for(const fl of srcs){const b=await shrink(fl);if(b){const k='p'+Date.now().toString(36)+keys.length;if(await IDB.put(k,b).catch(()=>false))keys.push(k);}}
+ if(!keys.length)for(const fl of XSHOTS){const b=await cropPhoto(fl);if(b){const k='p'+Date.now().toString(36)+keys.length;if(await IDB.put(k,b).catch(()=>false))keys.push(k);}}
+ if(CDB){try{const urls=[],aids=[];if(CAS)for(const k of keys){const bl=await IDB.get(k);if(bl){try{const u=await CAS.upload(bl,{type:'image/jpeg'});urls.push(u.url);aids.push(u.id);}catch(e){}}IDB.del(k).catch(()=>{});}
+   const doc=Object.assign({},car,{img:urls[0]||null,imgs:urls,aids,phk:[],loc:null,cloud:null});Object.keys(doc).forEach(k=>doc[k]==null&&delete doc[k]);
+   await CDB.collection('added').doc(idOf(car.url)).set(JSON.parse(JSON.stringify(doc)));XCLOUD=XCLOUD.filter(c=>idOf(c.url)!==idOf(car.url)).concat(doc);XCSIG='';
+   await xMerge();prep();counts();celebrate('Додано в таблицю',car.n+' · ≈'+car.score.toFixed(1),'✅');setTimeout(()=>openCar(idOf(car.url)),900);return;}catch(e){toast('Спільна база не відповіла — додаю тільки на цей пристрій');}}
+ car.phk=keys;XADD=XADD.filter(c=>idOf(c.url)!==idOf(car.url)).concat(car);LS.set('carsAdd',XADD);await xMerge();prep();counts();
+ celebrate('Додано в таблицю',car.n+' · ≈'+car.score.toFixed(1),'✅');setTimeout(()=>openCar(idOf(car.url)),900);}
+// спільна база артефакту (claude.ai): додані машини видно на всіх пристроях; на github.io — локально
+let CDB=null,CAS=null,XCLOUD=[],XCSIG='';
+async function cloudInit(){if(!window.claude||typeof window.claude.use!=='function')return;try{CDB=await window.claude.use('db');}catch(e){CDB=null;}if(!CDB)return;try{CAS=await window.claude.use('assets');}catch(e){CAS=null;}
+ try{CDB.collection('added').onSnapshot(async snap=>{XCLOUD=snap.docs.map(d=>d.data()).filter(c=>c&&c.url&&c.n);const sig=XCLOUD.map(c=>c.url+c.score+(c.imgs||[]).length).sort().join('|');if(sig===XCSIG)return;XCSIG=sig;await xMerge();prep();counts();if(!DR&&VIEW!=='xray'&&!$('insp').classList.contains('on'))go(VIEW,false);},()=>{});}catch(e){}}
+async function xMerge(){R=R.filter(r=>!r.loc);const tids=new Set(R.map(r=>idOf(r.url))),ids=new Set(tids);
+ const cl=XCLOUD.filter(c=>!ids.has(idOf(c.url)));cl.forEach(c=>{R.push(Object.assign({},c,{loc:true,cloud:true}));ids.add(idOf(c.url));});
+ const keep=XADD.filter(c=>!tids.has(idOf(c.url)));if(keep.length!==XADD.length){const gone=XADD.filter(c=>tids.has(idOf(c.url)));gone.forEach(c=>(c.phk||[]).forEach(k=>IDB.del(k).catch(()=>{})));XADD=keep;LS.set('carsAdd',XADD);}
+ for(const c of XADD){if(ids.has(idOf(c.url)))continue;const r=Object.assign({},c);const urls=[];for(const k of c.phk||[]){try{const b=await IDB.get(k);if(b)urls.push(URL.createObjectURL(b));}catch(e){}}if(urls.length){r.img=urls[0];r.imgs=urls;}R.push(r);}}
+async function xRemove(r){if(r.cloud&&CDB){try{await CDB.collection('added').doc(r.id).delete();if(CAS)for(const a of r.aids||[])CAS.delete(a).catch(()=>{});XCLOUD=XCLOUD.filter(c=>idOf(c.url)!==r.id);}catch(e){return toast('Не вдалося прибрати — спробуй ще раз');}}XADD=XADD.filter(c=>idOf(c.url)!==r.id);(r.phk||[]).forEach(k=>IDB.del(k).catch(()=>{}));LS.set('carsAdd',XADD);R=R.filter(x=>x!==r);delete BY[r.id];delete BY[r.url];prep();closeCar();refresh();if(VIEW!=='showroom')go(VIEW,false);toast('Прибрано з таблиці');}
+
+// ================= РЕЖИМ ОГЛЯДУ (сюрприз): кузов + товщиномір, чекліст під модель, фото, вердикт і торг на місці =================
+let INS=LS.get('carsIns',{})||{},IR=null,ITAB=0,IPAN=null;
+const PANELS=[['fb','Передній бампер','M50 14 Q100 2 150 14 L156 40 H44 Z'],['hood','Капот','M48 44 H152 L150 128 H50 Z'],['flf','Ліве переднє крило','M28 50 Q30 42 44 44 L46 132 H28 Z'],['frf','Праве переднє крило','M172 50 Q170 42 156 44 L154 132 H172 Z'],
+ ['dlf','Ліві передні двері','M28 136 H46 V214 H28 Z'],['drf','Праві передні двері','M172 136 H154 V214 H172 Z'],['dlr','Ліві задні двері','M28 218 H46 V292 H28 Z'],['drr','Праві задні двері','M172 218 H154 V292 H172 Z'],
+ ['roof','Дах','M56 166 H144 V280 H56 Z'],['qlr','Ліве заднє крило','M28 296 H46 L48 368 Q32 368 28 356 Z'],['qrr','Праве заднє крило','M172 296 H154 L152 368 Q168 368 172 356 Z'],['trunk','Багажник','M50 308 H150 L152 368 H48 Z'],['rb','Задній бампер','M44 372 H156 L152 398 Q100 410 48 398 Z']];
+const PLC={fb:[100,27],hood:[100,86],flf:[37,90,1],frf:[163,90,1],dlf:[37,175,1],drf:[163,175,1],dlr:[37,255,1],drr:[163,255,1],roof:[100,223],qlr:[37,332,1],qrr:[163,332,1],trunk:[100,338],rb:[100,389]};
+const GLASS=['M52 132 H148 L144 162 H56 Z','M56 284 H144 L148 304 H52 Z'];
+const DEF=[['scr','подряпини'],['dent','вм\'ятина'],['rust','іржа'],['chip','сколи'],['tone','інший відтінок'],['gap','нерівні зазори']];
+const DEFPL={scr:'rysy',dent:'wgniecenie',rust:'rdza',chip:'odpryski',tone:'inny odcień lakieru',gap:'nierówne szczeliny'};
+const PANPL={fb:'przedni zderzak',hood:'maska',flf:'lewy przedni błotnik',frf:'prawy przedni błotnik',dlf:'lewe przednie drzwi',drf:'prawe przednie drzwi',dlr:'lewe tylne drzwi',drr:'prawe tylne drzwi',roof:'dach',qlr:'lewy tylny błotnik',qrr:'prawy tylny błotnik',trunk:'klapa bagażnika',rb:'tylny zderzak'};
+// чекліст: [id, текст, підказка, серйозність 1-3, ремонт від, до, польською]
+function insItems(r){const g=gbT(r.gb),d=r.fuel==='Дизель',us=/США|Канада/.test(r.origin||'');const S=[];
+ S.push(['Документи',[['vin','VIN на кузові = VIN у документах','Під лобовим склом, на стійці дверей і в dowód rejestracyjny',3,0,0,'VIN się nie zgadza'],['keys','Два ключі','Другий ключ коштує дорого',1,300,900,'brak drugiego kluczyka'],['hist','Є історія сервісу / рахунки','Книжка, рахунки, роздруківка з ASO',1,0,0,'brak historii serwisowej'],['cepik','Пробіг збігається з historiapojazdu.gov.pl','Безкоштовно за номером, VIN і датою реєстрації',3,0,0,'przebieg nie zgadza się z historią CEPiK'],...(us?[['usdoc','Документи ввезення з США і фото з аукціону','Якщо ховають фото — була серйозна аварія',2,0,0,'brak dokumentów importu i zdjęć z aukcji']]:[])]]);
+ S.push(['Холодний старт',[['cold','Мотор холодний, коли ти приїхав','Торкнись капота. Теплий — продавець ховає проблеми старту',2,0,0,'silnik był rozgrzany przed oględzinami'],['start','Заводиться одразу, без диму й стуків','Синій дим — олива, білий густий — антифриз, чорний — паливна',3,1500,7000,'dymi / stuki przy zimnym rozruchu'],['idle','Рівні холості, без вібрацій','',2,400,2500,'nierówna praca na biegu jałowym'],['dash','Жодних помилок на панелі','Check Engine, ABS, подушки — після запуску мають згаснути',2,300,3000,'kontrolki błędów na desce']]]);
+ S.push(['Мотор',[['leak','Немає підтікань оливи','Подивись під машину і на мотор зверху',2,300,2500,'wycieki oleju'],['oil','Олива й антифриз в нормі','Масло без «майонезу» під кришкою, антифриз без плівки',3,500,6000,'olej/płyn chłodniczy w złym stanie'],...(d?[['dpf','Без сильного диму при різкому газі (DPF/форсунки)','Різко натисни газ на місці',2,1000,5000,'dymi przy gwałtownym przyspieszeniu']]:[]),...(/GDI|TSI|EcoBoost/i.test(r.eng)?[['burn','Продавець не доливає оливу між замінами','',2,0,4000,'silnik bierze olej']]:[])]]);
+ const GB={cls:[['g1','Перемикання м\'які, без поштовхів 1→2→3','Розганяйся плавно до 60 км/год',3,2500,8000,'szarpanie przy zmianie biegów'],['g2','Кікдаун: різко газ на 60 — швидко скидає передачу','',2,1500,6000,'opóźniona redukcja biegu'],['g3','R і D вмикаються без удару','',2,1500,6000,'uderzenie przy wrzucaniu R/D']],
+  dct:[['g1','Рушає плавно, без тремтіння (DCT)','Рушай повільно в горку/з місця кілька разів',3,3000,9000,'drgania przy ruszaniu (sprzęgło DCT)'],['g2','Плавно повзе в пробці 5–10 км/год','Саме тут видно знос зчеплення',3,3000,9000,'szarpanie przy małych prędkościach'],['g3','Задня передача без стуку','',2,1000,4000,'stuki przy biegu wstecznym']],
+  dsg:[['g1','Рушає плавно, без тремтіння (DSG)','',3,3500,10000,'drgania przy ruszaniu (DSG)'],['g2','Без стуку при скиданні на 1–2','',3,3000,9000,'stuki skrzyni DSG']],
+  ps:[['g1','Рушає плавно, без тремтіння (PowerShift)','',3,3000,9000,'drgania przy ruszaniu (PowerShift)'],['g2','Без затримок при перемиканні','',2,2000,7000,'opóźnienia skrzyni']],
+  cvt:[['g1','Розганяється рівно, без гулу й ривків','Варіатор не має «щабелів»',3,4000,10000,'buczenie/szarpanie CVT']],man:[]};
+ S.push(['Коробка · '+(GBN[g]||''),GB[g]||GB.cls]);
+ S.push(['Тест-драйв',[['steer','Кермо рівне, машина не тягне вбік','',1,200,800,'auto ściąga na bok'],['brake','Гальма без биття в кермі','',1,600,1600,'bicie przy hamowaniu'],['susp','Без стуків на нерівностях','',2,500,2500,'stuki w zawieszeniu'],['bear','Без гулу на 80–100 км/год','Гул, що росте зі швидкістю — підшипник',1,300,900,'szum łożyska'],['awd','4×4 працює (якщо є)','Без стуків і ривків у повороті',2,800,5000,'problem z napędem 4x4']]]);
+ S.push(['Салон і електрика',[['ac','Кондиціонер дує холодним','',2,300,2500,'klimatyzacja nie chłodzi'],['elec','Працює все: вікна, екран, камера, підігріви','',1,100,1500,'nie działa część elektryki'],['wear','Знос керма, педалей, сидіння відповідає пробігу','Вичовгане кермо при «120 тис.» — пробіг скручений',3,0,0,'zużycie wnętrza nie pasuje do przebiegu'],['wet','Немає вологи / запаху сирості','Підніми килимки, глянь у багажник під підлогу',2,500,3000,'wilgoć w kabinie']]]);
+ S.push(['Низ і колеса',[['rust','Немає іржі на порогах, арках, днищі','',2,500,4000,'rdza na progach/nadkolach'],['tyre','Шини ≥ 4 мм і не старші 6 років','DOT на боковині: 2219 = 22-й тиждень 2019',1,1200,2800,'opony do wymiany'],['disc','Гальмівні диски без глибокої борозни','',1,500,1300,'tarcze hamulcowe do wymiany'],['obd','Діагностика OBD без серйозних помилок','Знайомий з тестером або сканер ELM327 за 40 zł',2,200,3000,'błędy w diagnostyce OBD']]]);
+ const own=(typeof ckList==='function'?ckList(r):[]).map((t,i)=>['m'+i,t.replace(/<[^>]+>/g,''),'Особливо для цієї машини',2,0,0,'']);if(own.length)S.unshift(['Саме для цієї машини',own]);
+ return S;}
+function ist(r){return INS[r.url]||{p:{},c:{},n:''};}
+function isave(r,s){s.ts=Date.now();INS[r.url]=s;LS.set('carsIns',INS);}
+function insOpen(id){const r=BY[id];if(!r)return;IR=r;ITAB=0;IPAN=null;const box=$('insp');box.innerHTML=`<div class="iwrap"><div class="ihead"><div><span class="muted">Режим огляду</span><b>${esc(r.n)} · ${r.year} · ${fmt(r.price)} zł</b></div><button class="cbtn x" id="iX" aria-label="Закрити огляд">×</button></div>
+ <div class="itabs" id="itabs"><button data-t="0">🚗 Кузов</button><button data-t="1">✅ Чекліст</button><button data-t="2">🧾 Вердикт</button></div><div class="ibody" id="ibody"></div></div>`;box.classList.add('on');document.body.classList.add('inson');
+ $('iX').onclick=insClose;$('itabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{ITAB=+b.dataset.t;insRender();});insRender();}
+function insClose(){$('insp').classList.remove('on');document.body.classList.remove('inson');$('insp').innerHTML='';IR=null;if(DR)openCar(DR.id,false);}
+// аналіз кузова: базова товщина = медіана заміряних; >1.8× або >250 мкм — перефарбовано, >450 — шпаклівка
+function bodyAn(s){const v=Object.values(s.p).map(x=>x.t).filter(x=>x>0).sort((a,b)=>a-b);const base=v.length>=3?v[Math.floor(v.length/2)]:v.length?Math.min(v[0],140):null;
+ const res={};PANELS.forEach(([k])=>{const p=s.p[k]||{};let lv=0,why=[];const t=p.t;if(t>0&&base){if(t>=450){lv=3;why.push('шпаклівка');}else if(t>Math.max(250,base*1.8)){lv=2;why.push('перефарбовано');}else if(t>base*1.4){lv=1;why.push('товща за інші');}}
+  if(t>0&&t<60){lv=Math.max(lv,1);why.push('дуже тонко — шліфували?');}(p.d||[]).forEach(d=>{const w=d==='rust'?2:d==='tone'||d==='gap'?2:1;lv=Math.max(lv,w);why.push(DEF.find(x=>x[0]===d)[1]);});res[k]={lv,why,t};});return {base,res,n:v.length};}
+const LVC=['var(--good)','var(--gold)','#e0802a','var(--bad)'];
+function insRender(){const r=IR,s=ist(r),b=$('ibody');$('itabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',+x.dataset.t===ITAB));
+ if(ITAB===0){const an=bodyAn(s);
+  b.innerHTML=`<div class="ibodywrap"><svg class="icar" viewBox="0 0 200 412" aria-label="Схема кузова"><path d="M44 10 Q100 -4 156 10 Q176 20 174 60 L174 360 Q172 404 100 410 Q28 404 26 360 L26 60 Q24 20 44 10Z" class="ishell"/>
+   ${GLASS.map(g=>`<path d="${g}" class="iglass"/>`).join('')}
+   ${PANELS.map(([k,n,d])=>{const a=an.res[k];const p=s.p[k]||{};const has=p.t||(p.d&&p.d.length)||(p.ph&&p.ph.length);return `<path d="${d}" class="ipan ${IPAN===k?'sel':''}" data-k="${k}" style="--pc:${has?LVC[a.lv]:'transparent'}"><title>${n}</title></path>`;}).join('')}
+   ${PANELS.map(([k,n,d])=>{const p=s.p[k]||{};if(!p.t)return '';const [cx,cy,side]=PLC[k];return `<text x="${cx}" y="${cy}" class="ipt ${side?'v':''}" ${side?`transform="rotate(-90 ${cx} ${cy})"`:''}>${p.t}</text>`;}).join('')}
+  </svg><div class="iside"><div class="ilg">${['заводська','товща','перефарбовано','шпаклівка / іржа'].map((t,i)=>`<span><i style="background:${LVC[i]}"></i>${t}</span>`).join('')}</div>
+  <div class="ihint">${an.n<3?'Натисни на деталь на схемі й введи товщину фарби з товщиноміра (мкм). Після 3 замірів я знайду «заводську» товщину й підсвічу перефарбовані деталі.':`Заводська товщина ≈ <b>${an.base} мкм</b>. Заміряно ${an.n} з ${PANELS.length}.`}</div>
+  <div id="ipanel"></div><div class="isum">${insBodyList(an)}</div></div></div>`;
+  b.querySelectorAll('.ipan').forEach(p=>p.onclick=()=>{IPAN=p.dataset.k;insRender();});if(IPAN)insPanel();}
+ if(ITAB===1){const S=insItems(r);const done=S.reduce((a,[,it])=>a+it.filter(x=>s.c[x[0]]).length,0),all=S.reduce((a,[,it])=>a+it.length,0);
+  b.innerHTML=`<div class="iprog"><i style="width:${Math.round(done/all*100)}%"></i><span>${done} з ${all}</span></div>${S.map(([h,it])=>`<div class="isec"><h4>${esc(h)}</h4>${it.map(x=>{const v=s.c[x[0]]||0;return `<div class="iit v${v}" data-i="${x[0]}"><div><b>${esc(x[1])}</b>${x[2]?`<span class="muted">${esc(x[2])}</span>`:''}</div><div class="iyn"><button data-v="1" class="${v===1?'on':''}" aria-label="Добре">✓</button><button data-v="2" class="${v===2?'on':''}" aria-label="Проблема">✗</button></div></div>`;}).join('')}</div>`).join('')}
+  <div class="isec"><h4>Мої нотатки з огляду</h4><textarea class="note" id="inote" placeholder="Що сказав продавець, що побачив…">${esc(s.n||'')}</textarea></div>`;
+  b.querySelectorAll('.iit').forEach(row=>row.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const st=ist(r);const v=+bt.dataset.v;st.c=Object.assign({},st.c);if(st.c[row.dataset.i]===v)delete st.c[row.dataset.i];else st.c[row.dataset.i]=v;isave(r,st);const y=b.scrollTop;insRender();b.scrollTop=y;if(navigator.vibrate)try{navigator.vibrate(12);}catch(e){}}));
+  $('inote').oninput=e=>{const st=ist(r);st.n=e.target.value;isave(r,st);};}
+ if(ITAB===2){const V=insVerdict(r);b.innerHTML=`<div class="iverd" style="--vc:${V.c}"><span class="muted">Вердикт</span><b>${V.t}</b><p>${V.why}</p></div>
+  <div class="igrid"><div><span class="muted">Оцінка після огляду</span><b style="color:${col(V.s)}">${V.s.toFixed(1)}</b><em>була ${r.score.toFixed(1)}</em></div><div><span class="muted">Ремонт, що знайшли</span><b>${V.cmax?fmt(V.cmin)+'–'+fmt(V.cmax)+' zł':V.probs.length?'на СТО':'0 zł'}</b><em>${V.probs.length} проблем</em></div><div><span class="muted">Пропонуй</span><b style="color:var(--gold)">${fmt(V.offer)} zł</b><em>замість ${fmt(r.price)}</em></div></div>
+  ${V.probs.length||V.painted.length?`<div class="isec"><h4>Що знайшли</h4><ul class="xfl">${V.painted.map(p=>`<li><i style="background:${LVC[p.lv]}">!</i><span>${esc(p.n)}: ${esc(p.why.join(', '))}${p.t?` (${p.t} мкм)`:''}</span></li>`).join('')}${V.probs.map(x=>`<li><i style="background:${x[3]>=3?'var(--bad)':'var(--gold)'}">✗</i><span>${esc(x[1])}${x[4]?` · ремонт ${fmt(x[4])}–${fmt(x[5])} zł`:''}</span></li>`).join('')}</ul></div>`:'<div class="isec muted">Поки що проблем не відмічено. Пройди кузов і чекліст.</div>'}
+  <div class="xacts"><button class="btn gold" id="iPl">🤝 Торг на місці (PL)</button><button class="btn" id="iRep">📨 Звіт для Claude</button><button class="btn ghost" id="iClr">Почати огляд заново</button></div>
+  ${insCompare()}`;
+  $('iPl').onclick=()=>copyTxt(insPl(r,V),'Текст для торгу польською скопійовано');$('iRep').onclick=()=>copyTxt(insRep(r,V),'Звіт скопійовано — встав мені в чат');
+  $('iClr').onclick=()=>{if(b.dataset.c!=='1'){b.dataset.c='1';$('iClr').textContent='Точно стерти огляд?';return;}delete INS[r.url];LS.set('carsIns',INS);ITAB=0;insRender();toast('Огляд стерто');};
+  b.querySelectorAll('[data-insopen]').forEach(x=>x.onclick=()=>insOpen(x.dataset.insopen));}}
+function insBodyList(an){const bad=PANELS.filter(([k])=>an.res[k].lv>=2);return bad.length?`<b style="color:var(--bad)">Підозрілі деталі: ${bad.length}</b><div class="muted">${bad.map(([k,n])=>n+' — '+an.res[k].why.join(', ')).join('<br>')}</div>`:'';}
+function insPanel(){const r=IR,k=IPAN,s=ist(r),p=s.p[k]||{},n=PANELS.find(x=>x[0]===k)[1];const box=$('ipanel');
+ box.innerHTML=`<div class="ipop"><div class="ipop-h"><b>${n}</b><button class="cbtn x sm" id="ipC" aria-label="Закрити деталь">×</button></div>
+ <label class="ith"><span>Товщина фарби, мкм</span><input id="ipT" type="number" inputmode="numeric" min="0" max="3000" value="${p.t||''}" placeholder="напр. 120"></label>
+ <div class="ichips">${[100,120,140,180,250,350,500].map(v=>`<button data-t="${v}" class="${p.t===v?'on':''}">${v}</button>`).join('')}</div>
+ <div class="idef">${DEF.map(([d,l])=>`<button data-d="${d}" class="${(p.d||[]).includes(d)?'on':''}">${l}</button>`).join('')}</div>
+ <div class="iph" id="ipPh"></div><label class="btn sm">📷 Фото деталі<input id="ipF" type="file" accept="image/*" capture="environment" hidden></label></div>`;
+ const up=f=>{const st=ist(r);st.p=Object.assign({},st.p);st.p[k]=Object.assign({},st.p[k]||{},f);isave(r,st);};
+ $('ipC').onclick=()=>{IPAN=null;insRender();};
+ $('ipT').onchange=e=>{up({t:+e.target.value||0});const y=IPAN;insRender();};
+ box.querySelectorAll('[data-t]').forEach(x=>x.onclick=()=>{up({t:+x.dataset.t});insRender();});
+ box.querySelectorAll('[data-d]').forEach(x=>x.onclick=()=>{const cur=(ist(r).p[k]||{}).d||[];up({d:cur.includes(x.dataset.d)?cur.filter(z=>z!==x.dataset.d):cur.concat(x.dataset.d)});insRender();});
+ $('ipF').onchange=async e=>{const f=e.target.files[0];if(!f)return;const bl=await shrink(f);if(!bl)return;const key='ins'+Date.now().toString(36);if(await IDB.put(key,bl).catch(()=>false)){up({ph:((ist(r).p[k]||{}).ph||[]).concat(key)});toast('Фото збережено');insRender();}};
+ (async()=>{const ph=$('ipPh');if(!ph)return;for(const key of p.ph||[]){const bl=await IDB.get(key).catch(()=>null);if(bl&&$('ipPh')){const u=URL.createObjectURL(bl);ph.insertAdjacentHTML('beforeend',`<img src="${u}" alt="">`);}}})();}
+function insVerdict(r){const s=ist(r);const an=bodyAn(s);const S=insItems(r);const items=S.flatMap(([,it])=>it);const probs=items.filter(x=>s.c[x[0]]===2);
+ const painted=PANELS.filter(([k])=>an.res[k].lv>=2).map(([k,n])=>Object.assign({k,n},an.res[k]));
+ const crit=probs.filter(x=>x[3]>=3).length,mid=probs.filter(x=>x[3]===2).length,minor=probs.filter(x=>x[3]===1).length;const putty=painted.filter(p=>p.lv>=3).length;
+ let cmin=probs.reduce((a,x)=>a+x[4],0),cmax=probs.reduce((a,x)=>a+x[5],0);
+ const sc=Math.max(1,r.score-crit*1.2-mid*.45-minor*.15-painted.length*.25-putty*.4);
+ const lose=(cmin+cmax)/2+painted.length*450+putty*600;const offer=Math.max(Math.round(r.price*.75/500)*500,Math.floor((r.price-lose-r.price*.03)/500)*500);
+ const fatal=probs.find(x=>['vin','cepik','wear'].includes(x[0]));const checked=Object.keys(s.c).length;
+ let t,c,why;if(fatal){t='Не брати';c='var(--bad)';why=`«${fatal[1]}» — це не ремонт, а обман. Такі машини краще не купувати взагалі.`;}
+ else if(crit>=2||putty>=2||sc<r.score-2){t='Не брати';c='var(--bad)';why='Забагато серйозного: ремонт з\'їсть усю вигоду.';}
+ else if(crit||mid||painted.length){t='Брати тільки з торгом';c='var(--gold)';why=`Є що виправляти. Знижка на ${fmt(Math.max(0,r.price-offer))} zł виправдана — аргументи готові польською.`;}
+ else if(checked<8){t='Ще рано казати';c='var(--blue)';why='Відміть хоча б половину чекліста й заміряй кузов.';}
+ else{t='Можна брати';c='var(--good)';why='Серйозних проблем не знайшли. Все одно поторгуйся на 3–5%.';}
+ return {s:sc,cmin,cmax,offer,probs,painted,t,c,why};}
+function insPl(r,V){const pts=V.painted.map(p=>`${PANPL[p.k]} — ${p.lv>=3?'szpachla':'lakierowany'}${p.t?` (${p.t} µm)`:''}`).concat(V.probs.filter(x=>x[6]).map(x=>x[6]));
+ return `Dziękuję za możliwość obejrzenia auta. Auto mi się podoba, ale podczas oględzin zauważyłem:\n${pts.length?pts.map(x=>'– '+x).join('\n'):'– kilka drobnych rzeczy do poprawy'}\n${V.cmin?`Naprawa to według mnie ok. ${fmt(V.cmin)}–${fmt(V.cmax)} zł.\n`:''}Mogę zapłacić ${fmt(V.offer)} zł i zabrać auto od razu.`;}
+function insRep(r,V){const s=ist(r);return `Огляд: ${r.n} ${r.year}, ${r.city} (${r.url})\nВердикт: ${V.t}. Оцінка після огляду ${V.s.toFixed(1)} (була ${r.score.toFixed(1)}).\n`+(V.painted.length?'Кузов: '+V.painted.map(p=>p.n+' '+p.why.join('/')+(p.t?' '+p.t+' мкм':'')).join('; ')+'\n':'Кузов: без підозрілих деталей\n')+(V.probs.length?'Проблеми: '+V.probs.map(x=>x[1]).join('; ')+'\n':'')+(s.n?'Нотатки: '+s.n+'\n':'')+`Ремонт ${fmt(V.cmin)}–${fmt(V.cmax)} zł, пропоную ${fmt(V.offer)} zł.`;}
+function insCompare(){const seen=Object.keys(INS).map(u=>BY[u]).filter(Boolean).map(r=>({r,V:insVerdict(r)})).sort((a,b)=>b.V.s-a.V.s);if(seen.length<2)return '';
+ return `<div class="isec"><h4>Усі твої огляди</h4>${seen.map(({r,V},i)=>`<button class="ixc ${r===IR?'on':''}" data-insopen="${r.id}"><b style="color:${col(V.s)}">${V.s.toFixed(1)}</b><span>${i===0?'🏆 ':''}${esc(r.n)} · ${esc(r.city)}</span><em style="color:${V.c}">${V.t}</em></button>`).join('')}</div>`;}
+
+
+// ринок і торг у картці кожної машини
+function marketHTML(r){if(!r.price||!R.length)return '';const fp=fairOf(r);const d=r.price-fp,pct=Math.max(-40,Math.min(40,(r.price/fp-1)*100));
+ return `<div class="dmk"><div><span class="muted">Ринок серед схожих</span><b>${fmt(Math.round(fp/100)*100)} zł</b></div><div class="xgauge"><i style="left:${50+pct*1.2}%"></i><span>дешевше</span><span>дорожче</span></div><div class="dmk-r"><b style="color:${d<=0?'var(--good)':'var(--bad)'}">${d<=0?'Дешевше':'Дорожче'} на ${fmt(Math.abs(Math.round(d/100)*100))} zł</b>${r.status!=='sold'?`<button class="btn sm" id="dOff">🤝 Торг (PL) · ${fmt(offerCar(r))} zł</button>`:''}</div></div>`;}
+const offerCar=r=>{const fp=fairOf(r);return Math.max(Math.round(r.price*.85/500)*500,Math.floor(Math.min(r.price,fp*1.03)*.965/500)*500);};
+function plOfferCar(r){const fp=fairOf(r);const arg=[];if(r.price>fp*1.02)arg.push(`podobne egzemplarze są wystawione średnio za ok. ${fmt(Math.round(fp/500)*500)} zł`);if(r.km>180000)arg.push(`przebieg ${fmt(r.km)} km oznacza zbliżający się większy serwis`);if(/США|Канада/.test(r.origin||''))arg.push('auto pochodzi z USA, co obniża wartość przy odsprzedaży');if(/DCT|DSG|PowerShift/.test(r.gb))arg.push('skrzynia dwusprzęgłowa wymaga serwisu');
+ return `Dzień dobry, jestem zainteresowany ${r.n} ${r.year} (${r.url}).\nAuto mi się podoba${arg.length?', ale '+arg.join(', ')+'.':'.'}\nCzy byłaby możliwa cena ${fmt(offerCar(r))} zł? Mogę przyjechać szybko i zdecydować na miejscu, płatność od ręki.\nPozdrawiam`;}
 // ================= СТАРТ =================
 function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('car=')){const r=BY[h.slice(4)];if(r){if(VIEW!=='table'&&!$('app').querySelector('.view')){T.cat=r.status==='sold'||!r.pot||r.cat?r.cat:'car';go('table',false);}openCar(r.id,false);return;}}
- const v=h==='potential'?'table':h==='top'?'table':h;if(h==='potential')T.cat='pot';go(['showroom','table','board','map','trip'].includes(v)?v:'showroom',false);}
+ const v=h==='potential'?'table':h==='top'?'table':h;if(h==='potential')T.cat='pot';if(v==='xray')xUnlock(true);go(['showroom','table','board','map','trip','xray'].includes(v)?v:'showroom',false);}
 const TI={auto:'<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>',light:'<circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g>',dark:'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="currentColor"/>'};
 const THEMES=['auto','light','dark'],THN={auto:['auto','Тема як на пристрої'],light:['light','Світла тема'],dark:['dark','Темна тема']};
 let THEME=LS.get('carsTheme','auto');if(!THEMES.includes(THEME))THEME='auto';
@@ -1353,7 +1775,7 @@ async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.
  addEventListener('pointermove',e=>{const s=$('spot');s.style.setProperty('--x',e.clientX+'px');s.style.setProperty('--y',e.clientY+'px');},{passive:true});
  addEventListener('scroll',()=>$('hdr').classList.toggle('sc2',scrollY>8),{passive:true});
  try{R=await (await fetch('data.json',{cache:'no-store'})).json();}catch(e){$('app').innerHTML='<div class="empty"><b>Не вдалося завантажити дані</b>Онови сторінку. Якщо не допоможе — дані тимчасово недоступні.</div>';return;}
- prep();counts();
+ await xMerge().catch(()=>{});prep();counts();xInit();cloudInit();
  document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{closeCar();go(b.dataset.v);});
  
  $('dX').onclick=closeCar;$('scrim').onclick=closeCar;
@@ -1362,7 +1784,7 @@ async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.
   const c=e.target.closest('[data-cmp]');if(c){e.stopPropagation();cmpToggle(c.dataset.cmp);return;}
   const ro=e.target.closest('[data-route]');if(ro){e.stopPropagation();routeTo(ro.dataset.route);return;}
   const o=e.target.closest('[data-open]');if(o){e.stopPropagation();closeModal();if(MAP)MAP.closePopup();openCar(o.dataset.open);}},true);
- document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(LB)lbClose();else if($('modal').innerHTML)closeModal();else if($('swv').innerHTML)swClose();else if(DR)closeCar();return;}
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('insp').classList.contains('on')){if(IPAN){IPAN=null;insRender();}else insClose();}else if(LB)lbClose();else if($('modal').innerHTML)closeModal();else if($('swv').innerHTML)swClose();else if(DR)closeCar();return;}
   if(LB){if(e.key==='ArrowLeft')lbGo(-1);if(e.key==='ArrowRight')lbGo(1);return;}
   if($('swv').innerHTML){if(e.key==='ArrowLeft')swGo(-1);if(e.key==='ArrowRight')swGo(1);return;}
   if(VIEW==='showroom'&&!DR&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){if(e.key==='ArrowLeft')shStep(-1);if(e.key==='ArrowRight')shStep(1);}});
