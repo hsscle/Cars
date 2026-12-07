@@ -811,7 +811,7 @@ function go(v,push=true){if(!['showroom','table','board','map','trip','xray','pi
 function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
 function counts(){tripBadge();const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
 
-const VER='08.12 · 00:15';
+const VER='08.12 · 00:20';
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
 function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
@@ -1051,7 +1051,8 @@ function tRender(){const box=$('tbody');if(!box)return;const rows=sorted(filtere
 function favBeams(){const box=$('tbody');if(!box)return;for(const b of [...BEAMS])if(!b.el.isConnected){b.cv.remove();b.gv.remove();BEAMS.delete(b);}box.querySelectorAll('.fbeam').forEach(x=>{if(x._beam){x._beam.cv.remove();x._beam.gv.remove();BEAMS.delete(x._beam);}x.remove();});
  const br=box.getBoundingClientRect();box.querySelectorAll('tr[data-id],.mc').forEach(t=>{const r=BY[t.dataset.id];if(!r||!my(r.url).fav||!t.offsetHeight)return;
   if(t.tagName==='TR'){// offset*, а не getBoundingClientRect: рядки ще в'їжджають анімацією
-   const tb=t.closest('table');const o=document.createElement('div');o.className='fbeam';o.style.cssText=`left:${tb.offsetLeft+t.offsetLeft+4}px;top:${tb.offsetTop+t.offsetTop+3}px;width:${t.offsetWidth-8}px;height:${t.offsetHeight-6}px`;box.appendChild(o);beamAttach(o,r.score);}else beamAttach(t,r.score);});}
+   const tb=t.closest('table');const o=document.createElement('div');o.className='fbeam';o.style.cssText=`left:${tb.offsetLeft+t.offsetLeft+4}px;top:${tb.offsetTop+t.offsetTop+3}px;width:${t.offsetWidth-8}px;height:${t.offsetHeight-6}px`;box.appendChild(o);beamAttach(o,r.score);}else{// картка на телефоні: обводка поверх, бо .mc обрізає все, що виходить за край
+   let x=0,y=0,e=t;while(e&&e!==box){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent;}const o=document.createElement('div');o.className='fbeam';o.style.cssText=`left:${x}px;top:${y}px;width:${t.offsetWidth}px;height:${t.offsetHeight}px;border-radius:${getComputedStyle(t).borderTopLeftRadius}`;box.appendChild(o);beamAttach(o,r.score);}});}
 
 // ================= КАРТКА МАШИНИ (шухляда) =================
 let DR=null;
