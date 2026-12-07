@@ -804,7 +804,7 @@ function go(v,push=true){if(!['showroom','table','board','map','trip','xray','pi
 function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
 function counts(){tripBadge();const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
 
-const VER='07.12 · 23:20';
+const VER='07.12 · 23:40';
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
 function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
@@ -1442,9 +1442,17 @@ function xBuild(){const rows=R.map(featOf);const famC={},brC={};rows.forEach(f=>
  let es=0,ep=0;const K=10;for(let k=0;k<K;k++){const tr=all.filter(i=>i%K!==k),te=all.filter(i=>i%K===k);const a=fit(tr,ys,1.2),c=fit(tr,yp,1.5);te.forEach(i=>{es+=Math.abs(dot(a,X[i])-ys[i]);ep+=Math.abs(Math.exp(dot(c,X[i]))-rows[i].price);});}
  XM={vec,ws,wp,names,rows,X,maeS:es/rows.length,maeP:ep/rows.length,mean:X[0].map((_,j)=>X.reduce((s,x)=>s+x[j],0)/X.length)};return XM;}
 const dot=(w,x)=>w.reduce((s,v,i)=>s+v*x[i],0);
-function xPredict(f){const M=XM||xBuild();const x=M.vec(f);const s=Math.max(3,Math.min(9.9,dot(M.ws,x)));const p=Math.exp(dot(M.wp,x));
+// оцінка = найближчі такі самі машини, які я вже оцінив, з поправкою на рік, пробіг, коробку, паливо
+function xPeer(f,skip){const same=R.filter(r=>r!==skip&&!r.loc&&r.score>=6&&!/бит/i.test(r.n)&&featOf(r).fam===f.fam);if(same.length<2)return null;
+ const L=same.map(r=>{const g=featOf(r);const d=Math.abs(g.year-f.year)*.6+Math.abs(Math.log((g.km||150000)/(f.km||150000)))*1.5+(g.gb===f.gb?0:1.5)+(g.fuel===f.fuel?0:1)+((g.hp&&f.hp&&Math.abs(g.hp-f.hp)>25)?.6:0);
+  let adj=(f.year-g.year)*.15-Math.log((f.km||150000)/(g.km||150000))*.35;
+  if(g.gb!==f.gb){const P={cls:0,cvt:-.2,dct:-.5,dsg:-.6,ps:-.6,man:-3};adj+=(P[f.gb]||0)-(P[g.gb]||0);}
+  if(g.fuel!==f.fuel&&f.fuel==='lpg')adj-=.8;if(f.us&&!g.us)adj-=.3;if(!f.us&&g.us)adj+=.3;
+  return {r,d,v:g.score+adj};}).sort((a,b)=>a.d-b.d).slice(0,5);
+ let w=0,v=0;L.forEach(x=>{const k=1/(.5+x.d);w+=k;v+=k*x.v;});return {s:v/w,peers:L};}
+function xPredict(f){const M=XM||xBuild();const x=M.vec(f);const pe=xPeer(f);const s=Math.max(3,Math.min(9.9,pe?pe.s:dot(M.ws,x)));const p=Math.exp(dot(M.wp,x));
  const con=x.map((v,j)=>({n:M.names[j],v:M.ws[j]*(v-M.mean[j]),on:j<=2||j===14||v!==0})).filter((c,j)=>j>0&&c.on&&Math.abs(c.v)>=.05).sort((a,b)=>Math.abs(b.v)-Math.abs(a.v)).slice(0,6);
- return {s,p,con,maeS:M.maeS,maeP:M.maeP};}
+ return {s,p,con:pe?pe.peers.slice(0,4).map(x=>({n:`${x.r.n.replace(/^Mazda |^Kia |^Hyundai /,'')} ${x.r.year}, ${Math.round(x.r.km/1000)} тис. → ${x.r.score.toFixed(1)}`,v:x.v-x.r.score,peer:1})):con,maeS:pe?.35:M.maeS,maeP:M.maeP};}
 // ринкова ціна машини з таблиці (для картки)
 function fairOf(r){const M=XM||xBuild();return Math.exp(dot(M.wp,M.vec(featOf(r))));}
 // ---- 3. схожі й дублі
@@ -1606,7 +1614,7 @@ function xShow(X,save){XCUR=X;const {o,f,pr,nb,fl,vin,gi,dist}=X;const name=[o.b
  const fld=(k,l,v,ph)=>`<label><span>${l}</span><input data-xk="${k}" value="${esc(v??'')}" placeholder="${ph||'?'}"></label>`;
  $('xres').innerHTML=`${nb.dup?`<div class="xdup"><b>⚠ Схоже, це вже є:</b> ${nb.dup.why}.${nb.dup.r?` <button class="btn sm" data-open="${nb.dup.r.id}">${esc(nb.dup.r.n)} · ${esc(nb.dup.r.city)} · ${nb.dup.r.score.toFixed(1)}${nb.dup.r.status==='sold'?' (продана)':''}</button>${nb.dup.r.price&&o.price&&nb.dup.r.price!==o.price?` <span class="muted">Ціна в таблиці ${fmt(nb.dup.r.price)} → зараз ${fmt(o.price)} zł</span>`:''}`:''}</div>`:''}
  <div class="xgrid"><div class="xcard xscore beam" id="xsc"><span class="muted">Оцінка за моїми правилами</span><div class="xbig" style="color:${col(pr.s)}">≈${pr.s.toFixed(1)}</div><div class="muted">${esc(name)}${o.year?' · '+o.year:''}${miss.length?` · <span style="color:var(--gold)">не знайшов: ${miss.map(k=>({year:'рік',km:'пробіг',price:'ціну',gbRaw:'коробку'}[k])).join(', ')}</span>`:''}</div>
-  <div class="xcon">${pr.con.map(c=>`<div><span>${esc(c.n.replace(/^Модель |^Марка /,''))}</span><i style="--w:${Math.min(100,Math.abs(c.v)*120)}%;--c:${c.v>0?'var(--good)':'var(--bad)'}" class="${c.v>0?'p':'n'}"></i><b style="color:${c.v>0?'var(--good)':'var(--bad)'}">${c.v>0?'+':''}${c.v.toFixed(1)}</b></div>`).join('')}</div></div>
+  ${pr.con[0]&&pr.con[0].peer?'<div class="muted" style="margin-top:10px;font-size:12.5px">Порахував від найближчих таких самих у таблиці (поправка на рік і пробіг):</div>':''}<div class="xcon">${pr.con.map(c=>`<div><span>${esc(c.n.replace(/^Модель |^Марка /,''))}</span><i style="--w:${Math.min(100,Math.abs(c.v)*120)}%;--c:${c.v>0?'var(--good)':'var(--bad)'}" class="${c.v>0?'p':'n'}"></i><b style="color:${c.v>0?'var(--good)':'var(--bad)'}">${c.v>0?'+':''}${c.v.toFixed(1)}</b></div>`).join('')}</div></div>
  <div class="xcard"><span class="muted">Ринок серед схожих у таблиці</span><div class="xbig sm">${fmt(Math.round(pr.p/100)*100)} zł</div>${o.price?`<div class="xgauge"><i style="left:${50+pct*1.2}%"></i><span>дешевше</span><span>дорожче</span></div><div><b style="color:${diff<=0?'var(--good)':'var(--bad)'}">${diff<=0?'Дешевше':'Дорожче'} ринку на ${fmt(Math.abs(Math.round(diff/100)*100))} zł</b> <span class="muted">(${pct>0?'+':''}${pct.toFixed(0)}%)</span></div>`:'<div class="muted">Ціни в тексті не знайшов</div>'}
   ${o.price?`<div class="xoff">Пропонуй <b>${fmt(offerOf(X))} zł</b></div>`:''}${dist?`<div class="muted" style="margin-top:6px">📍 ${esc(o.city||o.woj)} — ${dist.approx?'~':''}${dist.km} км від дому${dist.approx?' (по воєводству)':''}</div>`:''}</div></div>
  <div class="xcard"><h4>Що знайшов в оголошенні <span class="c">можна виправити — все перерахується</span></h4><div class="xform">${fld('brand','Марка',o.brand)}${fld('model','Модель',o.model)}${fld('year','Рік',o.year)}${fld('km','Пробіг, км',o.km)}${fld('price','Ціна, zł',o.price)}${fld('cc','Об\'єм, см³',o.cc)}${fld('hp','Потужність, KM',o.hp)}${fld('fuel','Паливо',o.fuel,'Бензин / Дизель')}${fld('gbRaw','Коробка',o.gbRaw,'Автомат / DCT / DSG')}${fld('origin','Походження',o.origin)}${fld('city','Місто',o.city)}${fld('vin','VIN',o.vin)}</div>
