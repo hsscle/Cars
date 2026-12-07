@@ -1597,8 +1597,8 @@ async function xImgs(fs){if(!fs.length)return;XSHOTS=fs;const pg=$('xprog'),bar=
  try{const txt=await ocrFiles(fs,prog);const ta=$('xta');ta.value=(ta.value?ta.value+'\n':'')+txt.trim();prog(1,'Готово');setTimeout(()=>pg.hidden=true,600);xGo(ta.value);}
  catch(e){pt.textContent='Не вдалося розпізнати скрін. Спробуй вставити текст або посилання.';bar.style.width='0';}}
 function xGo(txt){if(!txt||!txt.trim())return toast('Встав посилання, текст або скрін');const o=xParse(txt);
- if(!o.brand&&!o.year&&!o.km&&!o.price){if(o.id&&BY[o.id]){openCar(o.id);return toast('Ця машина вже є в таблиці');}
-  $('xres').innerHTML=`<div class="xcard xempty"><b>Не бачу даних машини.</b> ${o.url?'OTOMOTO не дає сайту прочитати сторінку за посиланням, тож скопіюй сюди текст оголошення або кинь скріни (там, де рік, пробіг, двигун, ціна).':'Встав повний текст оголошення або скріни.'}</div>`;return;}
+ if(!o.year&&!o.km&&!o.price){if(o.id&&BY[o.id]){openCar(o.id);return toast('Ця машина вже є в таблиці');}
+  $('xres').innerHTML=`<div class="xcard xempty"><b>Не бачу даних машини.</b> ${o.url?'З посилання видно тільки назву машини: OTOMOTO не дає іншим сайтам читати свої сторінки. Відкрий оголошення, зроби 2–3 скріни (ціна, «Szczegóły» з роком, пробігом, двигуном і коробкою) і натисни «📷 Скріни оголошення». Або виділи весь текст оголошення, скопіюй і встав сюди.':'Встав повний текст оголошення або скріни.'}</div>`;return;}
  xShow(xRun(o),true);}
 function xShow(X,save){XCUR=X;const {o,f,pr,nb,fl,vin,gi,dist}=X;const name=[o.brand,o.model].filter(Boolean).join(' ')||f.fam;
  if(save){const t=`${name} ${o.year||''} · ${o.price?fmt(o.price)+' zł':''}`;XH=[{t,s:pr.s,d:new Date().toLocaleString('uk-UA',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}),o:Object.assign({},o)}].concat(XH.filter(h=>!(h.o.id&&h.o.id===o.id)&&!(h.o.raw===o.raw))).slice(0,30);LS.set('carsXr',XH);}
