@@ -68,7 +68,8 @@
   "sv": 1,
   "cat": "car",
   "fc": 8.3,
-  "color": "срібна"
+  "color": "срібна",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ink1ZXpjaHY4c20wei1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hs8u1GEm9ZFTIl4tMNPhqYLPPw5fvsh66KSJztAGt1c/image"
  },
  {
   "n": "Mazda 6",
@@ -134,7 +135,8 @@
   "sv": 1,
   "cat": "car",
   "fc": 6.0,
-  "color": "червона"
+  "color": "червона",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imp3dHlicWFwbmVsMzEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.Cfb0h7TgECaLB7dm74cqMvHz8JeqxZuHjR8rrr-ccDE/image"
  },
  {
   "n": "Volvo S60 T3",
@@ -266,7 +268,8 @@
   "ask": "На СТО: рівень оливи, DPF, форсунки, холодний запуск",
   "sv": 1,
   "cat": "car",
-  "fc": 6.0
+  "fc": 6.0,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImgxbXczNXowYzNpZy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NMaIxs6Nww_LzNgVerFcg9yv06nmewsx9S2eCS4euFc/image"
  },
  {
   "n": "Kia Optima",
@@ -531,7 +534,8 @@
   "cat": "car",
   "fc": 7.2,
   "color": "темно-синя",
-  "pp": 35900
+  "pp": 35900,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNiMW5nbnB4NDFjdDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.COE_Oj-Jn8eYWPakQyqoOncJomUL99DPrCG6D_UGDyc/image"
  },
  {
   "n": "Mazda 3",
@@ -594,7 +598,8 @@
   "sv": 2,
   "cat": "car",
   "fc": 5.5,
-  "color": "чорна"
+  "color": "чорна",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im8wcWd5ZnR5NnNkNzItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.e6Hu1EcGtVlTNVjDl8LwMUVhUACrar4cMWdk48hPwtg/image"
  },
  {
   "n": "Hyundai i30 (універсал)",
@@ -662,7 +667,8 @@
   "sv": 1,
   "cat": "car",
   "fc": 8.3,
-  "color": "біла перламутр"
+  "color": "біла перламутр",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRqbTc5ZnVrdWZyMzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.2Ddq9JmGPxcFVM28sF53aK_IweWgOQHZvZlUeuIr_0A/image"
  },
  {
   "n": "VW Passat (США)",
@@ -889,7 +895,8 @@
   "sv": 2,
   "cat": "car",
   "fc": 8.3,
-  "color": "темно-синя"
+  "color": "темно-синя",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imw5OXJxOHc1dGV3aDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.KJe-R0R3L-CLGnkNq8hYYjgiBIDhYrGmygEvMzvW_E4/image"
  },
  {
   "n": "Hyundai i40",
@@ -954,7 +961,8 @@
   "sv": 1,
   "cat": "car",
   "fc": 6.3,
-  "color": "біла"
+  "color": "біла",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndmaDZ5OHlyeW00MTEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.PiFotQniW3WHSZDMFBRFUymAMy4L9Q_FBF_8ctzEPjw/image"
  },
  {
   "n": "Kia Optima",
@@ -986,7 +994,8 @@
   "sv": 0,
   "cat": "car",
   "fc": 6.0,
-  "color": "біла"
+  "color": "біла",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtuMzJlMzdzbmF3aDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.NvVrpkD3D2Kwf5DFFnL1NGhOY64xcT1iGZzqpypjj9s/image"
  },
  {
   "n": "Kia Optima",
@@ -1141,7 +1150,8 @@
   "sv": 1,
   "cat": "car",
   "fc": 6.0,
-  "color": "інший колір (металік)"
+  "color": "інший колір (металік)",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjdtbzI0NWpkcGF5ci1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.45wvtIDHANxQfUWuwzNOkZw7r-u36Vc7WjQPeKxX5eM/image"
  },
  {
   "n": "Kia Optima GT",
@@ -1263,7 +1273,8 @@
   "sum": "Кіт у мішку. З VIN і історією — до ~8.",
   "sv": 0,
   "cat": "suv",
-  "fc": 7.8
+  "fc": 7.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InlreWFmZmRjNGZhbDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.cH8hCjUuVDurcgDWyRTcqoVldEZh2xxai59d25DQyuw/image"
  },
  {
   "n": "Ford Fusion",
@@ -1441,7 +1452,8 @@
   "sum": "Пропустити.",
   "sv": 0,
   "cat": "car",
-  "fc": 10.0
+  "fc": 10.0,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ind4OWpiaDg1ZXZrdC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.nWR_jmd_JQHkvqRb31Fd_HZsqsBeABz_y2-OC89IRFc/image"
  },
  {
   "n": "Mazda 3",
@@ -1572,7 +1584,8 @@
   "sum": "Недорогий і непогано оснащений, але турбо 242 к.с. з середнім автоматом, американське походження без перевірки й плутанина з приводом. До Mazda 6 далеко; має сенс лише якщо bidfax чистий.",
   "sv": 0,
   "cat": "suv",
-  "fc": 10.5
+  "fc": 10.5,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IncweHd1MTVpaDV6NjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.1_vhFRUtvUUgxs1H1HXQXnbmMM48_T5vsZk__gh9jNk/image"
  },
  {
   "n": "Renault Talisman",
@@ -1715,7 +1728,8 @@
   "pot": 9.5,
   "sv": 1,
   "cat": "car",
-  "fc": 7.0
+  "fc": 7.0,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNlajAyc3ZlOGVwajEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.QtJMEhYhZVIuBVr4jKFqXkHGbFqYzrepXauti4f5NOw/image"
  },
  {
   "n": "Hyundai Elantra",
@@ -1823,7 +1837,8 @@
   "sum": "Багата і з малим пробігом на папері, але корейський імпорт і старий гібрид — для 5 років спокійної їзди ризиковано. Краще пропустити.",
   "sv": 0,
   "cat": "car",
-  "fc": 6.0
+  "fc": 6.0,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjR3anY3dHVwdnh6OS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.pFDNNPTByDC4QCcDyD6fEMUaQxYloseFtuHSDVGQ6DA/image"
  },
  {
   "n": "Kia Forte («Ceed»)",
@@ -1859,7 +1874,8 @@
   "sum": "Цікава: малий пробіг і багата. Але оголошення плутане, а 2.0 GDI з США гірший за прості MPI. Якщо bidfax чистий — ~8.6.",
   "sv": 0,
   "cat": "car",
-  "fc": 8.0
+  "fc": 8.0,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImM1eXJ4aHlqMzJhdjEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.z_ODKxJTuTbu5j40BPpxQax6AIOZNFqpzbXEpcSKMLg/image"
  },
  {
   "n": "Kia Optima",
@@ -1968,7 +1984,8 @@
   "sum": "Близько і недорого, але турбо 1.5 EcoBoost без історії — для 5 спокійних років гірше за атмосферні Mazda/Hyundai.",
   "sv": 0,
   "cat": "car",
-  "fc": 8.3
+  "fc": 8.3,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImttZWxhYjd2eWRybDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.u2NBrH2SgBYBdRSeayVplZabDh98hfV7aH5OYfeod0w/image"
  },
  {
   "n": "Kia Ceed",
@@ -2035,7 +2052,8 @@
   "sum": "Пропустити: нестиковка з пробігом.",
   "sv": 1,
   "cat": "car",
-  "fc": 5.5
+  "fc": 5.5,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijg5bDB4a2QwcG14NTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.wde7fytqgQccuAelcLtTB52EWhJ8Q4Be4ibwvigDLSA/image"
  },
  {
   "n": "Kia Sportage 4x4",
@@ -2069,7 +2087,8 @@
   "sum": "Нормальний Sportage, але перекуп і дуже далеко.",
   "sv": 0,
   "cat": "suv",
-  "fc": 7.8
+  "fc": 7.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijk4dm1xdWJmZ2FpMjMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ZZyNOzRqk0BUasWe_eIqenKcZVK6GulzrokZU3qIbZ0/image"
  },
  {
   "n": "Kia Optima XL",
@@ -2103,7 +2122,8 @@
   "sum": "Близька і з салону, але робот і дорого.",
   "sv": 1,
   "cat": "car",
-  "fc": 6.0
+  "fc": 6.0,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IncwcWl1Y3ZqcW53cTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.zLSIAlJpEexahdMUNd9qDwlXcc9-tMBWrbTSCEBstlY/image"
  },
  {
   "n": "Kia Sportage Platinum AWD",
@@ -2135,7 +2155,8 @@
   "sum": "Багатий, але далеко й без історії.",
   "sv": 0,
   "cat": "suv",
-  "fc": 7.8
+  "fc": 7.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjV3NTZsbW9hZXJhcTEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.iQO1WNSertrRIrcuiCjMUW3AO62l3p8zMYdXgktrh1w/image"
  },
  {
   "n": "Kia Sportage 4x4",
@@ -2169,7 +2190,8 @@
   "sum": "Найкращий Sportage з пачки.",
   "sv": 0,
   "cat": "suv",
-  "fc": 10.0
+  "fc": 10.0,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImI5NzlyY3Z0dTRmbDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.h_07yC_t5Z7D_40d2T-X8wPVTb7DxE8TOwmM9K7ZoPo/image"
  },
  {
   "n": "Kia Sportage 4x4",
@@ -2202,7 +2224,8 @@
   "sum": "Дешевий, але без історії.",
   "sv": 0,
   "cat": "suv",
-  "fc": 7.3
+  "fc": 7.3,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpxaHNvcHdmdzE3aTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.nUErXa0ZTMto7qm9Cmf1hofWWE-ibbPUkRLTy50JV_s/image"
  },
  {
   "n": "Kia Optima універсал",
@@ -2236,7 +2259,8 @@
   "sum": "Найкраща Optima, мінус робот і відстань.",
   "sv": 1,
   "cat": "car",
-  "fc": 6.0
+  "fc": 6.0,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InhieXJjNWQxYWRhNC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.TTYsD6eTNX5uvMxfXwSJh-LH9vcKiC643-iVohIkEQo/image"
  },
  {
   "n": "Kia Sportage 4x4",
@@ -2268,7 +2292,8 @@
   "sum": "Пристойний дизельний Sportage, але далеко.",
   "sv": 0,
   "cat": "suv",
-  "fc": 7.3
+  "fc": 7.3,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImF4bTNoYjJuczd3djItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.Vct137s7fd8G4CUNVZQkC-96tFHRRT1u37Hx_gAWiIY/image"
  },
  {
   "n": "Kia Sportage",
@@ -2301,7 +2326,8 @@
   "sum": "Простий надійний, але без інформації.",
   "sv": 0,
   "cat": "suv",
-  "fc": 9.5
+  "fc": 9.5,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQ3dTdmaWVha25jODMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.j2ozAq5l7-wvOjhr4SKZbdi8ekJVZr-LMb4R3Q3_odU/image"
  },
  {
   "n": "Mazda CX-5 AWD",
@@ -2334,7 +2360,8 @@
   "sum": "Хороший кузов і коробка, але дизель Skyactiv-D 2014 примхливий. Бензинова Mazda 6 2.5 надійніша.",
   "sv": 1,
   "cat": "suv",
-  "fc": 6.8
+  "fc": 6.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJxdWU4YzcyaWVrMjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.1J3gHFuli3U2N0ZN8JtHErQI-XTigu3D_lTEsRGR39U/image"
  },
  {
   "n": "Mazda CX-3 AWD",
@@ -2403,7 +2430,8 @@
   "sv": 1,
   "cat": "suv",
   "fc": 6.2,
-  "pp": 39900
+  "pp": 39900,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpjMm9kZ2dlY3BoNzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.P4qWJMz-SXa531u85P9sP8FpiVy0IhIpaHX2OWVz0HI/image"
  },
  {
   "n": "Mazda CX-5 AWD",
@@ -2500,7 +2528,8 @@
   "sum": "Спершу підтвердити автомат.",
   "sv": 1,
   "cat": "suv",
-  "fc": 6.8
+  "fc": 6.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjlkMDNxcTBxMTUxdi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QO8nhnFdsifNvfaOHMZc06U_HDjkwp0yyFSENqmky6k/image"
  },
  {
   "n": "Mazda CX-5 Exclusive-Line AWD",
@@ -2533,7 +2562,8 @@
   "sum": "Дешева, але перевіряти все по VIN.",
   "sv": 1,
   "cat": "suv",
-  "fc": 6.8
+  "fc": 6.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVlMXdrbTduNmwzeC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.MSQA75N2-MgR7SzxKbSKefjggccFXKmMfYIKk8yceGc/image"
  },
  {
   "n": "Mazda CX-5 Sports-Line AWD",
@@ -2631,7 +2661,8 @@
   "sum": "Дивитись разом з №6 і просити VIN.",
   "sv": 1,
   "cat": "suv",
-  "fc": 6.8
+  "fc": 6.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZrMmJsb2tlNWEwbC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.EB6m3EBPYjz0ZkVKETCsz3s4V68R6m_SkjmxM_ketEE/image"
  },
  {
   "n": "Mazda CX-5 Skypassion AWD",
@@ -2665,7 +2696,8 @@
   "sv": 1,
   "cat": "suv",
   "fc": 6.8,
-  "pp": 35500
+  "pp": 35500,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5sNmUycWRiZXBlYzItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.Dda3jpyVslYRigynIqwjtaoET_uaZLoZ9UTkT0-OxTE/image"
  },
  {
   "n": "Mazda CX-5 AWD",
@@ -2730,7 +2762,8 @@
   "sum": "Не варта такої дороги.",
   "sv": 1,
   "cat": "suv",
-  "fc": 6.8
+  "fc": 6.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpncXRtdmRyMzQ3NjEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.X0h3CSICEOEPrSUICEqlUDC8pyeQhlqoFjdMS2dLMnU/image"
  },
  {
   "n": "Mazda 6",
@@ -2799,7 +2832,8 @@
    "Сам пише про дрібні паркувальні пошкодження, не каже де",
    "120 к.с. — спокійна на трасі"
   ],
-  "sum": "Чесна проста машина; з книжкою ASO ~9."
+  "sum": "Чесна проста машина; з книжкою ASO ~9.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZpa2JiMzNiYTN1aC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.joCpayoBRXWiwqL2jSG7EPmWJR0Lcs16c9DrurBjul8/image"
  },
  {
   "n": "Mazda CX-5 Skypassion AWD",
@@ -2871,7 +2905,8 @@
    "Сидіння тканинні",
    "Опис слово в слово як у продавця з Biała (кілька машин) — схоже на перекупа під виглядом приватного"
   ],
-  "sum": "Дешева і з фаршем, але, схоже, від перекупа. Перевірити VIN і документи."
+  "sum": "Дешева і з фаршем, але, схоже, від перекупа. Перевірити VIN і документи.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjgzOTdna3RjeHh4YjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.aTINCYG3lUEybZ7MObxaSUaG185xz2USP-KaeGT_cIY/image"
  },
  {
   "fuel": "Дизель",
@@ -2942,7 +2977,8 @@
    "2012 — перший рік моделі",
    "Бензин 2.0 AWD їсть більше за дизель (~8 л)"
   ],
-  "sum": "Нормальна, але дорожча за кращі варіанти і з меншою інформацією."
+  "sum": "Нормальна, але дорожча за кращі варіанти і з меншою інформацією.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVjdmZpbTc5dG1icDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.FTCPL8mBtsITBrQpYuSLTAlscYuSzs30078ZSTzo-tk/image"
  },
  {
   "fuel": "Дизель",
@@ -3012,7 +3048,8 @@
    "Пробіг 180 тис. — вище середнього",
    "Продає як приватний, але пропонує гарантії, кредит і лізинг — схоже на перекупа"
   ],
-  "sum": "Добре оснащена і з чистими словами в оголошенні. Середній варіант."
+  "sum": "Добре оснащена і з чистими словами в оголошенні. Середній варіант.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFlN3pxeWI1czZqcy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8XETOHa8hBkPV4GwuVB6JqXG3RM4uxpxKuiFz5lsy6A/image"
  },
  {
   "fuel": "Дизель",
@@ -3154,7 +3191,8 @@
    "178 тис., третій власник",
    "Проста тканинна комплектація, 128 к.с. — спокійна"
   ],
-  "sum": "Дешевий «танк» — схожа на продану Elantra з Marki, але з більшим пробігом."
+  "sum": "Дешевий «танк» — схожа на продану Elantra з Marki, але з більшим пробігом.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFpN25uenZ6OHhqcy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.lHCM94WgZtprF9U228zcf3a5b0fJqzkgNjynlVIZKNg/image"
  },
  {
   "n": "Hyundai Sonata Hybrid Limited",
@@ -3189,7 +3227,8 @@
    "Гібридній батареї вже 10 років — найдорожча деталь",
    "190 тис. км"
   ],
-  "sum": "Багата і економна, але ризикова: аварійна з США і стара батарея."
+  "sum": "Багата і економна, але ризикова: аварійна з США і стара батарея.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImYwaXNzaDJ1cHp6NjEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.kZ1Cjx26UMCDvdyomVqXN2HR_6Od4eZnQTQWsn8KxeU/image"
  },
  {
   "status": "sold",
@@ -3259,7 +3298,8 @@
    "150 к.с. замість 175",
    "Нестиковки в оголошенні (комплектація, колір, пробіг) — схоже на перекупа"
   ],
-  "sum": "Найсвіжіша і найбагатша CX-5 в таблиці, якщо документи чисті."
+  "sum": "Найсвіжіша і найбагатша CX-5 в таблиці, якщо документи чисті.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijc5bTQzbHQ5MXEzOTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.k9IRn7fBbUQTYLAgf1CxIqdeMV_TOLZXhdmB1ZFHwi0/image"
  },
  {
   "status": "active",
@@ -3292,7 +3332,8 @@
    "Продавець виставляє кілька CX-5 з однаковим описом — перекуп",
    "Нічого не сказано про ДТП і ASO"
   ],
-  "sum": "Гарна машина, але від перекупа без історії."
+  "sum": "Гарна машина, але від перекупа без історії.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imh3ZTV2eGJrN2hpZi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dx2qh7MWUuEJABL1R57Ijnrc8snTbjYiUds2lfIfVro/image"
  },
  {
   "status": "active",
@@ -3327,7 +3368,8 @@
    "Дві дрібні ДТП (дверцята, фарба), відремонтовані",
    "Тріснута рамка решітки, іржа на хромі вікна; нештатна магнітола"
   ],
-  "sum": "Найбагатший і найпотужніший Mondeo, чесний продавець, але пробіг великий."
+  "sum": "Найбагатший і найпотужніший Mondeo, чесний продавець, але пробіг великий.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InE3aTB5ZGZ6ajVseTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ZYJYnWK-QiFF6DJ5qI3P2-yKE_QeOVEPgETQQTYqq6U/image"
  },
  {
   "status": "sold",
@@ -3397,7 +3439,8 @@
    "2.4 GDI — гірший за простий MPI (нагар, олива)",
    "«EX Premium» — назва американської комплектації, схоже на машину з США"
   ],
-  "sum": "Свіжа і багата, але з великим пробігом і, схоже, з США."
+  "sum": "Свіжа і багата, але з великим пробігом і, схоже, з США.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inpjb3dqZ3V0YzlkMzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.gIUxjzQK883bUkAn_-sGhczrO8lDD5oDwt9-cIhmvI0/image"
  },
  {
   "status": "active",
@@ -3431,7 +3474,8 @@
    "ГБО на GDI — погане поєднання",
    "Продавець просить не питати про ремонти — поганий знак"
   ],
-  "sum": "Пропустити."
+  "sum": "Пропустити.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImU4MTZnaWZmeGU0djMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.e5NXY9rB80ozaEND-FSOHXvceLtIrfZNoP3zHK6HvQk/image"
  },
  {
   "n": "Mazda 3",
@@ -3467,7 +3511,8 @@
    "Машина з США — американські фари/поворотники, часто проста комплектація",
    "Седан компакт-класу — менше місця, ніж у Mazda 6"
   ],
-  "sum": "Проста і надійна Mazda 3 поруч; усе вирішує VIN і історія з США."
+  "sum": "Проста і надійна Mazda 3 поруч; усе вирішує VIN і історія з США.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5neWNmNHZhaHEzZzEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.Tzj3gxZ_i5qLIpZGF5FF8zxmnTcCLuRPRNACM0V65nU/image"
  },
  {
   "n": "Hyundai i40 Premium",
@@ -3502,7 +3547,8 @@
    "DCT — робот, а не класичний автомат (на трасі зношується менше); про зчеплення нічого не сказано",
    "156 тис.; тканинні сидіння"
   ],
-  "sum": "Свіжа, з повною польською історією і всім потрібним. Майже рівна з проданою i40 з Rybnika."
+  "sum": "Свіжа, з повною польською історією і всім потрібним. Майже рівна з проданою i40 з Rybnika.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndvOW5xYW16N2g2ajItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.RlShjBIQfXT8n3cHOcvIv8tlnXFpwy0VPoyKyBXASTM/image"
  },
  {
   "n": "Subaru Legacy 2.5i Sport",
@@ -3539,7 +3585,8 @@
    "Їсть ~9 л",
    "«2.5i Sport» — американська версія, схоже на машину з США/Канади"
   ],
-  "sum": "Цікава і надійна на снігу, але дорожча в утриманні і з варіатором. Mazda 6 2.5 за ці гроші краща."
+  "sum": "Цікава і надійна на снігу, але дорожча в утриманні і з варіатором. Mazda 6 2.5 за ці гроші краща.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InR5YWcyOWx1NTIxeDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.VyZrsRyIhGDAeGkMN3hYjQThwMQ2ndOoMcZnzG0OUl0/image"
  },
  {
   "n": "VW Passat B8 Comfortline",
@@ -3574,7 +3621,8 @@
    "1.5 TSI турбо; ранні 2019 мали «смикання» на старті",
    "Проста комплектація: ручний кондиціонер, тканина, без камери"
   ],
-  "sum": "Приманка: за 40 000 її не продадуть. І суха DSG — не для тебе."
+  "sum": "Приманка: за 40 000 її не продадуть. І суха DSG — не для тебе.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijc5cjZodzYxbXhpZTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.oD8SXwVVQmTNT2uwDBqPhzmvqdE5x3P0C1urQXStrW0/image"
  },
  {
   "n": "Ford Fusion Titanium",
@@ -3683,7 +3731,8 @@
    "150 к.с., а не 175",
    "Два елементи кузова перефарбовані"
   ],
-  "sum": "Нормальна CX-5 з фаршем і можливістю обміну, але Wrocław за 28 900 вигідніша."
+  "sum": "Нормальна CX-5 з фаршем і можливістю обміну, але Wrocław за 28 900 вигідніша.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjViZGg1MWJxMTM5NTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.AfYUL_giC67_kOGoqO7dMpfNtVi1oIubRndyLnuzAjs/image"
  },
  {
   "n": "Kia Optima Edition 7",
@@ -3718,7 +3767,8 @@
    "Майже 200 тис. пробігу",
    "Не сказано, звідки машина і скільки власників"
   ],
-  "sum": "Добрий варіант з класичним автоматом і багатою комплектацією, але пробіг уже великий. Майже рівна з Optima з Rumi."
+  "sum": "Добрий варіант з класичним автоматом і багатою комплектацією, але пробіг уже великий. Майже рівна з Optima з Rumi.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBnNW5mYXNnZGN4MzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.D4IktyrzUkhYC0AiRtD3CRIhh6rWQs5r_ayXCgtyfMI/image"
  },
  {
   "n": "Mazda CX-5 SkyPassion AWD",
@@ -3752,7 +3802,8 @@
    "Свіжий ввіз з Німеччини, а в оголошенні написано «зареєстрована в Польщі» — продавець (схоже, перекуп) заповнив оголошення недбало",
    "Майже 180 тис."
   ],
-  "sum": "Сама машина — одна з найкращих CX-5 у таблиці. Німеччина — нормальне походження; якщо німецька історія і пробіг підтвердяться, це рівень 8.9."
+  "sum": "Сама машина — одна з найкращих CX-5 у таблиці. Німеччина — нормальне походження; якщо німецька історія і пробіг підтвердяться, це рівень 8.9.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJjaXZ6dnZzZmFubjMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.5NQK4PxcYSw_pLs0PwQslk4-0UmkessKKufW8MSOVHg/image"
  },
  {
   "n": "Mazda CX-3 AWD Sports-Line",
@@ -3788,7 +3839,8 @@
    "Маленька: тісно ззаду і малий багажник (це по суті Mazda 2 на вищих колесах)",
    "«Приватна» продавчиня, але виписує VAT-marża і пропонує доставку — це перекуп"
   ],
-  "sum": "Акуратна і економна, але для траси слабка і тісна. CX-5 за ті самі гроші — значно більша і сильніша машина."
+  "sum": "Акуратна і економна, але для траси слабка і тісна. CX-5 за ті самі гроші — значно більша і сильніша машина.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBuN2pwbWJ5YTUybi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.YaqsOB-xd4r6KEPpXNd8i6wD2Bzk-7i06_0NIHBGTvM/image"
  },
  {
   "n": "Mazda 6 SkyPassion",
@@ -3822,7 +3874,8 @@
   "cons": [
    "Продає фірма-перекуп (11 оголошень), а не власник"
   ],
-  "sum": "Одна з найкращих машин за весь час: польська, з малим пробігом і після рестайлу. Мінус лише червоний колір, а на оцінку він не впливає."
+  "sum": "Одна з найкращих машин за весь час: польська, з малим пробігом і після рестайлу. Мінус лише червоний колір, а на оцінку він не впливає.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImszMWE3Zjc0ZW95czEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.rl2WpMS5ET54yRCW7XC-OVWqfJoPP2BKK2MzkoBYv1s/image"
  },
  {
   "n": "Mazda CX-5",
@@ -3856,7 +3909,8 @@
   "cons": [
    "Передній привід (не AWD) — для траси це не мінус, але взимку в горах гірше"
   ],
-  "sum": "Чесна німецька CX-5 з одним власником і історією. Одна з найкращих CX-5 у таблиці."
+  "sum": "Чесна німецька CX-5 з одним власником і історією. Одна з найкращих CX-5 у таблиці.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imdncmw5bzFwZ3p6cDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.FEHca9Zefu6NRLh7vq4IuhF9EFb2jkHBEK5owmuoTRM/image"
  },
  {
   "n": "Mazda CX-5 Exclusive-Line AWD",
@@ -3890,7 +3944,8 @@
    "178 тис.",
    "VAT-marża від «приватного» — схоже на перекупа"
   ],
-  "sum": "Мотор уже перебраний, тож наступні роки мають бути спокійні. Якщо є рахунки — дуже добрий варіант."
+  "sum": "Мотор уже перебраний, тож наступні роки мають бути спокійні. Якщо є рахунки — дуже добрий варіант.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJ1aXJlNWU5Y2Y1bzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.7Xw5frfLBsN1YW_7Mlja5zdgXxsUYSmM8XMiXgmyJEg/image"
  },
  {
   "n": "Hyundai IONIQ Hybrid Premium",
@@ -3925,7 +3980,8 @@
    "Коробка — 6-ступ. робот DCT (у гібриді він працює м'якше, але це все ж не класичний автомат)",
    "Невелика і низька, на трасі 120 шумніша за Mazda 6"
   ],
-  "sum": "Дуже надійна і дешева в їзді, але менша і простіша за Mazda 6. Варіант, якщо важлива економія."
+  "sum": "Дуже надійна і дешева в їзді, але менша і простіша за Mazda 6. Варіант, якщо важлива економія.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjhjNmJuN2JveG0ycDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.y_0iFnFSCdTQUHb2yHRSJdFn9IQ3H340_ad03p-PVYk/image"
  },
  {
   "n": "Hyundai i40 Premium",
@@ -3958,7 +4014,8 @@
   "cons": [
    "Коробка DCT (робот), на трасі зношується менше"
   ],
-  "sum": "Майже рівня з i40 з Jerzykowa, ще й багатша. Хороший варіант."
+  "sum": "Майже рівня з i40 з Jerzykowa, ще й багатша. Хороший варіант.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InF4OXo4NXg5N214ei1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.k64AVwE0PXofBzODjnzOY2l2CkFc1QRIOhOsm5hqpwo/image"
  },
  {
   "n": "Kia Optima XL",
@@ -3991,7 +4048,8 @@
   "cons": [
    "Коробка DCT (робот), на трасі зношується менше"
   ],
-  "sum": "Найкраща Optima в таблиці за історією і комплектацією."
+  "sum": "Найкраща Optima в таблиці за історією і комплектацією.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im9zMDZtaXFyejczMi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ORsRd5o5RilFvpdxWETWKjkMvqt51vmmIeQch-2_1DI/image"
  },
  {
   "n": "Mazda 6",
@@ -4025,7 +4083,8 @@
    "Майже 200 тис.",
    "Машина зі США — історію треба підтвердити по VIN"
   ],
-  "sum": "Як Bytom, тільки на рік молодша і з більшим пробігом. Якщо bidfax чистий — 9.0."
+  "sum": "Як Bytom, тільки на рік молодша і з більшим пробігом. Якщо bidfax чистий — 9.0.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InA0MGdqMXpmZWJ1NDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.t7OiLRWK2X6mKRnzCO4G4N6e9rQgwIVx6KeQC3uIi8A/image"
  },
  {
   "n": "Hyundai Tucson Passion Plus",
@@ -4059,7 +4118,8 @@
    "Не вказано, звідки і чи без ДТП",
    "Передній привід, дизель 141 к.с. для важкого кросовера — динаміка середня"
   ],
-  "sum": "Найкращий Tucson з пачки за пробігом і комплектацією, але історію треба з'ясувати."
+  "sum": "Найкращий Tucson з пачки за пробігом і комплектацією, але історію треба з'ясувати.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFqcjAwNmZ0anJnajEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.gZ0PABWkufeAhC5I6IHuTTDQ34C5e_0zgJ5Fi18yEaQ/image"
  },
  {
   "n": "Mazda CX-5 Skypassion AWD",
@@ -4093,7 +4153,8 @@
    "Приманка: до ціни додають 3 900 «за реєстрацію»",
    "Суперечність: «перший власник», а в описі «від другого власника»"
   ],
-  "sum": "Сама машина добра, але дилер хитрує з ціною і даними."
+  "sum": "Сама машина добра, але дилер хитрує з ціною і даними.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBhZng0ZmYxdDZiay1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HiLtqfHNmFDJ0MNE5O1lGD2scMFClkhsKBTy17boUl8/image"
  },
  {
   "n": "Kia Sportage GT Line",
@@ -4127,7 +4188,8 @@
    "190 тис.",
    "Коробка DCT (робот)"
   ],
-  "sum": "Добрий доглянутий Sportage, де дорогі роботи вже зроблені."
+  "sum": "Добрий доглянутий Sportage, де дорогі роботи вже зроблені.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inc5dGgybHh4ZWE4NTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.n2vAevVDdcbd1Ewifnkd05JKwdRlF_tavPWi6c7QMQI/image"
  },
  {
   "n": "Hyundai Tucson 4WD",
@@ -4160,7 +4222,8 @@
   "cons": [
    "Плутанина в оголошенні: 2016/2017, «N Line/Premium/Vertex», а 48V з'явився лише з 2018"
   ],
-  "sum": "Потенційно найкращий Tucson, якщо продавець пояснить рік і версію."
+  "sum": "Потенційно найкращий Tucson, якщо продавець пояснить рік і версію.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InM2d3MwZ3ppdXV5NDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.JBLLsktNPkrMNPoeVAf7mSwWWcJ7d2k0J6X6gXxPfdw/image"
  },
  {
   "n": "Ford Mondeo Titanium",
@@ -4194,7 +4257,8 @@
    "Коробка PowerShift (робот) — з цим дизелем «мокра», надійніша за суху, але все одно не класичний автомат",
    "Великий седан, у місті незграбний"
   ],
-  "sum": "Добрий Mondeo, але коробка слабше за класичний автомат Mazda."
+  "sum": "Добрий Mondeo, але коробка слабше за класичний автомат Mazda.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im54ejFlMXVhMjF4azItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.nMKUG4MG427b-m9_U9SigMbaRZ9WP2Wjo1jvEujSpXI/image"
  },
  {
   "n": "Hyundai Tucson Classic",
@@ -4228,7 +4292,8 @@
    "163 тис.",
    "Коробка DCT (робот)"
   ],
-  "sum": "Чиста і з гарантією, але проста. Це одна машина в двох оголошеннях."
+  "sum": "Чиста і з гарантією, але проста. Це одна машина в двох оголошеннях.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZxeDlqYXpoeWV2cjEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.Q4gBgeE00WvmMcOLy9665ziD5G-JQNL0hLuOVB8vdLI/image"
  },
  {
   "n": "Hyundai Tucson Style",
@@ -4261,7 +4326,8 @@
    "Коробка DCT (робот)",
    "Не вказано походження і ДТП"
   ],
-  "sum": "Нормальний Tucson від офіційного дилера, без особливих плюсів."
+  "sum": "Нормальний Tucson від офіційного дилера, без особливих плюсів.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVmcmZzZjFoZXRoZTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.F-ZwcMU2r0fdRaA_CZaHscczcSS1FI6nZxkGqEWo_60/image"
  },
  {
   "n": "Hyundai Tucson",
@@ -4293,7 +4359,8 @@
    "Оголошення без деталей: ні походження, ні історії, ні комплектації",
    "Коробка DCT (робот)"
   ],
-  "sum": "Може бути добрим, але поки що нічого не відомо."
+  "sum": "Може бути добрим, але поки що нічого не відомо.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImMyMWRxZWpjMWNyNzEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ix23EML5lXu0hP2xSkd9_y4cGcrnIjAkoVFgGa6SpIg/image"
  },
  {
   "n": "Mazda 6 Grand Touring",
@@ -4326,7 +4393,8 @@
    "190 тис.",
    "Оголошення суперечливе"
   ],
-  "sum": "Свіжа «шістка», але все залежить від історії по VIN."
+  "sum": "Свіжа «шістка», але все залежить від історії по VIN.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5hZjVsaWNpM2RkNzItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.Pa8qC_uRdJDtfhAMcd4sQNeG7TfbxP9ouSexY3bPzyc/image"
  },
  {
   "n": "Kia Sportage GT Line",
@@ -4360,7 +4428,8 @@
    "Коробка DCT (робот)",
    "ДТП не вказано"
   ],
-  "sum": "Багата, але з великим пробігом."
+  "sum": "Багата, але з великим пробігом.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InhsZGl5ZDJ1dXJ5bC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.H1URu2Iv8dj8G6E86qGDGi1hIqqKaQ9arT2hQ2ZBCEk/image"
  },
  {
   "n": "Ford Mondeo",
@@ -4393,7 +4462,8 @@
    "Майже напевно коробка PowerShift (робот)",
    "176 тис."
   ],
-  "sum": "Нормальний Mondeo за меншу ціну, але коробка гірша за Mazda."
+  "sum": "Нормальний Mondeo за меншу ціну, але коробка гірша за Mazda.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlrcGtmMGxkN2U2bi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.q9Fk6cAM9DXd9HUmP-Z5nJ3PEjbQe39DhA-RoYKHSFA/image"
  },
  {
   "n": "Mazda CX-5 Sports-Line AWD",
@@ -4426,7 +4496,8 @@
    "2012, понад 200 тис.",
    "1 елемент перефарбований"
   ],
-  "sum": "Стара CX-5 з великим пробігом. Є свіжіші за ті самі гроші."
+  "sum": "Стара CX-5 з великим пробігом. Є свіжіші за ті самі гроші.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImI1ZTZodnV4dDh4djEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.zoF1gxordC3f9y4WgPfkLUGxfDpFyDwWLRKHCKvGR4g/image"
  },
  {
   "n": "Mazda CX-5 Nakama",
@@ -4459,7 +4530,8 @@
    "Передній привід",
    "Комплектація суперечлива (тканина/шкіра, галоген/LED)"
   ],
-  "sum": "Багато пробіг і хитрий дилер."
+  "sum": "Багато пробіг і хитрий дилер.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imd1YW0wZTl2YzhoMS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.TnYfMfDQ_0u6T9da2mm-JkHODNOc7B2CVUUtiSXYMko/image"
  },
  {
   "n": "Hyundai Tucson",
@@ -4491,7 +4563,8 @@
    "Коробка DCT (робот)",
    "Найдорожчий Tucson пачки при такому пробігу"
   ],
-  "sum": "Нічим не виділяється, а ціна найвища."
+  "sum": "Нічим не виділяється, а ціна найвища.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJ2cmlzYWhhdWN2aS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KRieW_VWnchUVK-eLlKfciGgurBh4H43rUT-WnRXUpw/image"
  },
  {
   "n": "Hyundai Tucson",
@@ -4524,7 +4597,8 @@
    "Коробка DCT (робот)",
    "Нічого не відомо про історію"
   ],
-  "sum": "Дешевий і поруч, але все треба перевіряти."
+  "sum": "Дешевий і поруч, але все треба перевіряти.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InR1c2RoYm94bXRiNTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.yusN3aBjgFcsiEMiuY_8jJhI9Be3UV2-LD2qdZPzUdQ/image"
  },
  {
   "n": "Hyundai Tucson",
@@ -4557,7 +4631,8 @@
    "США — ДТП не вказано, треба bidfax",
    "Американський 2.0 GDI — не найнадійніший мотор, їсть ~9 л"
   ],
-  "sum": "Класичний автомат — плюс, але мотор і США — ризик."
+  "sum": "Класичний автомат — плюс, але мотор і США — ризик.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNjMXNtdDEzNmF1ZDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.OWhucxK143HAVVYliFQUQqfBXnyppg5s-HYXTx7RoTY/image"
  },
  {
   "n": "Mazda 6 GL",
@@ -4589,7 +4664,8 @@
    "Схоже, стоїть ГБО на моторі з безпосереднім вприском — це ризик для мотора",
    "Оголошення без деталей"
   ],
-  "sum": "Якщо ГБО немає — це була б одна з найкращих машин. Треба спитати."
+  "sum": "Якщо ГБО немає — це була б одна з найкращих машин. Треба спитати.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im83YWwxeGhmdDlkcjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.DD_JkwnVmZsOLNaAasZ-W8_PByXEZqsrKeTD8B3u5dI/image"
  },
  {
   "n": "Hyundai Tucson AWD",
@@ -4622,7 +4698,8 @@
    "Подряпини і вм'ятина",
    "Американський 2.0 GDI — їсть ~9.5 л"
   ],
-  "sum": "Посередній варіант: США і косметика."
+  "sum": "Посередній варіант: США і косметика.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFhMGlxbXh0eGxveS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.37Gm7BOL3fye-ZEZC7MICcltOO966H52JW_ilRkmgRI/image"
  },
  {
   "n": "Mazda 6",
@@ -4655,7 +4732,8 @@
    "США, ДТП не вказано",
    "205 тис."
   ],
-  "sum": "Bytom у тій самій ціні кращий: без ГБО і з чистим bidfax."
+  "sum": "Bytom у тій самій ціні кращий: без ГБО і з чистим bidfax.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjB6NHU5emc2MG9reDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.NBFYOht--GgxOgt1-hhOeoCMPlldEWr1b9K83VHjo_0/image"
  },
  {
   "n": "Hyundai Tucson 4x4",
@@ -4687,7 +4765,8 @@
    "Навіть мотор вказано по-різному",
    "Деталі лише телефоном"
   ],
-  "sum": "Після ДТП і з плутаниною — не для нас."
+  "sum": "Після ДТП і з плутаниною — не для нас.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjVwcGtwbTlscjRkdy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.oTMlbEPb59NpTJJY5KpixCtRxXOKgnSq-6nslmeByIY/image"
  },
  {
   "n": "Mazda CX-5 Nakama Intense AWD (бита)",
@@ -4718,7 +4797,8 @@
    "Бита машина під ремонт — не для новачка без знайомого кузовщика",
    "Ремонт + невідомі приховані пошкодження"
   ],
-  "sum": "Це проєкт під ремонт, а не готова машина."
+  "sum": "Це проєкт під ремонт, а не готова машина.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imc3Z3ZuMTF5bjJxby1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.UtqEA09nmZz41s6JgnbfuALxgR9R5AIfN9m0QLF7JFo/image"
  },
  {
   "n": "Mazda CX-5 Sports-Line AWD",
@@ -4753,7 +4833,8 @@
    "Майже 180 тис.",
    "Про ДТП нічого не сказано"
   ],
-  "sum": "Одна з найбагатших CX-5 у таблиці з одним власником і ASO. Якщо німецька історія чиста — дуже добрий варіант."
+  "sum": "Одна з найбагатших CX-5 у таблиці з одним власником і ASO. Якщо німецька історія чиста — дуже добрий варіант.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImM1Z3dyOGh0Z292ODEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.eIRE_iQpVouQ6xUa6jeby4wnYzbRfDOirmq8JdL0xvk/image"
  },
  {
   "n": "Hyundai Tucson Style 4WD",
@@ -4787,6 +4868,7 @@
    "Про ДТП і сервіс нічого",
    "Тканинні сидіння"
   ],
-  "sum": "Найкращий тип Tucson для тебе, але треба з'ясувати, звідки він і чи не битий."
+  "sum": "Найкращий тип Tucson для тебе, але треба з'ясувати, звідки він і чи не битий.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImdzYnRmcTBkcTFrdy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.L3Wdj2PscX6vZr_Oz5tCXqZD3bikLfRdK4GplMaPtTY/image"
  }
 ]
