@@ -713,6 +713,16 @@ body.inson{overflow:hidden}
 @media (max-width:700px){.ibodywrap{grid-template-columns:1fr}.icar{max-height:52dvh;display:block;margin:0 auto}.igrid{grid-template-columns:1fr 1fr}.igrid>div:last-child{grid-column:1/-1}.ihead{padding:12px 16px 6px}.itabs{padding:4px 16px 8px}.ibody{padding:4px 16px 40px}.iverd b{font-size:24px}}
 
 @media (max-width:1320px){body.xun .hstat{display:none}}@media (max-width:1100px){body.xun .tabs button{padding:8px 11px;font-size:13.5px}}
+/* ===== Мій вибір ===== */
+.pkl{display:grid;gap:12px}.pkc{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:12px;align-items:center}.pkc.one{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 10px 40px color-mix(in srgb,var(--gold) 18%,transparent)}
+.pkimg{position:relative;border:0;padding:0;background:none;cursor:pointer;border-radius:12px;overflow:hidden}.pkimg img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.pkn{position:absolute;left:8px;top:8px;min-width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--onink);font:16px/30px var(--disp);text-align:center}
+.pkb{display:grid;gap:6px;min-width:0}.pkt{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.pkt b{font:19px var(--disp);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pkt .sc{font:24px var(--disp)}
+.pkw{display:flex;flex-wrap:wrap;gap:5px}.pkw span{font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px}.pkw .g{background:color-mix(in srgb,var(--good) 15%,transparent);color:var(--good)}.pkw .b{background:color-mix(in srgb,var(--bad) 13%,transparent);color:var(--bad)}
+.pkr{margin-top:18px}.pksv{width:100%;height:auto;display:block}.pksv .gl{stroke:var(--line);stroke-width:1}.pksv .ax{fill:var(--dim);font:11px var(--text)}.pksv .frl{fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:5 5;opacity:.8}
+.pksv .dt{fill:color-mix(in srgb,var(--c) 70%,transparent);stroke:var(--card);stroke-width:1.5;cursor:pointer;transition:r .2s}.pksv .dt.fr{stroke:var(--gold);stroke-width:2.5}.pksv .dt:hover{r:9}
+.pkf{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.pkf .mini{display:block;font-size:13px;padding:7px 10px;max-width:100%;text-align:left}.pkf em{font-style:normal;color:var(--dim)}
+@media (max-width:700px){.pkc{grid-template-columns:112px minmax(0,1fr);gap:12px;padding:10px;align-items:start}.pkc .xbtns{grid-column:1/-1}.pkb{display:contents}.pkb>*:not(.xbtns){grid-column:2}.pkimg{grid-row:1/4}.pkt b{white-space:normal;font-size:16px}.pkt .sc{font-size:20px}.pkn{width:24px;min-width:24px;height:24px;font:13px/24px var(--disp);left:5px;top:5px}}
+
 </style>
 </head>
 <body>
@@ -784,16 +794,16 @@ const active=()=>R.filter(r=>r.status!=='sold');
 
 // ================= НАВІГАЦІЯ =================
 let VIEW='showroom';
-function go(v,push=true){if(!['showroom','table','board','map','trip','xray'].includes(v)||(v==='xray'&&!XU))v='showroom';VIEW=v;if(v!=='trip'&&TMAP){TMAP.remove();TMAP=null;}
+function go(v,push=true){if(!['showroom','table','board','map','trip','xray','pick'].includes(v)||(v==='xray'&&!XU)||(v==='pick'&&!PU))v='showroom';VIEW=v;if(v!=='trip'&&TMAP){TMAP.remove();TMAP=null;}
  document.querySelectorAll('[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===v));pillMove($('tabs'));
  const a=$('app');a.innerHTML='';const d=document.createElement('div');d.className='view';a.appendChild(d);
- ({showroom:vShow,table:vTable,board:vBoard,map:vMap,trip:vTrip,xray:vXray})[v](d);
+ ({showroom:vShow,table:vTable,board:vBoard,map:vMap,trip:vTrip,xray:vXray,pick:vPick})[v](d);
  if(push){try{history.replaceState(null,'','#'+v);}catch(e){}}
  window.scrollTo({top:0});}
 function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
 function counts(){tripBadge();const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
 
-const VER='07.12 · 21:30';
+const VER='07.12 · 22:00';
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
 function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
@@ -1082,7 +1092,7 @@ function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url
  <div class="dmeta">${esc(r.eng)} · ${esc(r.gb)} · ${esc(r.fuel)}${r.color?` · ${esc(r.color)}`:''}</div><div style="display:flex;gap:6px;flex-wrap:wrap">${badges(r,{nofav:1})}${r.pot?`<span class="bd st3">може бути ${r.pot.toFixed(1)}</span>`:''}</div></div>
  <div class="fwrap" id="fwrap"><div class="facts"><div><span>Ціна</span><b>${fmt(r.price)} zł</b>${r.pp&&r.pp!==r.price?`<span>було ${fmt(r.pp)}</span>`:''}</div><div><span>Рік</span><b>${r.year}</b></div><div><span>Пробіг</span><b>${fmt(r.km)} км</b></div><div><span>Розхід</span><b>${r.fc!=null?r.fc.toFixed(1)+' л':'—'}</b>${fuelZl(r)!=null?`<span>≈${Math.round(fuelZl(r))} zł / 100 км</span>`:''}</div><div><span>Обслуговування</span><b>${r.sv!=null?SVL[r.sv]:'—'}</b></div><div><span>Походження</span><b>${esc(r.origin)}</b></div></div></div>
  ${r.loc?`<div class="dloc"><b>Додано тобою через Рентген</b><span class="muted">${r.cloud?'Видно на всіх твоїх пристроях у claude.ai. На hsscle.github.io з\'явиться після нічного оновлення (щодня о 2:00), тоді ж я перевірю оцінку.':'Видно тільки на цьому пристрої. Перешли мені, і я закріплю її для всіх.'}</span><div class="xbtns"><button class="btn sm gold" id="dLocS">📨 Відправити Claude</button><button class="btn sm ghost" id="dLocX">Прибрати</button></div></div>`:''}${marketHTML(r)}
- <div class="dacts"><a class="btn gold" href="${r.url}" target="_blank" rel="noopener">Оголошення на OTOMOTO ↗</a><button class="btn fav ${m.fav?'on':''}" id="dFav"><span class="film"></span><span class="lbl">${m.fav?'★ В обраному':'☆ В обране'}</span></button><button class="btn ${CMP.includes(r.url)?'on':''}" data-cmp="${r.url}" id="dCmp">⚖ ${CMP.includes(r.url)?'У порівнянні':'Порівняти'}</button><button class="btn ${inTrip(r.url)?'on':''}" id="dTrip">🧭 ${inTrip(r.url)?'У поїздці':'В поїздку'}</button><button class="btn" id="dPl">🇵🇱 Питання продавцю</button><button class="btn insb" id="dIns">🔦 Режим огляду${INS[r.url]?' · '+insVerdict(r).t.toLowerCase():''}</button><button class="btn" id="dSh">🔗 Посилання</button></div>
+ <div class="dacts"><a class="btn gold" href="${r.url}" target="_blank" rel="noopener">Оголошення на OTOMOTO ↗</a><button class="btn fav ${m.fav?'on':''}" id="dFav"><span class="film"></span><span class="lbl">${m.fav?'★ В обраному':'☆ В обране'}</span></button><button class="btn ${CMP.includes(r.url)?'on':''}" data-cmp="${r.url}" id="dCmp">⚖ ${CMP.includes(r.url)?'У порівнянні':'Порівняти'}</button><button class="btn ${inTrip(r.url)?'on':''}" id="dTrip">🧭 ${inTrip(r.url)?'У поїздці':'В поїздку'}</button><button class="btn" id="dPl">🇵🇱 Питання продавцю</button><button class="btn" id="dSh">🔗 Посилання</button></div>
  <div class="sect"><h4>Мій статус</h4><div class="stsel" id="dSt">${STL.map((t,i)=>`<button data-s="${i}" class="${(+m.st||0)===i?'on':''}">${i?STI[i]+' '+t:'Без статусу'}</button>`).join('')}</div><textarea class="note" id="dNote" placeholder="Моя нотатка: що сказав продавець, що побачив на огляді…">${esc(m.note||'')}</textarea></div>
  ${r.sum?`<div class="sect"><h4>Підсумок</h4><div class="sumbox">${r.sum}</div></div>`:''}
  ${r.pros&&r.pros.length?`<div class="sect pros"><h4 style="color:var(--good)">Плюси</h4><ul>${r.pros.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
@@ -1101,7 +1111,7 @@ function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url
   if(s===3)celebrate('Огляд записано!',r.n);else if(s)toast(STI[s]+' '+STL[s]);refresh();});
  $('dNote').oninput=e=>{setMy(r.url,'note',e.target.value.trim()?e.target.value:'');};
  $('dNote').onchange=()=>refresh();
- $('dPl').onclick=()=>copyTxt(plText(r),'Питання скопійовано — встав у чат OTOMOTO');$('dIns').onclick=()=>insOpen(r.id);if($('dLocS'))$('dLocS').onclick=()=>{const X=xRun(Object.assign({},r.xo));copyTxt(toClaude(X),'Скопійовано — встав мені в чат, і я закріплю її для всіх');};if($('dLocX'))$('dLocX').onclick=()=>{const b=$('dLocX');if(b.dataset.c!=='1'){b.dataset.c='1';b.textContent='Точно прибрати?';return;}xRemove(r);};if($('dOff'))$('dOff').onclick=()=>copyTxt(plOfferCar(r),'Повідомлення для торгу скопійовано');
+ $('dPl').onclick=()=>copyTxt(plText(r),'Питання скопійовано — встав у чат OTOMOTO');if($('dLocS'))$('dLocS').onclick=()=>{const X=xRun(Object.assign({},r.xo));copyTxt(toClaude(X),'Скопійовано — встав мені в чат, і я закріплю її для всіх');};if($('dLocX'))$('dLocX').onclick=()=>{const b=$('dLocX');if(b.dataset.c!=='1'){b.dataset.c='1';b.textContent='Точно прибрати?';return;}xRemove(r);};if($('dOff'))$('dOff').onclick=()=>copyTxt(plOfferCar(r),'Повідомлення для торгу скопійовано');
  $('dSh').onclick=()=>copyTxt(SHARE+'#car='+r.id,'Посилання на цю машину скопійовано');
  $('dTrip').onclick=()=>{if(tripToggle(r.url)){TRIP.auto=true;tripSave();const b=$('dTrip');b.classList.toggle('on',inTrip(r.url));b.textContent='🧭 '+(inTrip(r.url)?'У поїздці':'В поїздку');}};
  $('fHead').onclick=()=>{const f=$('fold');const o=f.classList.toggle('open');$('fHead').setAttribute('aria-expanded',o);if(o){if(!MINI||MINI._container!==$('fmini'))setTimeout(()=>miniMap(r),350);else setTimeout(()=>MINI.invalidateSize(),900);setTimeout(()=>f.scrollIntoView({block:'nearest',behavior:'smooth'}),500);}};
@@ -1758,9 +1768,40 @@ function marketHTML(r){if(!r.price||!R.length)return '';const fp=fairOf(r);const
 const offerCar=r=>{const fp=fairOf(r);return Math.max(Math.round(r.price*.85/500)*500,Math.floor(Math.min(r.price,fp*1.03)*.965/500)*500);};
 function plOfferCar(r){const fp=fairOf(r);const arg=[];if(r.price>fp*1.02)arg.push(`podobne egzemplarze są wystawione średnio za ok. ${fmt(Math.round(fp/500)*500)} zł`);if(r.km>180000)arg.push(`przebieg ${fmt(r.km)} km oznacza zbliżający się większy serwis`);if(/США|Канада/.test(r.origin||''))arg.push('auto pochodzi z USA, co obniża wartość przy odsprzedaży');if(/DCT|DSG|PowerShift/.test(r.gb))arg.push('skrzynia dwusprzęgłowa wymaga serwisu');
  return `Dzień dobry, jestem zainteresowany ${r.n} ${r.year} (${r.url}).\nAuto mi się podoba${arg.length?', ale '+arg.join(', ')+'.':'.'}\nCzy byłaby możliwa cena ${fmt(offerCar(r))} zł? Mogę przyjechać szybko i zdecydować na miejscu, płatność od ręki.\nPozdrawiam`;}
+// ================= «МІЙ ВИБІР» (секрет: затисни логотип) — кому писати першим і де найвигідніше =================
+let PU=LS.get('carsPU',false);
+// наскільки машина підходить саме тобі: оцінка + вигода проти ринку + твої побажання (рік, колір, відстань, CX-5, бюджет)
+function fitOf(r){const why=[];let f=r.score*1.6;const fp=fairOf(r),v=Math.max(-1.5,Math.min(1.5,(fp-r.price)/fp*10));f+=v*.45;
+ if(v>=.4)why.push(['g',`дешевше ринку на ${fmt(Math.round((fp-r.price)/100)*100)} zł`]);else if(v<=-.4)why.push(['b',`дорожче ринку на ${fmt(Math.round((r.price-fp)/100)*100)} zł`]);
+ if(r.year>=2016){f+=.35;why.push(['g',r.year+' — твій ідеал']);}else if(r.year===2015){f+=.25;why.push(['g','2015 рік']);}else if(r.year===2014)f+=.1;else{f-=.4;why.push(['b',r.year+' рік (хотів 2014+)']);}
+ if(/червон/i.test(r.color||'')){f-=.4;why.push(['b','червона']);}
+ if(r.dist>300){f-=.8;why.push(['b',r.dist+' км — далеко']);}else if(r.dist>200){f-=.5;why.push(['b',r.dist+' км']);}else if(r.dist<=60){f+=.2;why.push(['g',r.dist+' км від дому']);}
+ if(/CX-5/.test(r.n)){f+=.3;why.push(['g','CX-5']);}
+ if(r.price>45000){f-=.6;why.push(['b','вище 45 тис.']);}
+ if(/Класичн|^Автомат/.test(r.gb||''))why.push(['g','класичний автомат']);
+ return {f,why,fp};}
+function vPick(el){const a=active().filter(r=>my(r.url).st!=5&&r.price);const L=a.map(r=>Object.assign({r},fitOf(r))).sort((x,y)=>y.f-x.f);const top=L.slice(0,7);
+ // межа вигоди: машини, для яких немає іншої і дешевшої, і з кращою оцінкою
+ const fr=new Set(a.filter(r=>r.score>=7&&!a.some(o=>o!==r&&o.price<=r.price&&o.score>=r.score&&(o.price<r.price||o.score>r.score))).map(r=>r.id));
+ const sm=innerWidth<700,W=sm?380:640,H=sm?300:360,P={l:sm?30:44,r:10,t:14,b:34};const ps=a.map(r=>r.price),ss=a.map(r=>r.score);const x0=Math.floor(Math.min(...ps)/5000)*5000,x1=Math.ceil(Math.max(...ps)/5000)*5000,y0=Math.max(5,Math.floor(Math.min(...ss))),y1=10;
+ const X=p=>P.l+(p-x0)/(x1-x0)*(W-P.l-P.r),Y=s=>H-P.b-(Math.max(y0,s)-y0)/(y1-y0)*(H-P.t-P.b);const fl=a.filter(r=>fr.has(r.id)).sort((p,q)=>p.price-q.price);
+ el.innerHTML=`<section class="xr pk"><div class="xhead"><div><h2>Мій вибір</h2><p class="muted">Кому писати першим: оцінка машини + наскільки вона дешевша за ринок + твої побажання (рік, колір, відстань, CX-5, бюджет). Самі оцінки від цього не змінюються.</p></div><span class="xbadge">🎯 секрет</span></div>
+ <div class="pkl">${top.map((x,i)=>{const r=x.r;return `<div class="pkc ${i===0?'one':''}"><button class="pkimg" data-open="${r.id}">${img(r,'640x0')}<span class="pkn">${i+1}</span></button><div class="pkb"><div class="pkt"><b>${esc(r.n)}</b><span class="sc" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div><div class="muted">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł · ${esc(r.city)}</div><div class="pkw">${x.why.map(w=>`<span class="${w[0]}">${esc(w[1])}</span>`).join('')}</div><div class="xbtns"><button class="btn sm gold" data-pkmsg="${r.id}">✉️ Написати (PL)</button><button class="btn sm" data-open="${r.id}">Картка</button><a class="btn sm ghost" href="${r.url}" target="_blank" rel="noopener">OTOMOTO ↗</a></div></div></div>`;}).join('')}</div>
+ <div class="xcard pkr"><h4>Радар: ціна проти оцінки <span class="c">ліворуч угорі — найвигідніше; золоті — «межа вигоди», кращої за ці гроші немає</span></h4>
+ <svg viewBox="0 0 ${W} ${H}" class="pksv" role="img" aria-label="Графік ціни й оцінки">${[...Array(y1-y0+1)].map((_,i)=>`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(y0+i)}" y2="${Y(y0+i)}" class="gl"/><text x="${P.l-8}" y="${Y(y0+i)+4}" class="ax" text-anchor="end">${y0+i}</text>`).join('')}
+ ${[...Array((x1-x0)/5000+1)].map((_,i)=>`<text x="${X(x0+i*5000)}" y="${H-12}" class="ax" text-anchor="middle">${(x0+i*5000)/1000}k</text>`).join('')}
+ <path d="${fl.map((r,i)=>(i?'L':'M')+X(r.price).toFixed(1)+' '+Y(r.score).toFixed(1)).join(' ')}" class="frl"/>
+ ${a.map(r=>`<circle cx="${X(r.price).toFixed(1)}" cy="${Y(r.score).toFixed(1)}" r="${fr.has(r.id)?7:5}" class="dt ${fr.has(r.id)?'fr':''}" style="--c:${col(r.score)}" data-open="${r.id}"><title>${esc(r.n)} · ${esc(r.city)} · ${r.score.toFixed(1)} · ${fmt(r.price)} zł</title></circle>`).join('')}</svg>
+ <div class="pkf">${fl.map(r=>`<button class="mini" data-open="${r.id}"><b style="color:${col(r.score)}">${r.score.toFixed(1)}</b> ${esc(r.n)} · ${esc(r.city)} <em>${fmt(r.price)} zł</em></button>`).join('')}</div></div></section>`;
+ el.querySelectorAll('[data-pkmsg]').forEach(b=>b.onclick=()=>{const r=BY[b.dataset.pkmsg];copyTxt(plText(r),'Повідомлення польською скопійовано — встав у чат OTOMOTO');});}
+function pUnlock(){if(!PU){PU=true;LS.set('carsPU',true);celebrate('Ще один секрет','Мій вибір','🎯');}pNav();}
+function pNav(){if(!PU||document.querySelector('#tabs [data-v="pick"]'))return;$('tabs').insertAdjacentHTML('beforeend','<button data-v="pick" class="xtab">🎯 Вибір</button>');$('bnav').insertAdjacentHTML('beforeend','<button data-v="pick"><i>🎯</i>Вибір</button>');document.querySelectorAll('[data-v="pick"]').forEach(b=>b.onclick=()=>{closeCar();go('pick');});document.body.classList.add('xun');}
+function pInit(){pNav();const lg=document.querySelector('.logo');let t=null,long=false;const st=e=>{long=false;clearTimeout(t);t=setTimeout(()=>{long=true;if(navigator.vibrate)try{navigator.vibrate(30);}catch(x){}pUnlock();go('pick');},700);};const en=()=>clearTimeout(t);
+ lg.addEventListener('pointerdown',st);['pointerup','pointerleave','pointercancel'].forEach(k=>lg.addEventListener(k,en));lg.addEventListener('contextmenu',e=>e.preventDefault());lg.addEventListener('click',e=>{if(long){e.preventDefault();e.stopImmediatePropagation();long=false;}},true);}
+
 // ================= СТАРТ =================
 function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('car=')){const r=BY[h.slice(4)];if(r){if(VIEW!=='table'&&!$('app').querySelector('.view')){T.cat=r.status==='sold'||!r.pot||r.cat?r.cat:'car';go('table',false);}openCar(r.id,false);return;}}
- const v=h==='potential'?'table':h==='top'?'table':h;if(h==='potential')T.cat='pot';if(v==='xray')xUnlock(true);go(['showroom','table','board','map','trip','xray'].includes(v)?v:'showroom',false);}
+ const v=h==='potential'?'table':h==='top'?'table':h;if(h==='potential')T.cat='pot';if(v==='xray')xUnlock(true);go(['showroom','table','board','map','trip','xray','pick'].includes(v)?v:'showroom',false);}
 const TI={auto:'<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>',light:'<circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g>',dark:'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="currentColor"/>'};
 const THEMES=['auto','light','dark'],THN={auto:['auto','Тема як на пристрої'],light:['light','Світла тема'],dark:['dark','Темна тема']};
 let THEME=LS.get('carsTheme','auto');if(!THEMES.includes(THEME))THEME='auto';
@@ -1775,7 +1816,7 @@ async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.
  addEventListener('pointermove',e=>{const s=$('spot');s.style.setProperty('--x',e.clientX+'px');s.style.setProperty('--y',e.clientY+'px');},{passive:true});
  addEventListener('scroll',()=>$('hdr').classList.toggle('sc2',scrollY>8),{passive:true});
  try{R=await (await fetch('data.json',{cache:'no-store'})).json();}catch(e){$('app').innerHTML='<div class="empty"><b>Не вдалося завантажити дані</b>Онови сторінку. Якщо не допоможе — дані тимчасово недоступні.</div>';return;}
- await xMerge().catch(()=>{});prep();counts();xInit();cloudInit();
+ await xMerge().catch(()=>{});prep();counts();xInit();pInit();cloudInit();
  document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{closeCar();go(b.dataset.v);});
  
  $('dX').onclick=closeCar;$('scrim').onclick=closeCar;
@@ -1789,7 +1830,7 @@ async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.
   if($('swv').innerHTML){if(e.key==='ArrowLeft')swGo(-1);if(e.key==='ArrowRight')swGo(1);return;}
   if(VIEW==='showroom'&&!DR&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){if(e.key==='ArrowLeft')shStep(-1);if(e.key==='ArrowRight')shStep(1);}});
  addEventListener('resize',()=>{pillMove($('tabs'));document.querySelectorAll('.seg').forEach(pillMove);if(VIEW==='showroom'){if((innerWidth<860)!==!!SH.mob)go('showroom',false);else if(!SH.mob)ringGeom();}});
- addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h.startsWith('car='))route();});
+ addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h.startsWith('car='))route();else if(h&&h!==VIEW&&['showroom','table','board','map','trip','xray','pick'].includes(h)){closeCar();go(h,false);}});
  cmpBar();route();}
 init();
 </script>
