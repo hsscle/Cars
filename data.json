@@ -6290,5 +6290,56 @@
    "nav",
    "cam"
   ]
+ },
+ {
+  "n": "Mazda CX-5 Sports-Line AWD",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6IlW31.html",
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "year": 2017,
+  "km": 173000,
+  "price": 35900,
+  "city": "Żary",
+  "dist": 370,
+  "score": 9.0,
+  "seller": "Приватний",
+  "origin": "Німеччина",
+  "color": "бордова",
+  "status": "active",
+  "note": "2017, останній рік першого покоління, топовий 175 к.с. з повним приводом. 1 власник, ASO Mazda до кінця, безаварійна (за словами продавця). Ціна помітно нижча за схожі CX-5.",
+  "ask": "Чому так дешево? VIN і роздруківка з ASO Mazda; чи вже сплачений акциз і що з реєстрацією («przygotowany do rejestracji»); диски 18 чи 19 (в оголошенні суперечність).",
+  "pros": [
+   "<b>2017 рік</b> — найсвіжіша CX-5 у таблиці, ти хотів саме 2016+",
+   "<b>175 к.с. + повний привід 4×4</b> — найсильніша версія, на A4 тягне легко",
+   "<b>1 власник і ASO Mazda до кінця</b> — історію можна перевірити",
+   "<b>Класичний 6-ступ. автомат</b> — надійна коробка",
+   "<b>Багата комплектація</b>: шкіра, навігація, камера, підігрів, адаптивний круїз, ксенон",
+   "<b>35 900 zł</b> — на кілька тисяч дешевше схожих CX-5"
+  ],
+  "cons": [
+   "<b>Бордовий колір</b> — не впливає на оцінку, але ти червоний не дуже хотів",
+   "<b>Ще не зареєстрована в Польщі</b> — реєстрація за твій рахунок (~250 zł + можливо акциз, якщо не сплачений)"
+  ],
+  "sum": "Одна з найкращих CX-5 у таблиці: 2017, 175 к.с. AWD, 1 власник з ASO. Підозріло дешева — головне з'ясувати, чому.",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1rcW1wb3hjdzQ1Zy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.5LcDQwiZGrsBNeMw9m1Elcu4M9kxAZRYTbD6jqUX-oA/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1rcW1wb3hjdzQ1Zy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.5LcDQwiZGrsBNeMw9m1Elcu4M9kxAZRYTbD6jqUX-oA/image"
+  ],
+  "added": "2026-12-07",
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "led",
+   "acc",
+   "pdc",
+   "awd"
+  ]
  }
 ]
