@@ -152,6 +152,8 @@
   <div class="f"><label>Продавець</label><select id="seller"></select></div>
   <div class="f"><label>Походження</label><select id="origin"></select></div>
   <div class="f"><label>Марка</label><select id="brand"></select></div>
+  <div class="f"><label>Рік від</label><select id="yFrom"></select></div>
+  <div class="f"><label>Рік до</label><select id="yTo"></select></div>
 </div>
 
 <div class="bar">
@@ -192,12 +194,12 @@ const COLS=[
 
 const $=id=>document.getElementById(id);
 let sortK='score', sortDir=-1;
-const D={q:'',minScore:5,maxDist:650,maxPrice:45000,fuel:'',gb:'',seller:'',origin:'',brand:''};
+const D={q:'',minScore:5,maxDist:650,maxPrice:45000,fuel:'',gb:'',seller:'',origin:'',brand:'',yFrom:'',yTo:''};
 
 function setUI(s){$('q').value=s.q;$('minScore').value=s.minScore;$('maxDist').value=s.maxDist;$('maxPrice').value=s.maxPrice;
- ['fuel','gb','seller','origin','brand'].forEach(k=>$(k).value=s[k]);}
+ ['fuel','gb','seller','origin','brand','yFrom','yTo'].forEach(k=>$(k).value=s[k]||'');}
 function read(){return{q:$('q').value.trim().toLowerCase(),minScore:+$('minScore').value,maxDist:+$('maxDist').value,maxPrice:+$('maxPrice').value,
- fuel:$('fuel').value,gb:$('gb').value,seller:$('seller').value,origin:$('origin').value,brand:$('brand').value};}
+ fuel:$('fuel').value,gb:$('gb').value,seller:$('seller').value,origin:$('origin').value,brand:$('brand').value,yFrom:$('yFrom').value,yTo:$('yTo').value};}
 
 function color(s){return s>=9?'var(--good)':s>=8?'#3f8f5a':s>=7?'var(--mid)':'var(--bad)';}
 const fmt=n=>n.toLocaleString('uk-UA').replace(/,/g,' ');
@@ -237,7 +239,7 @@ function render(){
   let rows=R.filter(r=>
     (r.cat||'car')===CAT && (SHOWSOLD||r.status!=='sold') &&
     r.score>=f.minScore-1e-9 && (f.maxDist>=650||r.dist<=f.maxDist) && (f.maxPrice>=45000||r.price<=f.maxPrice) &&
-    (!f.fuel||r.fuel===f.fuel) && (!f.gb||r.gb===f.gb) && (!f.seller||r.seller===f.seller) && (!f.brand||r.brand===f.brand) &&
+    (!f.fuel||r.fuel===f.fuel) && (!f.gb||r.gb===f.gb) && (!f.seller||r.seller===f.seller) && (!f.brand||r.brand===f.brand) && (!f.yFrom||r.year>=+f.yFrom) && (!f.yTo||r.year<=+f.yTo) &&
     (!f.origin|| (f.origin==='pl'&&r.origin==='Польща') || (f.origin==='imp'&&r.origin!=='Польща') || (f.origin==='noam'&&r.origin!=='США'&&r.origin!=='Канада')) &&
     (!f.q||(r.n+' '+r.city+' '+r.eng+' '+(r.color||'')).toLowerCase().includes(f.q))
   );
@@ -280,6 +282,7 @@ opts('gb',[...new Set(R.map(r=>r.gb))],'Будь-яка');
 opts('seller',[...new Set(R.map(r=>r.seller))],'Будь-який');
 $('origin').innerHTML='<option value="">Будь-яке</option><option value="pl">Тільки Польща</option><option value="imp">Тільки пригнані</option><option value="noam">Без США/Канади</option>';
 opts('brand',[...new Set(R.map(r=>r.brand))].sort(),'Усі марки');
+const YS=[...new Set(R.map(r=>r.year))].sort();opts('yFrom',YS,'Будь-який');opts('yTo',YS,'Будь-який');
 }
 
 function prep(){
@@ -303,7 +306,7 @@ async function init(){
   $('showSold').checked=SHOWSOLD;$('showSold').onchange=e=>{SHOWSOLD=e.target.checked;try{localStorage.setItem('carsSold',SHOWSOLD?'1':'0');}catch(_){}render();};
   let saved=null;try{saved=JSON.parse(localStorage.getItem('carsF')||'null');}catch(e){}
 setUI(Object.assign({},D,saved||{}));
-['q','minScore','maxDist','maxPrice','fuel','gb','seller','origin','brand'].forEach(id=>$(id).addEventListener('input',render));
+['q','minScore','maxDist','maxPrice','fuel','gb','seller','origin','brand','yFrom','yTo'].forEach(id=>$(id).addEventListener('input',render));
 $('reset').onclick=()=>{setUI(D);render();};
 $('check').onclick=copyCheck;
 $('body').addEventListener('click',toggle);$('mcards').addEventListener('click',toggle);
