@@ -723,6 +723,7 @@ body.inson{overflow:hidden}
 .pkf{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.pkf .mini{display:block;font-size:13px;padding:7px 10px;max-width:100%;text-align:left}.pkf em{font-style:normal;color:var(--dim)}
 @media (max-width:700px){.pkc{grid-template-columns:112px minmax(0,1fr);gap:12px;padding:10px;align-items:start}.pkc .xbtns{grid-column:1/-1}.pkb{display:contents}.pkb>*:not(.xbtns){grid-column:2}.pkimg{grid-row:1/4}.pkt b{white-space:normal;font-size:16px}.pkt .sc{font-size:20px}.pkn{width:24px;min-width:24px;height:24px;font:13px/24px var(--disp);left:5px;top:5px}}
 
+.mtrack{position:relative;background:linear-gradient(var(--rail),var(--rail)) 0 22px/100% 4px no-repeat}.mslot .hk{display:block;margin:0 auto -4px;width:84px;height:38px}.mslot .msw{transform-origin:50% 0;animation:swing 3.6s ease-in-out infinite}.mtrack{padding-top:20px}
 </style>
 </head>
 <body>
@@ -803,7 +804,7 @@ function go(v,push=true){if(!['showroom','table','board','map','trip','xray','pi
 function pillMove(box){if(!box)return;const on=box.querySelector('button.on'),p=box.querySelector('.pill');if(!on||!p)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px';}
 function counts(){tripBadge();const a=active().length;$('ctAct').textContent=a;const m=R.filter(isMine).length;$('ctMy').textContent=m||'';$('hstat').textContent=`${a} у продажу · бюджет 45 000 zł`;}
 
-const VER='07.12 · 22:00';
+const VER='07.12 · 23:20';
 // ================= ВІТРИНА =================
 let SH={i:0,list:[],t:null,rot:0,target:0,drag:null,auto:true,raf:0,last:-1,R:430,N:0};
 function picks(){const a=active();const near=a.filter(r=>r.dist<=220&&my(r.url).st!=5).sort((x,y)=>y.score-x.score);return near.slice(0,10);}
@@ -817,7 +818,7 @@ function vShow(el){SH.list=picks();SH.N=SH.list.length;SH.mob=innerWidth<860;if(
  el.innerHTML=`<section class="stage ${SH.mob?'mob':''}" id="stage"><div class="cone"></div><div class="floor"></div>
   <div class="htl"><h2>Найкращі поруч</h2><p>${SH.N} машин до 200 км від дому. ${SH.mob?'Гортай пальцем, натисни на картку, щоб відкрити.':'Крути мишкою або тягни, натисни на передню, щоб відкрити.'}</p></div>
   <div class="bignum" id="bn"></div>
-  ${SH.mob?`<div class="mtrack" id="mtr">${SH.list.map((r,i)=>`<div class="mslot" data-i="${i}"><div class="tk" style="--bc:${col(r.score)}"><div class="tg">${badges(r)}</div><span class="scn sc" style="color:${col(r.score)}">${r.score.toFixed(1)}</span>${img(r,'640x0')}<div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div></div></div>`).join('')}</div><div class="mdots" id="mdots">${SH.list.map((_,i)=>`<i class="${i===SH.i?'on':''}"></i>`).join('')}</div>`:`<div class="scene" id="scene"><div class="ring" id="ring"><div class="rail"></div>${SH.list.map(tkHTML).join('')}</div></div>`}
+  ${SH.mob?`<div class="mtrack" id="mtr">${SH.list.map((r,i)=>`<div class="mslot" data-i="${i}">${HOOK}<div class="msw" style="animation-delay:${-i*.41}s"><div class="tk" style="--bc:${col(r.score)}"><div class="tg">${badges(r)}</div><span class="scn sc" style="color:${col(r.score)}">${r.score.toFixed(1)}</span>${img(r,'640x0')}<div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.km)} км · ${fmt(r.price)} zł</div></div></div></div>`).join('')}</div><div class="mdots" id="mdots">${SH.list.map((_,i)=>`<i class="${i===SH.i?'on':''}"></i>`).join('')}</div>`:`<div class="scene" id="scene"><div class="ring" id="ring"><div class="rail"></div>${SH.list.map(tkHTML).join('')}</div></div>`}
   <div class="sinfo beam" id="sinfo"></div><div class="sprice" id="sprice"></div>
   <div class="sarr"><button class="cbtn" id="sPv" aria-label="Попередня">‹</button><button class="cbtn" id="sNx" aria-label="Наступна">›</button><span class="pos" id="spos"></span></div>
  </section>
@@ -1417,7 +1418,7 @@ function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)re
  (function fr(){g.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.vx*=.99;p.a+=p.va;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle=p.c;g.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);g.restore();});if(++f<150)requestAnimationFrame(fr);else g.clearRect(0,0,cv.width,cv.height);})();}
 
 // ================= РЕНТГЕН ОГОЛОШЕННЯ (секрет: 3 рази натиснути на логотип) =================
-let XU=LS.get('carsXU',false),XH=LS.get('carsXr',[])||[],XCUR=null,XM=null;
+let XU=true,XH=LS.get('carsXr',[])||[],XCUR=null,XM=null;
 // ---- 1. ознаки машини: однакові для таблиці й для нового оголошення
 const FAMS=[['Mazda CX-5',/CX-?5/i],['Mazda CX-3',/CX-?3/i],['Mazda 6',/Mazda\s*6/i],['Mazda 3',/Mazda\s*3/i],['Kia Optima',/Optima|K5/i],['Kia Sportage',/Sportage/i],['Kia Ceed',/Ceed|Forte|Cee'd/i],['Hyundai Tucson',/Tucson|ix35/i],['Hyundai i40',/i40/i],['Hyundai i30',/i30/i],['Hyundai Elantra',/Elantra/i],['Hyundai Sonata',/Sonata/i],['Hyundai Ioniq',/Ioniq/i],['Ford Mondeo',/Mondeo/i],['Ford Fusion',/Fusion/i],['Ford Escape',/Escape|Kuga/i],['Renault Talisman',/Talisman/i],['VW Passat',/Passat/i],['Skoda Superb',/Superb/i],['Skoda Octavia',/Octavia/i],['Volvo S60',/S60|V60/i],['Toyota Corolla',/Corolla|Auris/i],['Toyota Avensis',/Avensis/i],['Toyota RAV4',/RAV-?4/i],['Toyota Camry',/Camry/i],['Honda Accord',/Accord/i],['Honda Civic',/Civic/i],['Fiat Tipo',/Tipo/i],['Subaru Legacy',/Legacy|Outback/i],['Nissan Qashqai',/Qashqai/i],['Suzuki Vitara',/Vitara|S-Cross/i],['Mitsubishi Outlander',/Outlander|ASX/i]];
 const BRANDS=['Mazda','Kia','Hyundai','Ford','Renault','Volkswagen','VW','Skoda','Škoda','Volvo','Toyota','Honda','Fiat','Subaru','Nissan','Suzuki','Mitsubishi','Opel','Peugeot','Citroen','Citroën','Seat','Audi','BMW','Mercedes-Benz','Mercedes','Cadillac','Lexus','Chevrolet','Dacia','Jeep','Chrysler','Dodge','Lincoln','Infiniti','Saab','Alfa Romeo','Mini','Cupra','Jaguar','Land Rover','Porsche','Tesla','SsangYong','Smart'];
@@ -1769,7 +1770,7 @@ const offerCar=r=>{const fp=fairOf(r);return Math.max(Math.round(r.price*.85/500
 function plOfferCar(r){const fp=fairOf(r);const arg=[];if(r.price>fp*1.02)arg.push(`podobne egzemplarze są wystawione średnio za ok. ${fmt(Math.round(fp/500)*500)} zł`);if(r.km>180000)arg.push(`przebieg ${fmt(r.km)} km oznacza zbliżający się większy serwis`);if(/США|Канада/.test(r.origin||''))arg.push('auto pochodzi z USA, co obniża wartość przy odsprzedaży');if(/DCT|DSG|PowerShift/.test(r.gb))arg.push('skrzynia dwusprzęgłowa wymaga serwisu');
  return `Dzień dobry, jestem zainteresowany ${r.n} ${r.year} (${r.url}).\nAuto mi się podoba${arg.length?', ale '+arg.join(', ')+'.':'.'}\nCzy byłaby możliwa cena ${fmt(offerCar(r))} zł? Mogę przyjechać szybko i zdecydować na miejscu, płatność od ręki.\nPozdrawiam`;}
 // ================= «МІЙ ВИБІР» (секрет: затисни логотип) — кому писати першим і де найвигідніше =================
-let PU=LS.get('carsPU',false);
+let PU=false;
 // наскільки машина підходить саме тобі: оцінка + вигода проти ринку + твої побажання (рік, колір, відстань, CX-5, бюджет)
 function fitOf(r){const why=[];let f=r.score*1.6;const fp=fairOf(r),v=Math.max(-1.5,Math.min(1.5,(fp-r.price)/fp*10));f+=v*.45;
  if(v>=.4)why.push(['g',`дешевше ринку на ${fmt(Math.round((fp-r.price)/100)*100)} zł`]);else if(v<=-.4)why.push(['b',`дорожче ринку на ${fmt(Math.round((r.price-fp)/100)*100)} zł`]);
@@ -1816,7 +1817,7 @@ async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.
  addEventListener('pointermove',e=>{const s=$('spot');s.style.setProperty('--x',e.clientX+'px');s.style.setProperty('--y',e.clientY+'px');},{passive:true});
  addEventListener('scroll',()=>$('hdr').classList.toggle('sc2',scrollY>8),{passive:true});
  try{R=await (await fetch('data.json',{cache:'no-store'})).json();}catch(e){$('app').innerHTML='<div class="empty"><b>Не вдалося завантажити дані</b>Онови сторінку. Якщо не допоможе — дані тимчасово недоступні.</div>';return;}
- await xMerge().catch(()=>{});prep();counts();xInit();pInit();cloudInit();
+ await xMerge().catch(()=>{});prep();counts();xInit();cloudInit();
  document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{closeCar();go(b.dataset.v);});
  
  $('dX').onclick=closeCar;$('scrim').onclick=closeCar;
