@@ -743,7 +743,7 @@ let R=[];const BY={};
 const TODAY=Date.now();
 const idOf=u=>(u.match(/ID[0-9A-Za-z]+/)||[u])[0];
 const col=s=>s>=9?'var(--good)':s>=8?'var(--ok)':s>=7?'var(--mid)':'var(--bad)';
-const IM=(u,s)=>u?(/^(blob|data):/.test(u)?u:u+';s='+s):'';
+const IM=(u,s)=>u?(/olxcdn\.com/.test(u)?u+';s='+s:u):'';
 const GAL=r=>(r.imgs&&r.imgs.length)?r.imgs:(r.img?[r.img]:[]);
 const PH='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 10"><rect width="16" height="10" fill="#241f27"/></svg>');
 const img=(r,s,cls='')=>`<img ${cls?`class="${cls}"`:''} src="${r.img?IM(r.img,s):PH}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='${PH}'">`;
