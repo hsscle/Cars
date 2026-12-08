@@ -6858,5 +6858,57 @@
   ],
   "status": "active",
   "added": "2026-12-08"
+ },
+ {
+  "n": "Mazda 3 2.5",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-3-ID6IlYhA.html",
+  "eng": "2.5 бензин 188 к.с.",
+  "fuel": "Бензин",
+  "gb": "Класичний",
+  "year": 2017,
+  "km": 44500,
+  "price": 36900,
+  "city": "Katowice",
+  "dist": 15,
+  "score": 8.0,
+  "seller": "Фірма (фактура VAT)",
+  "origin": "США",
+  "color": "синя металік",
+  "cat": "car",
+  "sv": 1,
+  "fc": 7.5,
+  "eq": [
+   "scr",
+   "nav",
+   "lth",
+   "hs",
+   "pdc"
+  ],
+  "note": "2017, лише 44 500 км, 2.5 188 к.с. (американська версія). Продавець прямо пише «powypadkowy» — після ДТП, без подробиць. З 2022 службова машина фірми, «без проблем». Нова батарея, свіжий техогляд, треба заміна оливи. Шкіра, навігація, keyless.",
+  "ask": "Що саме було пошкоджено (фото з аукціону/до ремонту, VIN → bidfax); чи спрацьовували подушки; товщиномір і геометрія кузова на СТО.",
+  "pros": [
+   "<b>Лише 44 500 км</b> за 2017 рік — майже нова",
+   "<b>2.5 бензин 188 к.с. + класичний автомат</b> — надійний мотор, жвавіший за 2.0",
+   "<b>Katowice, 15 км</b> — можна подивитись хоч завтра",
+   "<b>Шкіра, навігація, підігрів, keyless</b>",
+   "<b>36 900 zł з фактурою VAT</b>"
+  ],
+  "cons": [
+   "<b>Після ДТП</b> — продавець сам пише «powypadkowy», але не каже, що було; з США це може бути що завгодно",
+   "<b>Машина з США</b>, історію до 2022 треба дивитись по VIN",
+   "<b>Менша за Mazda 6</b>"
+  ],
+  "sum": "Дуже малий пробіг і поруч з домом, але це машина після ДТП з США — усе залежить від того, наскільки серйозно її било.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ims4aGhmczI2YmQ1bjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.OGY_r-FaZZ3Yg33jvqBIwAFz4-JesoeFb00wyMxHaxY/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ims4aGhmczI2YmQ1bjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.OGY_r-FaZZ3Yg33jvqBIwAFz4-JesoeFb00wyMxHaxY/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImdlbHhhNnNidzJheDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.8cE9FFBRUGmC61yZsFsf6wDQQYJXc2NgTLr6oeGmht0/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1pNjU2YWozcGFrNDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ltbvG7PrZA4Zb_cd1n7fo7S9vcsnzKlAdMSl0m6a2eE/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inhvem92MjZpZ3h3MjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.CZtbzb4r8pso-ertN2GbEiyJxeS5HIx58h4Y6xw55Sg/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InR3bmZyZXdkNzA2eTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.WKf8EIGg-R9G4hXHmr_vp63nao1IeH8YRsdOAndwSLM/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IngxOXI3dTFjOWZ2NjEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.qKhsZK3uzzV3KgWIuGc1CoN5qqraQ8ScRZHMXhLzRxY/image"
+  ],
+  "status": "active",
+  "added": "2026-12-08"
  }
 ]
