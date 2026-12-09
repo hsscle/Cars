@@ -7169,5 +7169,54 @@
   ],
   "status": "active",
   "added": "2026-12-09"
+ },
+ {
+  "n": "Hyundai Sonata SE (Канада)",
+  "url": "https://www.otomoto.pl/osobowe/oferta/hyundai-sonata-ID6IjNf5.html",
+  "eng": "2.4 GDI бензин 178 к.с.",
+  "fuel": "Бензин",
+  "gb": "Класичний",
+  "year": 2016,
+  "km": 200000,
+  "price": 41000,
+  "city": "Kłaj",
+  "dist": 95,
+  "score": 6.8,
+  "seller": "Приватна особа",
+  "origin": "Канада",
+  "color": "біла перламутрова",
+  "cat": "car",
+  "sv": 0,
+  "fc": 9.0,
+  "eq": [
+   "scr",
+   "cam"
+  ],
+  "note": "2016 (реєстрація 01.2017), Sonata LF 2.4 GDI 178 к.с. (Theta II), класичний 6-ступ. автомат, передній привід. Ввезена з Канади, без ДТП (за оголошенням), 200 тис. км. Свіжа олива в моторі й коробці, нові диски й колодки, ОС і техогляд до травня 2027. Панорама, камера, напівшкіра, електросидіння водія, 18\" диски, зимова гума в комплекті. Продавець пише «під ГБО або таксі».",
+  "ask": "VIN → Hyundai: чи виконана сервісна кампанія по мотору Theta II (відклик 2.4 GDI, перевірка/заміна блока); чи мотор не стукає і не їсть оливу; історія з Канади (Carfax), чи не було страхового випадку; чи працювала в таксі.",
+  "pros": [
+   "<b>Класичний 6-ступ. автомат</b> — простий і надійний",
+   "<b>Великий, просторий седан</b> з панорамою, камерою й електросидінням",
+   "<b>Свіже обслуговування</b>: олива в моторі й коробці, гальма, ОС і техогляд до 2027, зимова гума",
+   "<b>41 000 zł</b> — нижче бюджету"
+  ],
+  "cons": [
+   "<b>Мотор 2.4 GDI Theta II</b> — відомий проблемний: масові відкликання через вкладиші й заклинювання, на 200 тис. це головний ризик",
+   "<b>200 тис. км і Канада</b>: важко перевірити реальну історію, продавець радить «під таксі/ГБО»",
+   "<b>Розхід ~9 л/100 км</b>",
+   "<b>Проста комплектація SE</b>: ручний кондиціонер, підігрів лише пасажира"
+  ],
+  "sum": "Просторий седан із хорошим класичним автоматом, але проблемний мотор 2.4 GDI на 200 тис. робить його лотереєю; i40 або Optima з MPI/дизелем надійніші.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVycjc4YXJ2NWFiNjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.f53pV8kqlkZ8MlKXo4zdjye8mk66VmBWrSZ2pUSKMfE/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVycjc4YXJ2NWFiNjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.f53pV8kqlkZ8MlKXo4zdjye8mk66VmBWrSZ2pUSKMfE/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImpxZGFoZ2l4cHJrcDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.3D6pxtiBUQXPhOhi5qlynUJ72wQaXdU6VOWig8raIEw/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImluenZiNXh6NWVycDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.GiGBpT9FgniK9rPhrVwRrn0II4qErUv9RfaWPFilpG4/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inp1ZDI3eG9seTlkaS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.w11XPgnSk6gy4CbX7I9kiM3nGL2yD-XsvGAo1c527C0/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1rcndpdnd1ZmdrZC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.zPbjbromlxYM1bJuQ5ZzItxtjF3zOH33H0GNW4m4xyQ/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjF0aXBzdzYxdG84YTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.cwuqAADyi0c-Wnw55qY4NTLuq8g3DcdHjgf6igDB0NI/image"
+  ],
+  "status": "active",
+  "added": "2026-12-09"
  }
 ]
