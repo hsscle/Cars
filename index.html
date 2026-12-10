@@ -964,11 +964,12 @@ function jellyInit(box){box.querySelectorAll('input[type=range]').forEach(inp=>{
 
 // ================= ТАБЛИЦЯ =================
 const TD={q:'',minScore:5,maxDist:650,maxPrice:45000,fuel:'',gb:'',seller:'',origin:'',brand:'',yFrom:'',yTo:''};
-let T=Object.assign({cat:LS.get('carsCat','car'),sort:'score',dir:-1,open:false,sold:LS.get('carsSold2',false)===true,onlyMy:!!LS.get('carsOnlyMy',false),eq:LS.get('carsEq',[])||[]},{f:Object.assign({},TD,LS.get('carsF',{})||{})});
+const isRed=r=>/червон|бордо|вишнев|soul red/i.test((r.color||'')+' '+(r.n||''));
+let T=Object.assign({cat:LS.get('carsCat','car'),sort:'score',dir:-1,open:false,sold:LS.get('carsSold2',false)===true,noRed:LS.get('carsNoRed',false)===true,onlyMy:!!LS.get('carsOnlyMy',false),eq:LS.get('carsEq',[])||[]},{f:Object.assign({},TD,LS.get('carsF',{})||{})});
 if(!['car','suv','pot'].includes(T.cat))T.cat='car';
 function nFilters(){const f=T.f;let n=0;for(const k in TD)if(k!=='q'&&f[k]!=TD[k])n++;return n+T.eq.length+(T.onlyMy?1:0);}
 function filtered(){const f=T.f,q=(f.q||'').toLowerCase();
- return R.filter(r=>(T.cat==='pot'?(r.pot&&r.status!=='sold'):r.cat===T.cat)&&(T.sold||r.status!=='sold')&&
+ return R.filter(r=>(T.cat==='pot'?(r.pot&&r.status!=='sold'):r.cat===T.cat)&&(T.sold||r.status!=='sold')&&!(T.noRed&&isRed(r))&&
   r.score>=f.minScore-1e-9&&(f.maxDist>=650||r.dist<=f.maxDist)&&(f.maxPrice>=45000||r.price<=f.maxPrice)&&
   (!f.fuel||r.fuel===f.fuel)&&(!f.gb||r.gb===f.gb)&&(!f.seller||r.seller===f.seller)&&(!f.brand||r.brand===f.brand)&&(!f.yFrom||r.year>=+f.yFrom)&&(!f.yTo||r.year<=+f.yTo)&&
   (!f.origin||(f.origin==='pl'&&/Польщ|Польськ/.test(r.origin))||(f.origin==='imp'&&!/Польщ|Польськ/.test(r.origin))||(f.origin==='noam'&&!/США|Канад/.test(r.origin)))&&
@@ -987,7 +988,7 @@ function vTable(el){const c=k=>R.filter(r=>r.cat===k&&r.status!=='sold').length;
  <label class="search"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="q" placeholder="Модель, місто, колір, моя нотатка" value="${esc(T.f.q)}" aria-label="Пошук"></label>
  <select class="sel" id="sortSel" aria-label="Сортування"><option value="score">За оцінкою</option><option value="added">Спершу нові</option><option value="price">Спершу дешевші</option><option value="dist">Спершу ближчі</option><option value="year">Спершу новіші</option><option value="km">Менший пробіг</option></select>
  <button class="btn fbtn" id="fTog">Фільтри${nFilters()?`<span class="n">${nFilters()}</span>`:''}</button>
- <label class="sw"><input type="checkbox" id="onlyMy" ${T.onlyMy?'checked':''}><span class="trk"></span>Тільки мої</label><label class="sw"><input type="checkbox" id="showSold" ${T.sold?'checked':''}><span class="trk"></span>Показати продані</label>
+ <label class="sw"><input type="checkbox" id="onlyMy" ${T.onlyMy?'checked':''}><span class="trk"></span>Тільки мої</label><label class="sw"><input type="checkbox" id="showSold" ${T.sold?'checked':''}><span class="trk"></span>Показати продані</label><label class="sw"><input type="checkbox" id="noRed" ${T.noRed?'checked':''}><span class="trk"></span>Сховати червоні</label>
  <span class="count" id="count"></span></div>
  <div id="fp"></div><div id="tbody"></div></section>`;
  const seg=$('catSeg');seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.c===T.cat);b.onclick=()=>{T.cat=b.dataset.c;LS.set('carsCat',T.cat);seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pillMove(seg);tRender();};});
@@ -996,7 +997,7 @@ function vTable(el){const c=k=>R.filter(r=>r.cat===k&&r.status!=='sold').length;
  const ss=$('sortSel');ss.value=['score','added','price','dist','year','km'].includes(T.sort)?T.sort:'score';ss.onchange=()=>{T.sort=ss.value;T.dir=['score','year'].includes(T.sort)?-1:1;tRender();};
  $('fTog').onclick=()=>{T.open=!T.open;fPanel();};
  $('onlyMy').onchange=e=>{T.onlyMy=e.target.checked;LS.set('carsOnlyMy',T.onlyMy);tRender();};
- $('showSold').onchange=e=>{T.sold=e.target.checked;LS.set('carsSold2',T.sold);tRender();};
+ $('showSold').onchange=e=>{T.sold=e.target.checked;LS.set('carsSold2',T.sold);tRender();};$('noRed').onchange=e=>{T.noRed=e.target.checked;LS.set('carsNoRed',T.noRed);tRender();};
  fPanel();tRender();}
 function saveF(){LS.set('carsF',T.f);}
 function fPanel(){const box=$('fp');if(!box)return;if(!T.open){box.innerHTML='';return;}const f=T.f;const ys=[...new Set(R.map(r=>r.year))].sort();
