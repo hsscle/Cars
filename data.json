@@ -7613,5 +7613,61 @@
   ],
   "status": "active",
   "added": "2026-12-10"
+ },
+ {
+  "n": "Mazda CX-5 SkyEnergy AWD",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6IkVhK.html",
+  "eng": "2.0 SKYACTIV-G бензин 160 к.с.",
+  "fuel": "Бензин",
+  "gb": "Класичний",
+  "year": 2016,
+  "km": 198567,
+  "price": 55500,
+  "city": "Nowa Wioska (Racibórz)",
+  "dist": 60,
+  "score": 7.9,
+  "seller": "Приватна особа",
+  "origin": "не вказано",
+  "color": "синя",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 8.8,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "hw",
+   "awd",
+   "led",
+   "pdc"
+  ],
+  "note": "2016, CX-5 рестайл SkyEnergy 2.0 SKYACTIV-G 160 к.с., класичний автомат, AWD, 198,6 тис. км. Приватна особа. Опис загальний (рекламний текст без фактів): походження, власники, ДТП, сервіс — не вказано. Список опцій (шкіра, пам'ять сидінь) для SkyEnergy виглядає завищеним — перевірити наживо. Ціна 55 500 — сильно вище ринку.",
+  "ask": "Звідки машина, скільки власників, сервіс; реальна комплектація; VIN → історія; чому 55 500 при 199 тис. км.",
+  "pros": [
+   "<b>2016 рестайл, класичний автомат, AWD</b>",
+   "<b>Бензин 2.0 без турбіни</b> — простий і надійний",
+   "<b>Багато опцій за списком</b>: камера, навігація, підігрів керма, сліпі зони, LED (перевірити)",
+   "<b>~60 км</b> від тебе"
+  ],
+  "cons": [
+   "<b>Ціна 55 500 при 199 тис. км</b> — на ~12–15 тис. вище ринку",
+   "<b>2.0 бензин з AWD</b> — найслабша версія: на трасі тягне помітно гірше за 2.2D 175, розхід ~8.5–9 л",
+   "<b>Порожній опис</b>: ні походження, ні власників, ні сервісу; опції в списку можуть бути «з галочок»",
+   "<b>Великий пробіг</b> для бензину"
+  ],
+  "sum": "Звичайна CX-5 2.0 з великим пробігом і нічим не підкріпленою ціною; рестайл 2.2D 175 за ~44 тис. (Ozorków) кращий у всьому.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhobmowYTlkdWkxby1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.tNEswahsMTG7vms8Lv19fnFhiESoBvfzB0lQidamrpA/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhobmowYTlkdWkxby1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.tNEswahsMTG7vms8Lv19fnFhiESoBvfzB0lQidamrpA/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjY2OTF6cjlmcjZtdi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.JaQD7S8H1DB7T9uHfa5Z7-phkbGXDyvLSnokWFPj_II/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InV1amw1M2R2dG5vZzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.QdOZpdPc3nNkFL1fCp2KSKDLpyi7x1Dlmaa22aKI-AQ/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InY5YXk5eDZhYXFkZjEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.7fSZTzcfQk8RhZWvTWhrXw2FQL8TILqPCL0bQRFwTPk/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im03dTQ2YWFtaXo5bjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.VEuFGXZ-Ldoe0m5OBqJsktFfe__jh3nOu1pJMNrEDT8/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InM1cmFwNWhocWpwYi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.nj2SII4Wf7CY0PpDxvQR3V7p82YCJE1DI6lEbACfCic/image"
+  ],
+  "status": "active",
+  "added": "2026-12-10"
  }
 ]
