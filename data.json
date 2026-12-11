@@ -3745,8 +3745,8 @@
   "fuel": "Бензин",
   "gb": "Класичний",
   "year": 2016,
-  "km": 178000,
-  "price": 33000,
+  "km": 179000,
+  "price": 25000,
   "city": "Rzeszów",
   "dist": 250,
   "score": 8.9,
@@ -3786,7 +3786,8 @@
    "hs",
    "hw",
    "pdc"
-  ]
+  ],
+  "pp": 33000
  },
  {
   "n": "Hyundai Sonata Hybrid Limited",
@@ -4224,7 +4225,7 @@
   "seller": "Приватний (фірма → дружина), FV",
   "origin": "Польща",
   "color": "чорна металік",
-  "status": "active",
+  "status": "sold",
   "cat": "car",
   "sv": 1,
   "fc": 6.0,
@@ -6205,7 +6206,7 @@
   "seller": "Дилер (Auto Centrum GOLEMO, офіційний Hyundai)",
   "origin": "Польща",
   "color": "сіра (металік)",
-  "status": "active",
+  "status": "sold",
   "cat": "car",
   "sv": 0,
   "fc": 8.5,
@@ -6387,7 +6388,7 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im0zYnZ2ZmM4cm0wYTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.g-M3iV0u9dX8B5rMG48Zua4KmiOG6ZQgW7uch_B-pRI/image",
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InprOXRoeXNtanZpODMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.6mct6hn8FyrRaWxHhEoKCl38wn0UyAKnscTzHYPCZZk/image"
   ],
-  "status": "active",
+  "status": "sold",
   "added": "2026-12-08"
  },
  {
@@ -7315,7 +7316,7 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImM4dWM2enk1bHhody1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8y0nCq2AIgFHoc9r3kaS9DJ9VsJp5TP739NaNQDwP7s/image",
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBzcGdxYXFteGo4bTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.DO8gFee_OiEYe4gdRV_XGs_lbvIsIoRXeP2EDsLTjn8/image"
   ],
-  "status": "active",
+  "status": "sold",
   "added": "2026-12-09"
  },
  {
