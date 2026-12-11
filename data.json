@@ -3000,7 +3000,7 @@
   "seller": "Перекуп",
   "origin": "Невідомо",
   "color": "темно-синя",
-  "status": "active",
+  "status": "sold",
   "note": "«Приватник» Michał, текст як у CX-5 Jerzy з тієї ж Бяли — схоже на перекупа; «100% bezwypadkowe»",
   "pot": 8.7,
   "ask": "VIN; країна; документи ТО; реєстрація в PL",
@@ -6398,7 +6398,7 @@
   "gb": "Класичний",
   "year": 2017,
   "km": 161000,
-  "price": 46500,
+  "price": 44500,
   "city": "Bolesławiec",
   "dist": 300,
   "score": 9.3,
@@ -6444,7 +6444,8 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVqdDF2a2I0Zm9najMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.sv8MMHDXUzi8wPKfcT2Ml5hgd8A-yRfhYItNmo0yUgU/image"
   ],
   "status": "active",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "pp": 46500
  },
  {
   "n": "Mazda 6 SkyPassion",
