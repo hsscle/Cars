@@ -7687,8 +7687,15 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imgxam51MnV2cm51bDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.r1Mr9xO-X7Efm2l3P1qKIj91wfPcNgtKmAXR7tlLrJo/image",
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndiM2o1OXNvZjhxaTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.OOSTzOZZeFJe_IjC6Fs0qaCU7WCznYX_MyTzpCV7Jgs/image"
   ],
-  "status": "active",
-  "added": "2026-12-10"
+  "status": "sold",
+  "added": "2026-12-10",
+  "log": [
+   [
+    "14.12",
+    "c",
+    "Продано (за словами Нікітоса)"
+   ]
+  ]
  },
  {
   "n": "Mazda CX-5 II (бита, Франція)",
