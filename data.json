@@ -3929,7 +3929,8 @@
    "led",
    "acc",
    "pdc"
-  ]
+  ],
+  "mst": 1
  },
  {
   "status": "active",
@@ -6079,7 +6080,8 @@
    "led",
    "acc",
    "pdc"
-  ]
+  ],
+  "mst": 1
  },
  {
   "n": "Hyundai Tucson Style 4WD",
@@ -6445,7 +6447,8 @@
   ],
   "status": "active",
   "added": "2026-12-08",
-  "pp": 46500
+  "pp": 46500,
+  "mst": 1
  },
  {
   "n": "Mazda 6 SkyPassion",
@@ -6555,7 +6558,8 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNmMW5mb2hlbXhzbC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.gQInNz9PhAWuwT0na7GyABYhr-IVGaTecicw4Sunw0Q/image"
   ],
   "status": "active",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "mst": 1
  },
  {
   "n": "Hyundai Elantra Comfort",
