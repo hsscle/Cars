@@ -9804,5 +9804,61 @@
   ],
   "status": "active",
   "added": "2026-12-14"
+ },
+ {
+  "n": "Ford Mondeo Vignale 2.0 TDCi 180 4x4",
+  "url": "https://www.otomoto.pl/osobowe/oferta/ford-mondeo-ID6Ii2Q8.html",
+  "eng": "2.0 TDCi дизель 180 к.с.",
+  "fuel": "Дизель",
+  "gb": "PowerShift 6 (мокре зчеплення)",
+  "year": 2016,
+  "km": 175959,
+  "price": 47900,
+  "city": "Dąbrowa Górnicza",
+  "dist": 25,
+  "score": 8.2,
+  "seller": "Приватна особа (Grzegorz)",
+  "origin": "Німеччина",
+  "color": "коричнева (Cappuccino)",
+  "cat": "car",
+  "sv": 2,
+  "fc": 6.5,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "hw",
+   "awd",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "Mondeo Mk5 Vignale седан 2016, з Німеччини, задокументований пробіг, TÜV до 03.2028. Замінено ремінь ГРМ, радіатор кондиціонера, задні електроамортизатори, задні диски й супорти. Гаражна (підземний гараж). Повний фарш: панорама, 360°, адаптивний круїз, вентиляція, LED, 19\".",
+  "ask": "VIN → historiapojazdu (якщо PL номер); рахунки за ремонти; заміна оливи в PowerShift.",
+  "pros": [
+   "<b>Vignale — повний фарш</b>: панорама, камера 360°, адаптивний круїз, вентиляція, LED",
+   "<b>Повний привід, 180 к.с.</b> — міцний дизель, ~6.5 л",
+   "<b>Свіжі ремонти</b>: ремінь ГРМ, амортизатори, гальма; гаражна",
+   "<b>Приватник поруч</b> — Dąbrowa Górnicza"
+  ],
+  "cons": [
+   "<b>PowerShift — робот</b>, хоч і мокрий",
+   "<b>176 тис.</b>, 2016",
+   "<b>Дорожче обслуговування</b> (Vignale, 4x4, електроамортизатори)"
+  ],
+  "sum": "Найбагатший Mondeo в таблиці, 4x4 і приватник поруч, але робот PowerShift.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InhwZXVjMjk2N3M3cy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.U-meI8zXiX5rXsZMdCymU8pmJXhhVvaBkQ4lJHf7xs8/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InhwZXVjMjk2N3M3cy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.U-meI8zXiX5rXsZMdCymU8pmJXhhVvaBkQ4lJHf7xs8/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImY1bnE2Zm5mdXQzMzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.H4iIK_30wY8-UkedxNGOQv3tL9-bUNMMjVbVf7MlYtI/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijh1aTBwcTg1Y3g0ZTEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.44aLKxXtuRdX9_BxRsROPyyKRTDf5CwIUTGD_gbUnew/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijl1bGN1a2MxMjQwaS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8lHT3MR81PBhbRpx4yw7BrA1BYIFIUbHC31QJR9Lm_c/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhhcHY5OHp6NHBkajItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.JhY28QWD05oJESzlpvUehu9sDvNV_skPqqtS9sO8ABI/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imk0NHRjN3NuMGFjZTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ZJJtyn25kiyeY57JevhLlTtHhDhZqW6cUsESHgq2mtw/image"
+  ],
+  "status": "active",
+  "added": "2026-12-14"
  }
 ]
