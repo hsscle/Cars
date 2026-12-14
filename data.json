@@ -3154,7 +3154,14 @@
    "acc",
    "pdc"
   ],
-  "mst": 1
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив VIN, номер, дату 1-ї реєстрації"
+   ]
+  ]
  },
  {
   "n": "Mazda CX-5 Skypassion AWD",
@@ -3931,7 +3938,14 @@
    "acc",
    "pdc"
   ],
-  "mst": 1
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив VIN, номер, дату 1-ї реєстрації"
+   ]
+  ]
  },
  {
   "status": "active",
@@ -3985,7 +3999,14 @@
    "acc",
    "pdc"
   ],
-  "mst": 1
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив VIN, номер, дату 1-ї реєстрації"
+   ]
+  ]
  },
  {
   "status": "active",
@@ -4761,6 +4782,13 @@
    "cam",
    "hs",
    "pdc"
+  ],
+  "log": [
+   [
+    "14.12",
+    "c",
+    "historiapojazdu: Німеччина, ввезена 09.2026, кузов не ремонтували, пробіг чесний 146 591; «uszkodzony» (попри «без ДТП»)"
+   ]
   ]
  },
  {
@@ -4814,6 +4842,13 @@
    "awd",
    "led",
    "pdc"
+  ],
+  "log": [
+   [
+    "14.12",
+    "c",
+    "historiapojazdu: Німеччина, ввезена 07.2026 (Jarek — перекуп), кузов не ремонтували, пробіг чесний 178 063; «uszkodzony»"
+   ]
   ]
  },
  {
@@ -6085,7 +6120,29 @@
    "acc",
    "pdc"
   ],
-  "mst": 1
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив номер і дату 1-ї реєстрації"
+   ],
+   [
+    "14.12",
+    "i",
+    "Tomasz: авто не зареєстроване в PL (німецькі документи)"
+   ],
+   [
+    "14.12",
+    "c",
+    "VIN JMZKEN92800400656 — справжній, 2.2D 175 AWD"
+   ],
+   [
+    "14.12",
+    "o",
+    "Попросив фото німецьких документів і сервісної книжки; чи було пошкоджене"
+   ]
+  ]
  },
  {
   "n": "Hyundai Tucson Style 4WD",
@@ -6452,7 +6509,19 @@
   "status": "active",
   "added": "2026-12-08",
   "pp": 46500,
-  "mst": 1
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "c",
+    "historiapojazdu: Італія 2016 (не PL салон), 2020 ремонт силових елементів, CARFAX «uszkodzony», пробіг чесний 153 771"
+   ],
+   [
+    "14.12",
+    "i",
+    "Paweł: «Proszę o kontakt telefoniczny»"
+   ]
+  ]
  },
  {
   "n": "Mazda 6 SkyPassion",
@@ -6563,7 +6632,19 @@
   ],
   "status": "active",
   "added": "2026-12-08",
-  "mst": 1
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "c",
+    "historiapojazdu: Німеччина, у PL з 08.2025, кузов не ремонтували, пробіг чесний 138 864; CARFAX/autoDNA «uszkodzony»"
+   ],
+   [
+    "14.12",
+    "o",
+    "Що було пошкоджено («uszkodzony»)?"
+   ]
+  ]
  },
  {
   "n": "Hyundai Elantra Comfort",
@@ -7515,7 +7596,19 @@
   ],
   "status": "active",
   "added": "2026-12-09",
-  "mst": 1
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив VIN, номер, дату 1-ї реєстрації"
+   ],
+   [
+    "14.12",
+    "i",
+    "«Dzień dobry, zaraz podeślę» (зараз надішле) — чат «xyz», схоже, це вона"
+   ]
+  ]
  },
  {
   "n": "Mazda 6 SkyPassion (Канада)",
@@ -8484,6 +8577,13 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImVra3ZnYmF5ejVzNi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.7TW6PoWVIs0jbB30o5mflfjxpB1yCqjZ2fnqVXGZHq4/image"
   ],
   "status": "active",
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "log": [
+   [
+    "13.12",
+    "c",
+    "Фото: 2016 (не 2018), ремонт ззаду справа ~1 129 €, горить Check Engine"
+   ]
+  ]
  }
 ]
