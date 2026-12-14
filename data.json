@@ -2870,6 +2870,14 @@
   "eq": [
    "scr",
    "cam"
+  ],
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив VIN, номер, дату 1-ї реєстрації"
+   ]
   ]
  },
  {
@@ -4788,6 +4796,11 @@
     "14.12",
     "c",
     "historiapojazdu: Німеччина, ввезена 09.2026, кузов не ремонтували, пробіг чесний 146 591; «uszkodzony» (попри «без ДТП»)"
+   ],
+   [
+    "14.12",
+    "o",
+    "ЩЕ НЕ НАДІСЛАНО (помилка OTOMOTO): спитати, що за «uszkodzony»"
    ]
   ]
  },
@@ -8527,7 +8540,15 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBoaHhmNzU3M3M4ZS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HnF2E_2AMdcLCkZW_hPWv6POLswtTG7z-4xmwGIpHic/image"
   ],
   "status": "active",
-  "added": "2026-12-13"
+  "added": "2026-12-13",
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив VIN, номер, дату 1-ї реєстрації"
+   ]
+  ]
  },
  {
   "n": "Mazda CX-5 2.2D 175 AWD Sports-Line",
