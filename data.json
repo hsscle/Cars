@@ -6419,8 +6419,8 @@
    "acc",
    "pdc"
   ],
-  "note": "Польський салон, 2-й власник, їздив 5 років. Топ SkyPassion: head-up, камера 360, шкіра, підігрів спереду й ззаду, LED, ACC. За рік: ланцюг/ГРМ, гальмівні диски, піддон, акумулятор. Є фаркоп.",
-  "ask": "Що саме міняли в ГРМ і чек; рівень оливи (не вище max); чи багато тягав причіп (фаркоп); VIN → historiapojazdu.gov.pl.",
+  "note": "Польський салон, 2-й власник, їздив 5 років. Топ SkyPassion: head-up, камера 360, шкіра, підігрів спереду й ззаду, LED, ACC. За рік: ланцюг/ГРМ, гальмівні диски, піддон, акумулятор. Є фаркоп. 14.12: продавець Paweł володіє 5 років (2-й власник у PL), продає, бо купив новішу CX-5. Міняв «rozrząd» (у 2.2D це ЛАНЦЮГ — типова заміна через розтяг), диски, акумулятор; фаркоп знімний.",
+  "ask": "VIN + номер + дата 1-ї реєстрації → historiapojazdu.gov.pl; рахунок за заміну ланцюга ГРМ (де, коли, при якому пробігу); сервісна історія; огляд в ASO Mazda.",
   "pros": [
    "<b>Польський салон, 2-й власник</b> — історію легко перевірити, не імпорт",
    "<b>2017, останній рік першого покоління</b>, 175 к.с. + повний привід",
@@ -8362,7 +8362,7 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1vaXR3eTRreXN1dTEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.Gomrh6Yrs4yvyIihu_2SSg7jlZUClVNMhqxl0eLHAMQ/image",
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImltNG1ieXZxZXdrZjEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.csgnXYHU3558QKpwuxlT7XZmghsR3TBBmu9d-T3mPEQ/image"
   ],
-  "status": "active",
+  "status": "sold",
   "added": "2026-12-12",
   "pp": 58800
  },
