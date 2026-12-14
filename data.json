@@ -9594,5 +9594,57 @@
   ],
   "status": "active",
   "added": "2026-12-14"
+ },
+ {
+  "n": "Nissan Qashqai 1.2 DIG-T Xtronic",
+  "url": "https://www.otomoto.pl/osobowe/oferta/nissan-qashqai-ID6Im7h6.html",
+  "eng": "1.2 DIG-T турбобензин 115 к.с.",
+  "fuel": "Бензин",
+  "gb": "Варіатор CVT Xtronic",
+  "year": 2018,
+  "km": 169000,
+  "price": 46900,
+  "city": "Olkusz",
+  "dist": 45,
+  "score": 5.8,
+  "seller": "Перекуп AUTOIMPORT OLKUSZ (як «приватна особа»)",
+  "origin": "Швеція",
+  "color": "біла",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 7.5,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "aa",
+   "hs",
+   "led",
+   "pdc"
+  ],
+  "note": "Qashqai II 2018 Tekna-подібна комплектація: панорама, камера 360°, Bose, LED, 19\", підігрів лобового. Зі Швеції, «1 власник», «ASO», «безаварійна», «міняли ремінь ГРМ» (у 1.2 DIG-T ланцюг — дивно). Продає фірма-імпортер під виглядом приватника.",
+  "ask": "Не варто.",
+  "pros": [
+   "<b>Фарш</b> — панорама, камера 360°, Bose, LED",
+   "<b>2018 рік</b>, біла"
+  ],
+  "cons": [
+   "<b>Варіатор Nissan CVT</b> — найслабше місце, дорогий ремонт",
+   "<b>Мотор 1.2 DIG-T</b> — малий турбо, буває жор оливи й проблеми з ланцюгом",
+   "<b>Перекуп під виглядом приватника</b>; «заміна ременя ГРМ» в моторі з ланцюгом — опис не надто чесний",
+   "<b>Передній привід</b>, 115 к.с. для такого кузова мало"
+  ],
+  "sum": "Багата й свіжа на вигляд, але Nissan CVT + 1.2 турбо + перекуп — не брати.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBub3ZwcHRleDZtbDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.5igQlCuYrw4RIENZOrz1-dXQ3kxfFswWK4N1H9mWOZA/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBub3ZwcHRleDZtbDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.5igQlCuYrw4RIENZOrz1-dXQ3kxfFswWK4N1H9mWOZA/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InhkbGI0Z3l6bXR0OTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.RZpJkIRXTxT3Rk2B064lR5b8k5fwNCASlnITeR4EHL8/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImE1eGMwcmxubXkyeTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.W1lL5X8Eb5Ui1zgCdBtnpP5V9Wh_b56j-kNs32rEJAA/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFkMTFzaHlkbDg2ZjMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.1CAd0HizBpj0-QnrvC5TJQK9HQOvqHZqJa8djSCIINU/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndqZTlhcThucGQxbzEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.YVuvZ3DzE3fSYpUB3l-_5g5oBUzLhW_ZBH6FTPszU0Q/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imw5b3EwODhld253dTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.knKlhkSTgoE0uWFuLWqBNiO8ALKrJQFwudm2x-uZMUA/image"
+  ],
+  "status": "active",
+  "added": "2026-12-14"
  }
 ]
