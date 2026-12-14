@@ -7689,6 +7689,11 @@
     "14.12",
     "o",
     "«Dziękuję, przemyślę i dam znać» — огляд ще не домовлено"
+   ],
+   [
+    "14.12",
+    "i",
+    "«Zapraszam»"
    ]
   ]
  },
@@ -8503,7 +8508,15 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlkamIxanZ0djVmcC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.FVeu3mZ2DYDjPgNUja-qtkRefF_7frNvp6HHeZ81KtI/image"
   ],
   "status": "active",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив VIN, номер, дату 1-ї реєстрації"
+   ]
+  ]
  },
  {
   "n": "Mazda CX-5 SkyPassion AWD",
@@ -8793,7 +8806,15 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ims0c3QzOWpnODYxcy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.kHSQrMG1JH5FJZd1v8U8D79ospJG20NAL37ykJdLEwc/image"
   ],
   "status": "active",
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "mst": 1,
+  "log": [
+   [
+    "14.12",
+    "o",
+    "Попросив VIN, номер, дату 1-ї реєстрації"
+   ]
+  ]
  },
  {
   "n": "Kia Optima 1.7 CRDi (топ)",
