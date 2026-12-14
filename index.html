@@ -1848,7 +1848,7 @@ async function init(){themeApply();$('thBtn').onclick=()=>{THEME=THEMES[(THEMES.
  addEventListener('scroll',()=>$('hdr').classList.toggle('sc2',scrollY>8),{passive:true});
  try{R=await (await fetch('data.json',{cache:'no-store'})).json();}catch(e){$('app').innerHTML='<div class="empty"><b>Не вдалося завантажити дані</b>Онови сторінку. Якщо не допоможе — дані тимчасово недоступні.</div>';return;}
   // позначки, які ставить Claude у data.json (поле mst = статус 1–5): застосувати один раз на браузер
-  {const SEEN=LS.get('carsMstSeen',{})||{};let ch=false;for(const r of R){if(r.mst&&SEEN[r.url]!==r.mst){SEEN[r.url]=r.mst;ch=true;if(!(MY[r.url]&&MY[r.url].st))setMy(r.url,'st',r.mst);}}if(ch)LS.set('carsMstSeen',SEEN);}
+  {const SEEN=LS.get('carsMstSeen',{})||{};let ch=false;for(const r of R){if(r.mst&&SEEN[r.url]!==r.mst){const pv=SEEN[r.url],cu=MY[r.url]&&MY[r.url].st;SEEN[r.url]=r.mst;ch=true;if(!cu||cu===pv||r.mst===5)setMy(r.url,'st',r.mst);}}if(ch)LS.set('carsMstSeen',SEEN);}
  await xMerge().catch(()=>{});prep();counts();cloudInit();
  document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{closeCar();go(b.dataset.v);});
  
