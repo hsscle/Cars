@@ -8885,7 +8885,7 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFsYWt3dTdxaGQwMTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.Jw4uojXQb9QpJR0NsliT_QzuthkEcfAS2Bb1x3jxaHQ/image",
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ims0c3QzOWpnODYxcy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.kHSQrMG1JH5FJZd1v8U8D79ospJG20NAL37ykJdLEwc/image"
   ],
-  "status": "active",
+  "status": "sold",
   "added": "2026-12-14",
   "mst": 1,
   "log": [
@@ -8893,11 +8893,16 @@
     "14.12",
     "o",
     "Попросив VIN, номер, дату 1-ї реєстрації"
+   ],
+   [
+    "14.12",
+    "i",
+    "Maciej: «Auto sprzedane»"
    ]
   ],
   "key": [
-   "w",
-   "Чекаю VIN, номер і дату"
+   "b",
+   "Продано (Maciej, 14.12)"
   ]
  },
  {
