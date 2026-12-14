@@ -9377,6 +9377,14 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ1djN4dTFpN2FmMDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.qYhn_4-J5TXaxzo0Ur4qCr1xrO9uqlm12L0N2QS5WRk/image"
   ],
   "status": "active",
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "mst": 5,
+  "log": [
+   [
+    "14.12",
+    "c",
+    "Не цікава: задорога (49 999)"
+   ]
+  ]
  }
 ]
