@@ -3153,7 +3153,8 @@
    "led",
    "acc",
    "pdc"
-  ]
+  ],
+  "mst": 1
  },
  {
   "n": "Mazda CX-5 Skypassion AWD",
@@ -3983,7 +3984,8 @@
    "led",
    "acc",
    "pdc"
-  ]
+  ],
+  "mst": 1
  },
  {
   "status": "active",
@@ -7512,7 +7514,8 @@
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inp2eDV4d3pvd21odTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.kH7M4YYONXQtBTJP4-eOXQ80VFHvEIu_VUE5ofD34jw/image"
   ],
   "status": "active",
-  "added": "2026-12-09"
+  "added": "2026-12-09",
+  "mst": 1
  },
  {
   "n": "Mazda 6 SkyPassion (Канада)",
