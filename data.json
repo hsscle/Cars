@@ -9253,5 +9253,58 @@
   ],
   "status": "active",
   "added": "2026-12-14"
+ },
+ {
+  "n": "Mazda CX-5 2.5 SkyActiv-G AWD",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6I2uQ8.html",
+  "eng": "2.5 бензин 192 к.с.",
+  "fuel": "Бензин",
+  "gb": "Автомат 6AT (класичний)",
+  "year": 2015,
+  "km": 218000,
+  "price": 49999,
+  "city": "Jaworze",
+  "dist": 55,
+  "score": 8.4,
+  "seller": "Приватна особа (Łukasz)",
+  "origin": "США",
+  "color": "синя металік",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 8.8,
+  "eq": [
+   "scr",
+   "cam",
+   "aa",
+   "acc",
+   "led",
+   "pdc",
+   "awd"
+  ],
+  "note": "CX-5 2015 2.5 AWD зі США, власник у Польщі 7 років (перший і єдиний у PL). Bose, люк, keyless, сліпі зони, підігрів лобового, фаркоп, 2-й комплект коліс. Тканинний салон. Олива й фільтри свіжі. Техогляд і OC до 17.11.2027. Є звіт carVertical. Торг.",
+  "ask": "VIN → bidfax (США); номер і дата 1-ї реєстрації → historiapojazdu; чи бита була в США; рестайл чи дорестайл (екран, ручник).",
+  "pros": [
+   "<b>2.5 атмосферний бензин + класичний автомат + 4x4</b> — найпростіша й найнадійніша CX-5",
+   "<b>Один власник 7 років у Польщі</b> — не перекуп, машину знає",
+   "<b>Багата комплектація</b> — Bose, люк, сліпі зони, keyless, камера",
+   "<b>2 комплекти коліс, техогляд до 2027</b>"
+  ],
+  "cons": [
+   "<b>Пробіг 218 тис.</b>",
+   "<b>США</b> — треба перевірити bidfax, чи не була битою на аукціоні",
+   "<b>Розхід ~9 л бензину</b> — більше, ніж у дизеля"
+  ],
+  "sum": "Чесна CX-5 від приватника з 7-річним володінням, але синя, зі США і на межі бюджету.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijk2ZzVtZDlsam8yMDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.z6Yf8XX10TuF5t4vRShlNWlETLgncgO6v7R191Mj2FM/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijk2ZzVtZDlsam8yMDItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.z6Yf8XX10TuF5t4vRShlNWlETLgncgO6v7R191Mj2FM/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1zbDBpNDVxaTh2YzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.8z2N0k_vOCms3oy0QicnFCK8xN7ARRLidoijIOAoP4w/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imtocnc4MjQ1ZXA2cTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ewBrCMqFYNwgPt3H3RaFKC5E8IQ31T0KkhAZmZbKab4/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJtZzhzZTE0OGdlOS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hZ-WMvEbdlbRDh7fb6gvynKluoQXVsdGmPPasb_eCRw/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJrdXM0d2VoeDI4bTMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.F_ODY9P277rAW_5PB9L0hPKEEt6ArHIkhcl1a_fTDCM/image",
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ1djN4dTFpN2FmMDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.qYhn_4-J5TXaxzo0Ur4qCr1xrO9uqlm12L0N2QS5WRk/image"
+  ],
+  "status": "active",
+  "added": "2026-12-14"
  }
 ]
