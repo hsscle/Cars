@@ -280,11 +280,11 @@ textarea.note:focus{border-color:var(--gold)}
 /* ---------- board ---------- */
 .bv{padding:28px 44px 120px}
 .cols{display:grid;grid-template-columns:repeat(5,minmax(220px,1fr));gap:16px;margin-top:20px;overflow-x:auto;padding-bottom:10px}
-.col{background:rgba(var(--hl),.02);border:1px solid var(--line);border-radius:var(--r3);padding:12px;min-height:420px;transition:background .25s,border-color .25s}
+.col{min-width:0;background:rgba(var(--hl),.02);border:1px solid var(--line);border-radius:var(--r3);padding:12px;min-height:420px;transition:background .25s,border-color .25s}
 .col.over{background:rgba(240,200,121,.06);border-color:rgba(240,200,121,.5)}
-.col h3{display:flex;align-items:center;gap:9px;font:700 15px var(--text);margin:2px 4px 12px}
+.col h3{display:flex;align-items:center;gap:8px;font:700 15px var(--text);margin:2px 4px 12px;min-width:0;line-height:1.25}.col h3 i{flex:none}
 .col h3 i{width:10px;height:10px;border-radius:50%}
-.col h3 em{margin-left:auto;font-style:normal;color:var(--mut)}
+.col h3 em{margin-left:auto;padding-left:6px;flex:none;font-style:normal;color:var(--mut)}
 .bc{position:relative;background:linear-gradient(160deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-radius:var(--r2);padding:9px;margin-bottom:10px;cursor:grab;touch-action:none;transition:transform .25s,box-shadow .25s,border-color .25s,opacity .25s;user-select:none}
 .bc:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.5);border-color:rgba(240,200,121,.35)}
 .bc.ghost{opacity:.25}
@@ -293,6 +293,7 @@ textarea.note:focus{border-color:var(--gold)}
 .bc .n{font-weight:800;font-size:14px;line-height:1.25}
 .bc .m{color:var(--mut);font-size:12px}
 .bc .s{font:19px var(--disp)}
+.lgs{margin-top:8px;display:flex;flex-direction:column;gap:4px}.lg{display:grid;grid-template-columns:18px auto 1fr;gap:6px;align-items:start;font-size:12px;line-height:1.35;padding:4px 7px;border-radius:7px;background:rgba(var(--hl),.04)}.lg .ld{color:var(--mut);white-space:nowrap}.lg .lt{min-width:0;overflow-wrap:anywhere}.lg-o{background:rgba(143,179,255,.09)}.lg-i{background:rgba(95,208,138,.09)}.lg-c{background:rgba(240,200,121,.09)}.lgs.big .lg{font-size:13.5px;padding:6px 9px}
 .bc .nt{margin-top:7px;font-size:12px;color:#e9d8b4;background:rgba(240,200,121,.08);border-radius:8px;padding:5px 8px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .dragc{position:fixed;z-index:150;pointer-events:none;width:240px;transform:rotate(-4deg) scale(1.04);box-shadow:0 30px 60px rgba(0,0,0,.7);border-color:var(--gold)!important}
 .cdrop{border:1.5px dashed var(--line2);border-radius:var(--r2);padding:16px 10px;text-align:center;color:var(--dim);font-size:13px}
@@ -726,7 +727,7 @@ body.inson{overflow:hidden}
 .mtrack{position:relative;background:linear-gradient(var(--rail),var(--rail)) 0 22px/100% 4px no-repeat}.mslot .hk{display:block;margin:0 auto -4px;width:84px;height:38px}.mslot .msw{transform-origin:50% 0;animation:swing 3.6s ease-in-out infinite}.mtrack{padding-top:20px}
 .mslot{transition:none!important;opacity:1;transform-style:preserve-3d;will-change:transform}.mslot.front{transform:none}.mtrack{cursor:grab;user-select:none}.mtrack img{pointer-events:none;-webkit-user-drag:none}
 .fbtn{overflow:visible!important}
-@media (min-width:980px){.col{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;align-content:start}.col h3,.col .cdrop{grid-column:1/-1}.col .bc{margin:0}}
+@media (min-width:980px){.col{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:10px;align-content:start}.col h3,.col .cdrop{grid-column:1/-1}.col .bc{margin:0}}
 .mslot{flex-basis:66vw!important}.mtrack{padding-left:17vw!important;padding-right:17vw!important;gap:6px!important}
 
 #tbody{position:relative}.tbl tbody tr.isfav td{background:rgba(240,200,121,.045)}.tbl tbody tr.isfav td:first-child{box-shadow:inset 3px 0 0 var(--gold)}.mc.isfav{border-color:color-mix(in srgb,var(--gold) 55%,transparent);box-shadow:inset 3px 0 0 var(--gold)}.fbeam{position:absolute;pointer-events:none;border-radius:14px;z-index:2}.mc{position:relative}
@@ -777,6 +778,7 @@ let MY=LS.get('carsMy',{})||{};
 if(!LS.get('carsNoSw',false)){for(const u in MY){if(MY[u]&&+MY[u].st===5){delete MY[u].st;if(!Object.keys(MY[u]).length)delete MY[u];}}LS.set('carsMy',MY);LS.set('carsNoSw',true);}let CMP=LS.get('carsCmp',[])||[];
 const my=u=>MY[u]||{};
 function setMy(u,k,v){const m=Object.assign({},MY[u]);if(v===''||v===false||v==null||(Array.isArray(v)&&!v.length))delete m[k];else m[k]=v;if(Object.keys(m).length)MY[u]=m;else delete MY[u];LS.set('carsMy',MY);}
+const LGI={o:['✉️','Я написав'],i:['💬','Відповідь'],c:['🔎','Перевірив']};function logHtml(r,short){const L=r.log||[];if(!L.length)return '';const it=L.map(([d,k,t])=>`<div class="lg lg-${k}"><span class="li" title="${(LGI[k]||['•',''])[1]}">${(LGI[k]||['•'])[0]}</span><span class="ld">${esc(d)}</span><span class="lt">${esc(t)}</span></div>`).join('');return short?`<div class="lgs">${it}</div>`:`<div class="sect"><h4>Переписка і перевірки</h4><div class="lgs big">${it}</div></div>`;}
 const STL=['','Написав','Дзвонив','Огляд записано','Дивився','Не підійшла'];
 const STI=['','✉️','📞','📅','👀','✖️'];
 const STAMP={1:['✉️ Написав','var(--blue)'],2:['📞 Дзвонив','var(--blue)'],3:['📅 Огляд записано','var(--gold)'],4:['👀 Дивився','var(--good)'],5:['✖️ Не підійшла','var(--bad)']};
@@ -1118,7 +1120,7 @@ function openCar(id,push=true){const r=BY[id];if(!r)return;DR=r;const m=my(r.url
  ${r.sum?`<div class="sect"><h4>Підсумок</h4><div class="sumbox">${r.sum}</div></div>`:''}
  ${r.pros&&r.pros.length?`<div class="sect pros"><h4 style="color:var(--good)">Плюси</h4><ul>${r.pros.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
  ${r.cons&&r.cons.length?`<div class="sect cons"><h4 style="color:var(--bad)">Мінуси</h4><ul>${r.cons.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
- ${r.ask?`<div class="sect"><h4>Що уточнити</h4><div style="line-height:1.55">${r.ask}</div></div>`:''}
+ ${logHtml(r,0)}${r.ask?`<div class="sect"><h4>Що уточнити</h4><div style="line-height:1.55">${r.ask}</div></div>`:''}
  ${r.eq?`<div class="sect"><h4>Комплектація <span class="c">за оголошенням</span></h4><div class="eqc">${Object.keys(EQ).map(k=>`<span class="${r.eq.includes(k)?'':'no'}">${EQ[k][0]} ${EQ[k][1]}</span>`).join('')}</div></div>`:''}
  <div class="sect"><h4>Де</h4>${foldHTML(r)}</div>
  <div class="sect"><h4>Чекліст огляду <span class="c" id="ckN">${ck.length} з ${L.length}</span></h4><ul class="ck" id="dCk">${L.map((t,i)=>`<li class="${ck.includes(i)?'on':''}" data-i="${i}"><span class="bx"></span><span>${t}</span></li>`).join('')}</ul></div>
@@ -1145,11 +1147,11 @@ function refresh(){counts();cmpBar();if(VIEW==='table')tRender();else if(VIEW===
 
 // ================= ДОШКА =================
 const BCOLS=[['fav','★ Обране','#f0c879'],['1','✉️ Написав / дзвонив','#8fb3ff'],['3','📅 Огляд записано','#f0c879'],['4','👀 Дивився','#5fd08a'],['5','✖️ Не підійшла','#ff7a6b']];
-function colOf(r){const m=my(r.url);if(m.st==1||m.st==2)return '1';if(m.st)return String(m.st);if(m.fav||m.note)return 'fav';return null;}
+function colOf(r){if(r.status==='sold')return null;const m=my(r.url);if(m.st==1||m.st==2)return '1';if(m.st)return String(m.st);if(m.fav||m.note)return 'fav';return null;}
 function vBoard(el){el.innerHTML=`<section class="bv"><h2 class="h">Дошка покупки</h2><div class="sub" style="margin-top:6px">Перетягуй машини між колонками. Нові сюди потрапляють через ☆ у таблиці чи в картці машини.</div><div class="cols" id="cols"></div></section>`;bRender();}
 function bRender(){const box=$('cols');if(!box)return;const mine=R.filter(r=>colOf(r));
- box.innerHTML=BCOLS.map(([k,t,c])=>{const L=mine.filter(r=>colOf(r)===k).sort((a,b)=>b.score-a.score);return `<div class="col" data-col="${k}"><h3><i style="background:${c};box-shadow:0 0 12px ${c}"></i>${t}<em>${L.length}</em></h3>${L.map(r=>{const m=my(r.url);return `<div class="bc" data-id="${r.id}">${img(r,'480x0')}<div class="t"><div><div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.price)} zł · ${esc(r.city)}</div></div><span class="s" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div>${m.st==2?'<div class="nt">📞 Дзвонив</div>':''}${m.note?`<div class="nt">${esc(m.note)}</div>`:''}</div>`;}).join('')||`<div class="cdrop">${k==='fav'?'Натисни ☆ біля машини в таблиці':'Перетягни сюди картку'}</div>`}</div>`;}).join('');
- box.style.gridTemplateColumns=innerWidth>=980?BCOLS.map(([k])=>{const n=mine.filter(r=>colOf(r)===k).length;return n?`minmax(220px,${Math.min(3,Math.max(1,Math.ceil(n/4)))}fr)`:'minmax(170px,.7fr)';}).join(' '):'';box.querySelectorAll('.bc').forEach(dragInit);}
+ box.innerHTML=BCOLS.map(([k,t,c])=>{const L=mine.filter(r=>colOf(r)===k).sort((a,b)=>b.score-a.score);return `<div class="col" data-col="${k}"><h3><i style="background:${c};box-shadow:0 0 12px ${c}"></i>${t}<em>${L.length}</em></h3>${L.map(r=>{const m=my(r.url);return `<div class="bc" data-id="${r.id}">${img(r,'480x0')}<div class="t"><div><div class="n">${esc(r.n)}</div><div class="m">${r.year} · ${fmt(r.price)} zł · ${esc(r.city)}</div></div><span class="s" style="color:${col(r.score)}">${r.score.toFixed(1)}</span></div>${m.st==2?'<div class="nt">📞 Дзвонив</div>':''}${m.note?`<div class="nt">${esc(m.note)}</div>`:''}${logHtml(r,1)}</div>`;}).join('')||`<div class="cdrop">${k==='fav'?'Натисни ☆ біля машини в таблиці':'Перетягни сюди картку'}</div>`}</div>`;}).join('');
+ box.style.gridTemplateColumns=innerWidth>=980?BCOLS.map(([k])=>{const n=mine.filter(r=>colOf(r)===k).length;return n?`minmax(220px,${Math.min(3,Math.max(1,Math.ceil(n/4)))}fr)`:'minmax(200px,.7fr)';}).join(' '):'';box.querySelectorAll('.bc').forEach(dragInit);}
 function dragInit(c){let sx,sy,dg=null,moved=false;
  c.addEventListener('pointerdown',e=>{if(e.button)return;sx=e.clientX;sy=e.clientY;moved=false;c.setPointerCapture(e.pointerId);});
  c.addEventListener('pointermove',e=>{if(sx==null)return;const dx=e.clientX-sx,dy=e.clientY-sy;if(!moved&&Math.hypot(dx,dy)<7)return;
