@@ -10018,5 +10018,58 @@
     "По фото видно — справді II покоління (2017+)"
    ]
   ]
+ },
+ {
+  "n": "Kia Optima 1.7 CRDi DCT XL",
+  "url": "https://www.otomoto.pl/osobowe/oferta/kia-optima-ID6IlZjk.html",
+  "eng": "1.7 CRDi дизель 141 к.с.",
+  "fuel": "Дизель",
+  "gb": "Робот DCT (7-ст., сухе зчеплення)",
+  "year": 2016,
+  "km": 140343,
+  "price": 46500,
+  "city": "Łódź",
+  "dist": 200,
+  "score": 8.4,
+  "seller": "Дилер Suzuki Matsuoka (ASO), VAT-marża",
+  "origin": "Польща",
+  "color": "сіра",
+  "cat": "car",
+  "sv": 1,
+  "fc": 6.0,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "hw",
+   "led",
+   "pdc"
+  ],
+  "note": "Польський салон, без ДТП, ASO; 14/14 даних збігаються з держбазою. Найбагатша XL: шкіра, підігрів спереду й ззаду, керма, keyless, камера, 18\".",
+  "ask": "VIN → historiapojazdu; скільки власників; коли міняли зчеплення DCT",
+  "pros": [
+   "<b>Польський салон</b>, без ДТП, ASO",
+   "<b>140 тис. км</b> — невеликий пробіг",
+   "<b>Топ-комплектація XL</b>: шкіра, підігрів усіх сидінь і керма, камера, keyless",
+   "<b>Продає офіційний дилер</b> — Łódź, поруч з Ozorkowem"
+  ],
+  "cons": [
+   "<b>Робот DCT</b> — сухе зчеплення, на трасі зношується мало, але не класичний автомат",
+   "<b>46 500 zł</b> — трохи понад бюджет",
+   "<b>Седан, а не CX-5</b>"
+  ],
+  "sum": "Чесна Optima з PL салону в дилера, але DCT і це не CX-5.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJzN256YjN3MXNqMi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ebJpDfFcIZBGykw9Wvp5GKrLGXf7S5neSlPT4oFww2Y/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJzN256YjN3MXNqMi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ebJpDfFcIZBGykw9Wvp5GKrLGXf7S5neSlPT4oFww2Y/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "key": [
+   "w",
+   "PL салон, дилер, 140 тис. Але DCT і не CX-5"
+  ]
  }
 ]
