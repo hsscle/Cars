@@ -10123,5 +10123,377 @@
    "w",
    "Данія, 191 тис., дилер з гарантією 6 міс. Спершу VIN (чи не таксі)"
   ]
+ },
+ {
+  "n": "Ford Mondeo 2.0 EcoBoost Titanium",
+  "eng": "2.0 EcoBoost бензин турбо 203 к.с.",
+  "fuel": "Бензин",
+  "gb": "Класичний автомат 6-ст.",
+  "year": 2015,
+  "km": 134000,
+  "price": 47900,
+  "city": "Modliborzyce",
+  "dist": 300,
+  "score": 7.6,
+  "seller": "Фірма autohandel-Arti",
+  "origin": "Бельгія",
+  "color": "чорна",
+  "cat": "car",
+  "fc": 9.0,
+  "eq": [
+   "nav",
+   "cam",
+   "hs",
+   "pdc"
+  ],
+  "note": "Бельгія, без ДТП, ASO (за оголошенням). Опис шаблонний. Торг.",
+  "ask": "VIN, історія з Бельгії, чи зареєстрована в PL",
+  "pros": [
+   "<b>Чорна</b>, 134 тис. км",
+   "<b>Класичний автомат</b>, 203 к.с."
+  ],
+  "cons": [
+   "<b>Бензиновий турбо</b> — розхід ~9 л, дорожче за дизель",
+   "<b>47 900</b> — понад бюджет",
+   "<b>Шаблонний опис перекупа</b>"
+  ],
+  "sum": "Бензиновий турбо Mondeo від перекупа, дорогий для бюджету.",
+  "key": [
+   "w",
+   "Бензин-турбо, 47 900, перекуп"
+  ],
+  "url": "https://www.otomoto.pl/osobowe/oferta/ford-mondeo-ID6IhWvc.html",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBuanBlaXVpc214bS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.rcxc8DN52K9zd8sUV-_VOI7oRoB69rRixwC8jp_XFzA/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBuanBlaXVpc214bS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.rcxc8DN52K9zd8sUV-_VOI7oRoB69rRixwC8jp_XFzA/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "sv": 1
+ },
+ {
+  "n": "Ford Mondeo 1.5 EcoBoost",
+  "eng": "1.5 EcoBoost бензин турбо 165 к.с.",
+  "fuel": "Бензин",
+  "gb": "Класичний автомат 6-ст.",
+  "year": 2016,
+  "km": 155000,
+  "price": 31000,
+  "city": "Warszawa",
+  "dist": 300,
+  "score": 7.2,
+  "seller": "Приватний (Andrzej)",
+  "origin": "Польща",
+  "color": "сіра металік",
+  "cat": "car",
+  "fc": 8.0,
+  "eq": [
+   "nav",
+   "pdc"
+  ],
+  "note": "PL, без ДТП, регулярне обслуговування, некурящий. Без деталей ASO.",
+  "ask": "VIN → historiapojazdu; чи не було проблем з охолоджувальною рідиною (1.5 EcoBoost)",
+  "pros": [
+   "<b>Дешево</b> — 31 000",
+   "<b>Польща, приватник</b>, без ДТП"
+  ],
+  "cons": [
+   "<b>1.5 EcoBoost</b> — відомий ризик витоку антифризу в циліндри",
+   "<b>Бензиновий турбо</b> — розхід ~8 л",
+   "<b>Мало деталей</b> про сервіс"
+  ],
+  "sum": "Дешевий, але мотор 1.5 EcoBoost ризикований.",
+  "key": [
+   "w",
+   "Дешево, але 1.5 EcoBoost — ризик антифризу"
+  ],
+  "url": "https://www.otomoto.pl/osobowe/oferta/ford-mondeo-ID6IlRSI.html",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImN1cXN2cWpjbWpjOTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.zSJtXndpXHjNmewHZe-RFeBbCUqq_wa_2D8ON-B-d6E/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImN1cXN2cWpjbWpjOTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.zSJtXndpXHjNmewHZe-RFeBbCUqq_wa_2D8ON-B-d6E/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "sv": 1
+ },
+ {
+  "n": "Kia Optima 1.7 CRDi DCT L",
+  "eng": "1.7 CRDi дизель 141 к.с.",
+  "fuel": "Дизель",
+  "gb": "Робот DCT (7-ст., сухе зчеплення)",
+  "year": 2016,
+  "km": 102966,
+  "price": 43900,
+  "city": "Warszawa",
+  "dist": 300,
+  "score": 8.6,
+  "seller": "Авторизований дилер Dixi-Car Plaza, гарантія 3 міс.",
+  "origin": "Польща",
+  "color": "біла перламутр",
+  "cat": "car",
+  "fc": 6.0,
+  "eq": [
+   "nav",
+   "cam",
+   "hs",
+   "hw",
+   "pdc"
+  ],
+  "note": "PL салон, повна сервісна історія, 2 ключі, книжка. Пробіг підтверджений. Ксенон, підігрів сидінь і керма, keyless, бездротова зарядка, камери.",
+  "ask": "VIN → historiapojazdu; коли міняли зчеплення DCT",
+  "pros": [
+   "<b>103 тис. км</b> — найменший пробіг серед Optima",
+   "<b>PL салон, повна історія</b>, 2 ключі, книжка",
+   "<b>Дилер з гарантією 3 міс.</b>",
+   "<b>43 900</b> — у бюджеті"
+  ],
+  "cons": [
+   "<b>Робот DCT</b> — сухе зчеплення",
+   "<b>Седан, а не CX-5</b>"
+  ],
+  "sum": "Найкраща Optima в таблиці: малий пробіг, PL салон, гарантія. Але DCT.",
+  "key": [
+   "g",
+   "PL салон, 103 тис., дилер з гарантією 3 міс. Але DCT"
+  ],
+  "url": "https://www.otomoto.pl/osobowe/oferta/kia-optima-ID6Im3pL.html",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImluZm9oYXFhb2piODEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.BqvRFcrAjpWPXXxAi-rORuKqJLikhnoF6RS9vmWXOqw/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImluZm9oYXFhb2piODEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.BqvRFcrAjpWPXXxAi-rORuKqJLikhnoF6RS9vmWXOqw/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "sv": 1
+ },
+ {
+  "n": "Ford Fusion 2.0 EcoBoost",
+  "eng": "2.0 EcoBoost бензин турбо 240 к.с.",
+  "fuel": "Бензин",
+  "gb": "Класичний автомат 6-ст.",
+  "year": 2016,
+  "km": 155000,
+  "price": 38500,
+  "city": "Zawadka Brzostecka",
+  "dist": 200,
+  "score": 7.0,
+  "seller": "Mati (OLX)",
+  "origin": "США (Fusion — американська модель)",
+  "color": "чорна",
+  "cat": "car",
+  "fc": 10.0,
+  "eq": [
+   "pdc"
+  ],
+  "note": "Опис порожній: «W bardzo dobrym stanie». Fusion — US-версія, хоч у даних «Polska».",
+  "ask": "VIN → bidfax (США), чи була бита",
+  "pros": [
+   "<b>Чорна</b>, 240 к.с.",
+   "<b>38 500</b>"
+  ],
+  "cons": [
+   "<b>З США</b> — треба bidfax",
+   "<b>Порожнє оголошення</b>",
+   "<b>Бензин-турбо 240</b> — розхід ~10 л"
+  ],
+  "sum": "Американський Fusion без інфи — спершу VIN.",
+  "key": [
+   "w",
+   "США, порожнє оголошення — потрібен VIN/bidfax"
+  ],
+  "url": "https://www.otomoto.pl/osobowe/oferta/ford-fusion-OLX_ID6IhO2k.html",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjU5aGoxcGd6bnN4NjMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.UhG1svV3nolU_Ja155uAKBZoNhoJSsAQ6O5HDncmIX8/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjU5aGoxcGd6bnN4NjMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.UhG1svV3nolU_Ja155uAKBZoNhoJSsAQ6O5HDncmIX8/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "sv": 1
+ },
+ {
+  "n": "Hyundai Tucson 1.6 T-GDI DCT 4WD Premium",
+  "eng": "1.6 T-GDI бензин турбо 177 к.с.",
+  "fuel": "Бензин",
+  "gb": "Робот DCT (7-ст., сухе зчеплення)",
+  "year": 2015,
+  "km": 135885,
+  "price": 47900,
+  "city": "Ujście",
+  "dist": 420,
+  "score": 7.5,
+  "seller": "Дилер Toyota Ukleja, VAT-marża",
+  "origin": "Польща",
+  "color": "сіра металік",
+  "cat": "suv",
+  "fc": 9.5,
+  "eq": [
+   "awd",
+   "pdc"
+  ],
+  "note": "PL салон, обслуговування «на bieżąco». Без ДТП не вказано. Ціна +2000 без кредиту.",
+  "ask": "VIN → historiapojazdu; зчеплення DCT",
+  "pros": [
+   "<b>PL салон</b>, 136 тис.",
+   "<b>Повний привід</b>, Premium"
+  ],
+  "cons": [
+   "<b>1.6 T-GDI + DCT</b> — найслабший тип Tucson",
+   "<b>47 900 (+2000 без кредиту)</b> — понад бюджет",
+   "<b>Далеко</b> — 420 км"
+  ],
+  "sum": "PL салон, але найгірший мотор/коробка Tucson і дорого.",
+  "key": [
+   "b",
+   "T-GDI + DCT, 47 900–49 900, 420 км"
+  ],
+  "url": "https://www.otomoto.pl/osobowe/oferta/hyundai-tucson-ID6Im2Vt.html",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imk3c2tiZnR0anB1NDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.pGLvaww1VAQ4d7WoFz-0J4REyXxhyYWEgTrROUTW9Eo/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imk3c2tiZnR0anB1NDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.pGLvaww1VAQ4d7WoFz-0J4REyXxhyYWEgTrROUTW9Eo/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "sv": 1
+ },
+ {
+  "n": "Ford Mondeo 2.0 TDCi PowerShift Titanium",
+  "eng": "2.0 TDCi дизель 150 к.с.",
+  "fuel": "Дизель",
+  "gb": "PowerShift (мокре зчеплення)",
+  "year": 2017,
+  "km": 138500,
+  "price": 49000,
+  "city": "Międzyrzecz",
+  "dist": 430,
+  "score": 8.5,
+  "seller": "Приватний (Darek)",
+  "origin": "Польща",
+  "color": "сіра магнетик",
+  "cat": "car",
+  "fc": 5.8,
+  "eq": [
+   "nav",
+   "cam",
+   "led",
+   "pdc"
+  ],
+  "note": "PL салон, 1 власник з нуля, ASO, без ДТП. 1-ша реєстрація 01.2018. LED, Park Assist, камера, зимові шини.",
+  "ask": "VIN → historiapojazdu; торг",
+  "pros": [
+   "<b>PL салон, 1 власник з нуля, ASO</b>",
+   "<b>138 тис. км</b>",
+   "<b>Дизель + PowerShift</b> з мокрим зчепленням"
+  ],
+  "cons": [
+   "<b>49 000</b> — понад бюджет",
+   "<b>Далеко</b> — 430 км",
+   "<b>Седан, а не CX-5</b>"
+  ],
+  "sum": "Найкращий Mondeo в пачці за історією, але дорогий і далеко.",
+  "key": [
+   "g",
+   "PL салон, 1 власник, 138 тис. Але 49 000 і 430 км"
+  ],
+  "url": "https://www.otomoto.pl/osobowe/oferta/ford-mondeo-ID6Ij73F.html",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImljdWJmY3k5YmVqZS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ld5--keoyA2W8P6FF1UzAZvC71sGFX5utEvsbL_o9Ec/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImljdWJmY3k5YmVqZS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ld5--keoyA2W8P6FF1UzAZvC71sGFX5utEvsbL_o9Ec/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "sv": 1
+ },
+ {
+  "n": "Ford Mondeo 2.0 TDCi Bi-Turbo PowerShift Vignale/ST-Line",
+  "eng": "2.0 TDCi Bi-Turbo дизель 210 к.с.",
+  "fuel": "Дизель",
+  "gb": "PowerShift 6-ст. (мокре)",
+  "year": 2015,
+  "km": 183989,
+  "price": 41900,
+  "city": "Elbląg",
+  "dist": 520,
+  "score": 8.0,
+  "seller": "Приватний (Kacper)",
+  "origin": "Польща",
+  "color": "чорна металік",
+  "cat": "car",
+  "fc": 6.3,
+  "eq": [
+   "nav",
+   "pdc"
+  ],
+  "note": "VIN WF0EXXWPCEFM55534. Олива кожні 15 тис., олива PowerShift на 60 тис., гальма, рідина, патрубок турбо, клапан тиску оливи, стабілізатори. ASO-записи на email. ОС до 01.2027, техогляд до 04.2027. 2 ключі, 2 комплекти шин. Назва: Vignale чи ST-Line — плутанина.",
+  "ask": "historiapojazdu по VIN; сервісні записи на email",
+  "pros": [
+   "<b>Чорна</b>, 210 к.с.",
+   "<b>Детальна історія ремонтів</b>, VIN в оголошенні",
+   "<b>41 900</b> — у бюджеті"
+  ],
+  "cons": [
+   "<b>Bi-Turbo 210</b> — складніший і дорожчий у ремонті",
+   "<b>184 тис.</b>",
+   "<b>Дуже далеко</b> — Elbląg, 520 км"
+  ],
+  "sum": "Чесний чорний Mondeo з історією, але Bi-Turbo і 520 км.",
+  "key": [
+   "w",
+   "Чорна, чесна історія, VIN є. Але Bi-Turbo і 520 км"
+  ],
+  "url": "https://www.otomoto.pl/osobowe/oferta/ford-mondeo-ID6IlGVN.html",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFqZm5sM2tvczl0My1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.y-NiikxIvVqh2FIAuVa61BlHVUEmwc2yqcv8AeLJEwE/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFqZm5sM2tvczl0My1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.y-NiikxIvVqh2FIAuVa61BlHVUEmwc2yqcv8AeLJEwE/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "sv": 1
+ },
+ {
+  "n": "Ford Mondeo Vignale 2.0 TDCi PowerShift AWD",
+  "eng": "2.0 TDCi дизель 180 к.с.",
+  "fuel": "Дизель",
+  "gb": "PowerShift (мокре)",
+  "year": 2017,
+  "km": 210000,
+  "price": 35000,
+  "city": "Ostróda",
+  "dist": 470,
+  "score": 8.1,
+  "seller": "Приватний (Paweł)",
+  "origin": "Польща",
+  "color": "біла перламутр",
+  "cat": "car",
+  "fc": 6.3,
+  "eq": [
+   "nav",
+   "lth",
+   "awd",
+   "pdc"
+  ],
+  "note": "VIN WF0DXXWPCDHB50006, 1-ша реєстр. 30.08.2017, PL салон. Переважно траса. Свіже велике ТО: олива мотора, коробки, заднього моста + фільтри, з фактурами. Техогляд свіжий. Зимові + літні шини. Дозволяє діагностику. Торг.",
+  "ask": "historiapojazdu по VIN",
+  "pros": [
+   "<b>Vignale 4x4</b>, PL салон",
+   "<b>Свіже велике ТО з фактурами</b>, дозволяє діагностику",
+   "<b>35 000</b>, торг"
+  ],
+  "cons": [
+   "<b>210 тис. км</b>",
+   "<b>Дуже далеко</b> — Ostróda, 470 км",
+   "<b>Седан, а не CX-5</b>"
+  ],
+  "sum": "Дешевий Vignale 4x4 з PL салону і чесним продавцем, але 210 тис. і далеко.",
+  "key": [
+   "w",
+   "Vignale 4x4 PL салон, 35 000, VIN є. Але 210 тис. і 470 км"
+  ],
+  "url": "https://www.otomoto.pl/osobowe/oferta/ford-mondeo-ID6IkQBc.html",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImpwZGoycnhvN2RobjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.fI4OYmqENtjyAVFD_qPzgly8HOzaXlQj6NnAiWnLe8I/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImpwZGoycnhvN2RobjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.fI4OYmqENtjyAVFD_qPzgly8HOzaXlQj6NnAiWnLe8I/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "sv": 1
  }
 ]
