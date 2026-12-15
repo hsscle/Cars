@@ -11181,5 +11181,61 @@
   "imgs": [
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNoZ2ExemVsdmFmbi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.vQaDU4YAwYnCVOuPttyJF3untdPUMASnrNh5g01HmpE/image"
   ]
+ },
+ {
+  "n": "Mazda CX-3 2.0 SkyPassion (США)",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-3-ID6ImvfO.html",
+  "eng": "2.0 SKYACTIV-G бензин 120 к.с.",
+  "fuel": "Бензин",
+  "gb": "Класичний",
+  "year": 2017,
+  "km": 70468,
+  "price": 49800,
+  "city": "Koluszki",
+  "dist": 190,
+  "score": 7.0,
+  "seller": "Приватна особа (Piotr)",
+  "origin": "США",
+  "color": "синя перламутр",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 7.0,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "hs",
+   "pdc"
+  ],
+  "note": "2017, CX-3 2.0 бензин, автомат, передній привід, 70 тис. км, США. historiapojazdu: VIN JM1DKDD76H0170725; у PL з 2022, 2 власники (продавець з 03.2023); 03.06.2022 ДОДАТКОВИЙ техогляд «po uczestniczeniu w wypadku» при ввезенні; CARFAX «uszkodzony»; пробіг рівний 34 467 → 70 368. Олива кожні 5–7 тис., 3 комплекти шин.",
+  "ask": "Що було пошкоджено в США (bidfax/фото аукціону); торг — 49 800 завищено.",
+  "pros": [
+   "<b>Малий пробіг 70 тис.</b>, рівний за звітом",
+   "<b>2.0 атмосферний бензин + класичний автомат</b>",
+   "<b>Олива кожні 5–7 тис.</b>, 3 комплекти шин"
+  ],
+  "cons": [
+   "<b>Після аварії</b>: при ввезенні в 2022 дод. техогляд «po wypadku», CARFAX — «uszkodzony»",
+   "<b>CX-3 — малий кросовер</b>, передній привід, 120 к.с.",
+   "<b>49 800</b> — дорого для битої зі США"
+  ],
+  "sum": "Малопробіжна, але бита зі США CX-3 за ціну доброї CX-5; не брати.",
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [
+   [
+    "15.12",
+    "c",
+    "historiapojazdu: дод. техогляд після аварії 03.06.2022, CARFAX uszkodzony, 2 власники в PL, пробіг рівний 70 368"
+   ]
+  ],
+  "key": [
+   "b",
+   "Бита в США: дод. техогляд «po wypadku» + CARFAX uszkodzony"
+  ],
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJobGdrcTJ5NnhiYzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ftKEmIdm7p78BZMZokFCKfvn65AdS4Wu5Ey8rnWJEkg/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJobGdrcTJ5NnhiYzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ftKEmIdm7p78BZMZokFCKfvn65AdS4Wu5Ey8rnWJEkg/image"
+  ]
  }
 ]
