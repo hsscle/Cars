@@ -9945,5 +9945,61 @@
   ],
   "status": "active",
   "added": "2026-12-14"
+ },
+ {
+  "n": "Mazda CX-5 II Sports-Line AWD",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6IeyZM.html",
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "year": 2017,
+  "km": 217000,
+  "price": 39900,
+  "city": "Gubin",
+  "dist": 450,
+  "score": 8.5,
+  "seller": "Дилер (AUTO-FORUM), VAT-marża",
+  "origin": "Німеччина",
+  "color": "біла перламутр",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "aa",
+   "lth",
+   "hs",
+   "hw",
+   "awd",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "Друге покоління (KF, 2017+) за даними оголошення. Німеччина, 1 власник, ASO, без ДТП, зареєстрована в PL. Шкіра, HUD, панорама, підігрів керма, ACC, електро-багажник. Опис загальний (шаблон дилера).",
+  "ask": "VIN і дата 1-ї реєстрації (чи справді II покоління); historiapojazdu/autoDNA; історія ASO (скріни Mazda)",
+  "pros": [
+   "<b>Друге покоління CX-5 (2017+)</b> — новіший салон, тихіша, краща шумоізоляція",
+   "<b>175 к.с. + повний привід</b>, класичний автомат",
+   "<b>Дуже багата комплектація</b>: шкіра, HUD, панорама, адаптивний круїз, підігрів керма",
+   "<b>39 900 zł</b>, VAT-marża — без PCC"
+  ],
+  "cons": [
+   "<b>217 тис. км</b> — пробіг вище середнього",
+   "<b>Дилер-перекуп</b> із шаблонним описом, без деталей",
+   "<b>Біла</b> — не впливає на оцінку, але ти хотів чорну"
+  ],
+  "sum": "Цікава через друге покоління за 40 тис., але далеко (Gubin) і пробіг великий — спершу VIN.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InN4Ymg2c3N3cHZqbTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.aYeP-4k4JKZrGUimL8fg5sJOjowo5t1B-a-vHHxW_Q4/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InN4Ymg2c3N3cHZqbTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.aYeP-4k4JKZrGUimL8fg5sJOjowo5t1B-a-vHHxW_Q4/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "key": [
+   "w",
+   "II покоління за 39 900, але 217 тис. і 450 км. Спершу VIN і перевірка"
+  ]
  }
 ]
