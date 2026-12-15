@@ -11089,5 +11089,49 @@
    "w",
    "VIN JMZKEN92800459249 — вбити в autoDNA"
   ]
+ },
+ {
+  "n": "Mazda 6 2.5 седан",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-6-OLX_ID6IlcSD.html",
+  "eng": "2.5 SKYACTIV-G бензин 192 к.с.",
+  "fuel": "Бензин",
+  "gb": "Класичний",
+  "year": 2016,
+  "km": 282262,
+  "price": 38000,
+  "city": "Chorzów",
+  "dist": 10,
+  "score": 7.0,
+  "seller": "Приватна особа (OLX)",
+  "origin": "Польща",
+  "color": "біла перламутрова",
+  "cat": "car",
+  "sv": 1,
+  "fc": 8.3,
+  "eq": [
+   "scr",
+   "nav",
+   "pdc"
+  ],
+  "note": "2016, Mazda 6 седан 2.5 192 к.с., автомат, 282 тис. Bose, заводська навігація, асистенти. Продавець чесно пише: є дрібні недоліки, коробка іноді трохи смикає при 1→2; олива й фільтр коробки міняні ~4 міс. тому, адаптацію не робили. Країна — Польща. Chorzów.",
+  "ask": "Адаптація коробки (може пройти); VIN → historiapojazdu; сервіс; торг від 38 000.",
+  "pros": [
+   "<b>2.5 атмосферний бензин + класичний автомат</b> — дуже надійний мотор",
+   "<b>Поруч</b> — Chorzów, можна глянути за вечір",
+   "<b>Чесний продавець</b>: сам пише про недоліки",
+   "<b>Свіжа олива в коробці</b>"
+  ],
+  "cons": [
+   "<b>282 тис. км</b> — дуже великий пробіг",
+   "<b>Коробка смикає 1→2</b> — може бути просто адаптація, а може початок зносу"
+  ],
+  "sum": "Чесна, але дуже пробіжна Mazda 6 з нюансом коробки; не CX-5 і гірша за кандидатів.",
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImVkMnNycmI4M3B4eC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HXTu9xoo58tOBpEdBEqstmMsqKZkdvVwOui4-bBHU7o/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImVkMnNycmI4M3B4eC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HXTu9xoo58tOBpEdBEqstmMsqKZkdvVwOui4-bBHU7o/image"
+  ]
  }
 ]
