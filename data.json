@@ -10071,5 +10071,57 @@
    "w",
    "PL салон, дилер, 140 тис. Але DCT і не CX-5"
   ]
+ },
+ {
+  "n": "Ford Mondeo 2.0 TDCi PowerShift Titanium",
+  "url": "https://www.otomoto.pl/osobowe/oferta/ford-mondeo-ID6Ijzip.html",
+  "eng": "2.0 TDCi дизель 180 к.с.",
+  "fuel": "Дизель",
+  "gb": "PowerShift (мокре зчеплення)",
+  "year": 2017,
+  "km": 191110,
+  "price": 44299,
+  "city": "Kąty Opolskie",
+  "dist": 110,
+  "score": 7.8,
+  "seller": "Дилер auto-kostka.pl, VAT-marża, гарантія 6 міс.",
+  "origin": "Данія",
+  "color": "сіра металік",
+  "cat": "car",
+  "sv": 1,
+  "fc": 6.0,
+  "eq": [
+   "scr",
+   "nav",
+   "aa",
+   "hs",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "Данія (у даних), хоча дилер возить з Німеччини. Без ДТП, ASO, некурящий. LED Dynamic, keyless, CarPlay, фаркоп. Потужність в описі 190, у даних 180 — плутанина. Торг.",
+  "ask": "VIN → historiapojazdu/autoDNA; історія з Данії (таксі/фірмова?); що за гарантія 6 міс.",
+  "pros": [
+   "<b>2.0 TDCi + PowerShift з мокрим зчепленням</b> — надійніший за сухий DCT",
+   "<b>Гарантія 6 міс.</b> від дилера",
+   "<b>Близько</b> — 110 км, Опольщина",
+   "<b>Ціна під торг</b>"
+  ],
+  "cons": [
+   "<b>191 тис. км</b> з Данії — там такі Mondeo часто фірмові/таксі",
+   "<b>Дилер плутається</b> (180 чи 190 к.с., Данія чи Німеччина)",
+   "<b>Седан, а не CX-5</b>"
+  ],
+  "sum": "Нормальний Mondeo від дилера з гарантією, але Данія з великим пробігом і це не CX-5.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndlZmdrZHVjaWhqNTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.D21pS-Ccgzx80XXaSs8_GE3kbS060lzOpaoxWI0gCRI/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndlZmdrZHVjaWhqNTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.D21pS-Ccgzx80XXaSs8_GE3kbS060lzOpaoxWI0gCRI/image"
+  ],
+  "status": "active",
+  "added": "2026-12-15",
+  "key": [
+   "w",
+   "Данія, 191 тис., дилер з гарантією 6 міс. Спершу VIN (чи не таксі)"
+  ]
  }
 ]
