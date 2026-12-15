@@ -10694,5 +10694,400 @@
    "w",
    "Перевірити VIN JMZKEN91800334209 в autoDNA і чи рестайл"
   ]
+ },
+ {
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "n": "Mazda CX-5 SkyPassion AWD (Німеччина)",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-2015r-awd-skypassion-kameraradarszyberboseskorarozrzad2kpl-kol-ID6Icphb.html",
+  "year": 2015,
+  "km": 235000,
+  "price": 35900,
+  "city": "Zielona Góra",
+  "dist": 350,
+  "score": 7.8,
+  "seller": "Приватна особа (Benek)",
+  "origin": "Німеччина",
+  "color": "коричнева металік",
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "awd",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "2015, 2.2D 175 AWD SkyPassion, Німеччина, без аварій, ASO, сервісна книжка, оригінальна фарба. Нещодавно: ланцюг ГРМ і привід, НОВА оливна помпа, розподільний вал, штовхачі клапанів, ущільнення, всі фільтри. Зимові колеса Mazda 17\". 235 тис.",
+  "ask": "Чому міняли помпу, розвал і штовхачі (знос через оливу?) — рахунки; VIN → autoDNA; торг від 35 900.",
+  "pros": [
+   "<b>175 к.с. + класичний автомат + AWD</b>, SkyPassion (шкіра, люк, Bose, камера)",
+   "<b>Свіжий ремонт верху мотора</b>: помпа, розвал, штовхачі, ланцюг — якщо з рахунками, це плюс",
+   "<b>Німеччина, ASO, книжка</b>, оригінальна фарба",
+   "<b>35 900</b> — дешево для 175 AWD"
+  ],
+  "cons": [
+   "<b>235 тис. км</b>",
+   "<b>Міняли розвал, штовхачі й оливну помпу</b> — це наслідок проблем мотора (масляне голодування/знос); треба рахунки, хто і як робив"
+  ],
+  "sum": "Недорога SkyPassion з великим ремонтом мотора — або вже «вилікувана», або з історією проблем; потрібні рахунки.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inc4YnVxYncybW5hODEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.wZ7H63Mbv1rNMVbk5lPlmYrCDcIhVfLoOGYvqIJQTw4/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inc4YnVxYncybW5hODEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.wZ7H63Mbv1rNMVbk5lPlmYrCDcIhVfLoOGYvqIJQTw4/image"
+  ]
+ },
+ {
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "n": "Mazda CX-5 SkyPassion AWD",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-mazda-cx-5-lift16-rok-ful-led-szyberdach-2-2-diesel-super-stan-zamiana-ID6IeNpD.html",
+  "year": 2016,
+  "km": 228000,
+  "price": 39500,
+  "city": "Świnoujście",
+  "dist": 620,
+  "score": 8.0,
+  "seller": "Приватна особа (Dorota)",
+  "origin": "не вказано",
+  "color": "біла перламутрова",
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "awd",
+   "led",
+   "pdc"
+  ],
+  "note": "2016 рестайл, 2.2D 175 AWD SkyPassion, гаражна, власниця. Свіжі: олива мотора й коробки, антифриз, диски й колодки перед і зад, акумулятор. Походження, власники, ДТП не вказані. Обмін. 228 тис.",
+  "ask": "Звідки ввезена, скільки має; VIN → autoDNA; сервіс.",
+  "pros": [
+   "<b>175 к.с. + класичний автомат + AWD</b>, SkyPassion, рестайл 2016",
+   "<b>Свіжа олива в коробці</b>, гальма, акумулятор",
+   "<b>Приватна власниця, гаражна</b>",
+   "<b>39 500</b>"
+  ],
+  "cons": [
+   "<b>228 тис. км</b>",
+   "<b>Історія не вказана</b>: походження, власники, ДТП"
+  ],
+  "sum": "Нормальна біла SkyPassion 2016, але 228 тис. і ~620 км їхати.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVqYzZsd3dhazd0ODEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.7Wunq5pXAUQDXNNzLY3VUx9MNXs2Ycb4MWn-l3XN5j4/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVqYzZsd3dhazd0ODEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.7Wunq5pXAUQDXNNzLY3VUx9MNXs2Ycb4MWn-l3XN5j4/image"
+  ]
+ },
+ {
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "n": "Mazda CX-5 SkyPassion AWD (Швейцарія)",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-szwajcaria-idealny-stan-gwarancja-ID6IkiJP.html",
+  "year": 2016,
+  "km": 211770,
+  "price": 42900,
+  "city": "Orońsko",
+  "dist": 205,
+  "score": 8.5,
+  "seller": "«Приватна особа» Rafał — той самий перекуп з Радома, що й Kowala (гарантія, транзитні номери)",
+  "origin": "Швейцарія",
+  "color": "сіра металік",
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "awd",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "2016 рестайл, 2.2D 175 AWD SkyPassion, Швейцарія, «перший власник», без аварій, ASO, пробіг «перевірений». LED, камера 360, адаптивний круїз, підігрів, Bose. Гарантія 1 рік на механіку, мотор, коробку. Транзитні номери, ще не зареєстрована. Готівка. VIN JMZKEN92800485405 (за номером — кінець 2015/поч. 2016). Адреса в Радомі, як у Kowala.",
+  "ask": "VIN → autoDNA; роздруківка ASO зі Швейцарії; що за гарантія; торг.",
+  "pros": [
+   "<b>175 к.с. + класичний автомат + AWD</b>, топова SkyPassion",
+   "<b>Швейцарія, ASO, перший власник</b>",
+   "<b>Рестайл 2016, 211 тис.</b>",
+   "<b>Рік гарантії</b>, VIN відкритий"
+  ],
+  "cons": [
+   "<b>211 тис. км</b>"
+  ],
+  "sum": "Найкраща з цієї пачки серед рестайлів 1-го покоління: Швейцарія, 2016, 211 тис., 42 900; перекуп той самий, що Kowala.",
+  "key": [
+   "w",
+   "VIN JMZKEN92800485405 — вбити в autoDNA"
+  ],
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpfcTMwZnU0djFvbzItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.JQ2fsbv_15KiKre_LG8mLt9dnxONJxHwp3C1LXKueMY/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpfcTMwZnU0djFvbzItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.JQ2fsbv_15KiKre_LG8mLt9dnxONJxHwp3C1LXKueMY/image"
+  ]
+ },
+ {
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "n": "Mazda CX-5 AWD (KLONOWA)",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-bezwypadekserwis-aso1wlascicielz-niemiec-ID6Iel0Y.html",
+  "year": 2016,
+  "km": 231900,
+  "price": 34800,
+  "city": "Trzemeszno",
+  "dist": 330,
+  "score": 7.3,
+  "seller": "Комiс KLONOWA Auto Handel",
+  "origin": "Німеччина",
+  "color": "срібна перламутр",
+  "eq": [
+   "scr",
+   "nav",
+   "lth",
+   "hs",
+   "awd",
+   "pdc"
+  ],
+  "note": "2016, 2.2D 175 к.с., автомат; у даних «передній привід», в описі AWD. «Перший власник», ASO, без аварій. Турбіну міняли на ~210 тис., ланцюг ГРМ і ролики на ~230 тис., нові шайби форсунок. Комiс KLONOWA (той самий, що Ig5L7/Imm1X), VAT-marża.",
+  "ask": "AWD чи передній; рахунки за турбіну; VIN → autoDNA.",
+  "pros": [
+   "<b>175 к.с. + класичний автомат</b>",
+   "<b>Нова турбіна і ланцюг</b>",
+   "<b>34 800</b>"
+  ],
+  "cons": [
+   "<b>232 тис. км</b> і вже замінена турбіна",
+   "<b>Плутанина з приводом</b> (FWD/AWD)",
+   "<b>Комiс KLONOWA</b> — опис шаблонний, як у їхніх інших CX-5"
+  ],
+  "sum": "Дешева, але пробіг і вже замінена турбіна; комiс KLONOWA.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlyZTNlaTkxemZzNjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.egi4i8N8p-lyxVfwA24avpyyumckcfP9af8JwkZH7rw/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlyZTNlaTkxemZzNjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.egi4i8N8p-lyxVfwA24avpyyumckcfP9af8JwkZH7rw/image"
+  ]
+ },
+ {
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "n": "Mazda CX-5 II (KF) SkyPassion AWD, PL салон",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-mazda-cx-5-2-2d-175km-awd-automat-skypassion-ID6IhBe3.html",
+  "year": 2017,
+  "km": 213000,
+  "price": 49900,
+  "city": "Czaplinek",
+  "dist": 520,
+  "score": 8.6,
+  "seller": "Приватна особа (Jan)",
+  "origin": "Польща (салон)",
+  "color": "біла",
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "hw",
+   "awd",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "ДРУГЕ покоління (KF), 1-ша реєстрація 11.2017, салон Польща, 2-й власник. 2.2D 175 AWD SkyPassion: шкіра, HUD, Bose, камера 360, адаптивний круїз, підігрів передніх і задніх. Пробіг: у таблиці 200 тис., в описі 213 тис. Техогляд до 10.2027. VIN JMZKFGW2A00637959.",
+  "ask": "Який пробіг реально (200 чи 213); сервіс ASO; VIN → historiapojazdu/autoDNA; торг від 49 900.",
+  "pros": [
+   "<b>Друге покоління 2017</b> — найновіша CX-5 у пачці",
+   "<b>Салон Польща, 2-й власник</b>, VIN відкритий",
+   "<b>175 к.с. + автомат + AWD</b>, топ SkyPassion (HUD, 360, шкіра)"
+  ],
+  "cons": [
+   "<b>213 тис. км</b> (у таблиці 200 — розбіжність)",
+   "<b>49 900</b> — понад 45 тис."
+  ],
+  "sum": "Свіжа KF з польського салону, але 213 тис., 49 900 і 520 км.",
+  "key": [
+   "w",
+   "VIN JMZKFGW2A00637959 — historiapojazdu/autoDNA"
+  ],
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1oc3YxYXI2Nnd5MDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.OIpDSsDRsQbttvGtF_Ju6VVk4pOKFrMhBfj6mqyL5N0/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1oc3YxYXI2Nnd5MDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.OIpDSsDRsQbttvGtF_Ju6VVk4pOKFrMhBfj6mqyL5N0/image"
+  ]
+ },
+ {
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "n": "Mazda CX-5 Sports-Line AWD (KLONOWA, Нідерланди)",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-bezwypadek-jak-nowa4x4automat-ID6I6EyA.html",
+  "year": 2017,
+  "km": 211552,
+  "price": 42800,
+  "city": "Trzemeszno",
+  "dist": 330,
+  "score": 7.6,
+  "seller": "Комiс KLONOWA Auto Handel",
+  "origin": "Нідерланди",
+  "color": "біла перламутр",
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "hs",
+   "awd",
+   "led",
+   "pdc"
+  ],
+  "note": "2017 (1-ше покоління), 2.2D 175 AWD Sports-Line, Нідерланди, «перший власник», ASO, без аварій. Новий ланцюг ГРМ, НОВА турбіна (гарантія 1 рік), новий вакуумний насос. Комiс KLONOWA.",
+  "ask": "Чому міняли турбіну; VIN → autoDNA; рахунки.",
+  "pros": [
+   "<b>175 к.с. + класичний автомат + AWD</b>, 2017",
+   "<b>Нова турбіна з гарантією</b>, вакуумний насос, ланцюг",
+   "<b>Нідерланди, ASO</b>"
+  ],
+  "cons": [
+   "<b>211 тис. і вже замінена турбіна</b> — треба знати чому",
+   "<b>Комiс KLONOWA</b> — шаблонний опис"
+  ],
+  "sum": "2017 за 42 800, але турбіну вже міняли; KLONOWA.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndrczQ4MDl4Z2ttNy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.nPJz2NtTnvcgyx2XJGb-xvonpyrqMBkehMna2bqt1mI/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndrczQ4MDl4Z2ttNy1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.nPJz2NtTnvcgyx2XJGb-xvonpyrqMBkehMna2bqt1mI/image"
+  ]
+ },
+ {
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "n": "Mazda CX-5 Sports-Line AWD (Швейцарія)",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-2-2d-175km-awd-led-bose-nav-kamera-acc-lane-ass-rvm-ID6IlOWt.html",
+  "year": 2015,
+  "km": 215998,
+  "price": 45800,
+  "city": "Radom",
+  "dist": 215,
+  "score": 8.2,
+  "seller": "Комiс AutoSTREFA, Radom",
+  "origin": "Швейцарія",
+  "color": "срібна",
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "hs",
+   "awd",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "2015, 2.2D 175 AWD Sports-Line, Швейцарія, ASO, без аварій, огляд і сервіс після ввезення, мито сплачене, транзитні номери. LED, Bose, навігація, камера, ACC. Дата реєстрації не вказана.",
+  "ask": "Рестайл чи ні (дата 1-ї реєстрації); VIN → autoDNA; торг від 45 800.",
+  "pros": [
+   "<b>175 к.с. + класичний автомат + AWD</b>",
+   "<b>Швейцарія, ASO</b>, без аварій",
+   "<b>Багата комплектація</b>: LED, ACC, камера, Bose"
+  ],
+  "cons": [
+   "<b>216 тис. км</b>",
+   "<b>45 800</b> — дорожче за схожі швейцарські (Orońsko 2016 за 42 900)"
+  ],
+  "sum": "Нормальна швейцарська, але Orońsko свіжіша й дешевша.",
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InU1Ym93eG4zOWgyYS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.m-8XKddJixsbogZUEQCJemYGX1c-REk6cKdRmwTmWY4/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InU1Ym93eG4zOWgyYS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.m-8XKddJixsbogZUEQCJemYGX1c-REk6cKdRmwTmWY4/image"
+  ]
+ },
+ {
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "n": "Mazda CX-5 AWD (OLX, чорна)",
+  "url": "https://www.olx.pl/d/oferta/mazda-cx5-2-2-diesel-lift-webasto-gratis-kola-zimowe-aluminiowe-CID5-ID1cPzaV.html",
+  "year": 2015,
+  "km": 226000,
+  "price": 45900,
+  "city": "Kotlin",
+  "dist": 270,
+  "score": 8.5,
+  "seller": "Приватна особа (Błażej, OLX)",
+  "origin": "Польща",
+  "color": "чорна",
+  "eq": [
+   "scr",
+   "cam",
+   "lth",
+   "hs",
+   "awd",
+   "pdc"
+  ],
+  "note": "Рестайл, 1-ша реєстрація 26.11.2015, 2.2D 175 AWD, автомат. Повна комплектація: шкіра, Bose, люк, 19\", фаркоп, Webasto з пультом, рейлінги, камера; 2-й комплект зимових 17\" дисків. «Nieuszkodzony», країна Польща. Власники й сервіс не вказані, решта — телефоном. VIN JMZKEN92800459249.",
+  "ask": "VIN → autoDNA/historiapojazdu; сервіс, скільки власників; торг від 45 900.",
+  "pros": [
+   "<b>Чорна, рестайл, 175 к.с. + автомат + AWD</b>",
+   "<b>Webasto з пультом</b>, шкіра, люк, Bose, 2 комплекти коліс",
+   "<b>Приватна особа, VIN відкритий</b>",
+   "<b>Країна — Польща</b>, «nieuszkodzony»"
+  ],
+  "cons": [
+   "<b>226 тис. км</b>",
+   "<b>Порожнє оголошення</b>: сервіс і власники не вказані"
+  ],
+  "sum": "Чорна рестайл з Webasto від приватника — схожа на Ozorków, але пробіг на 56 тис. більший.",
+  "key": [
+   "w",
+   "VIN JMZKEN92800459249 — вбити в autoDNA"
+  ]
  }
 ]
