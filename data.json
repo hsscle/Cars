@@ -11133,5 +11133,53 @@
   "imgs": [
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImVkMnNycmI4M3B4eC1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HXTu9xoo58tOBpEdBEqstmMsqKZkdvVwOui4-bBHU7o/image"
   ]
+ },
+ {
+  "n": "Mazda 6 2.2D SkyPassion седан",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-6-ID6IhKF8.html",
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "year": 2015,
+  "km": 230105,
+  "price": 40800,
+  "city": "Ostrowiec Świętokrzyski",
+  "dist": 200,
+  "score": 7.8,
+  "seller": "Приватна особа (Patryk)",
+  "origin": "не вказано",
+  "color": "чорна перламутр",
+  "cat": "car",
+  "sv": 1,
+  "fc": 6.0,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "lth",
+   "hs",
+   "led",
+   "pdc"
+  ],
+  "note": "2015, Mazda 6 седан 2.2D 175 к.с. SkyPassion i-ELOOP, автомат, передній привід, 230 тис. Без аварій, олива щонайбільше кожні 10 тис., ремонти «по мірі потреби», огляд за рахунок покупця. Походження, власники, сервіс, VIN не вказані.",
+  "ask": "Звідки, скільки власників; VIN → autoDNA/historiapojazdu; рахунки; торг від 40 800.",
+  "pros": [
+   "<b>175 к.с. + класичний автомат</b>, топ SkyPassion",
+   "<b>Чорна перламутр</b>, без аварій",
+   "<b>Олива кожні 10 тис.</b> — для цього дизеля дуже правильно",
+   "<b>Приватна особа</b>, дозволяє перевірку"
+  ],
+  "cons": [
+   "<b>230 тис. км</b>",
+   "<b>Історія не вказана</b>: звідки, власники, сервіс"
+  ],
+  "sum": "Нормальна чорна Mazda 6 дизель, але 230 тис. і без історії; не CX-5.",
+  "status": "active",
+  "added": "2026-12-15",
+  "log": [],
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNoZ2ExemVsdmFmbi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.vQaDU4YAwYnCVOuPttyJF3untdPUMASnrNh5g01HmpE/image",
+  "imgs": [
+   "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNoZ2ExemVsdmFmbi1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.vQaDU4YAwYnCVOuPttyJF3untdPUMASnrNh5g01HmpE/image"
+  ]
  }
 ]
