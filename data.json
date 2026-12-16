@@ -11270,5 +11270,65 @@
   "imgs": [
    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJobGdrcTJ5NnhiYzMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ftKEmIdm7p78BZMZokFCKfvn65AdS4Wu5Ey8rnWJEkg/image"
   ]
+ },
+ {
+  "n": "Mazda CX-5 SkyPassion AWD",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6ImBsZ.html",
+  "eng": "2.2 SKYACTIV-D дизель 175 к.с.",
+  "fuel": "Дизель",
+  "gb": "Класичний",
+  "year": 2016,
+  "km": 157188,
+  "price": 48900,
+  "city": "Tarnów",
+  "dist": 150,
+  "score": 8.5,
+  "pot": 9.2,
+  "seller": "Приватний (Piotr, власник з 10.2025)",
+  "origin": "Німеччина (1 власник з 06.2016)",
+  "color": "коричнева",
+  "cat": "suv",
+  "sv": 1,
+  "fc": 6.8,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "aa",
+   "lth",
+   "hs",
+   "hw",
+   "awd",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "KTA0584M, VIN JMZKEN92800493851. Німеччина 06.2016–2025 (1 власник), у PL з 10.2025. Webasto, BOSE, фаркоп, HUD, підігрів задніх сидінь. Мультисезонні шини 2025.",
+  "ask": "Чому 28.10.2025 був ДОДАТКОВИЙ техогляд «uczestniczył w wypadku lub narusza wym. ochr. środowiska» (через 8 днів після звичайного); історія ТО з Німеччини; торг",
+  "pros": [
+   "2016 рестайл, 175 к.с., повний привід, класичний 6-ступ. автомат",
+   "Один власник у Німеччині 9 років, пробіг рівний щороку (1 620 → 134 298 → 157 401)",
+   "CARFAX і autoDNA повністю чисті (навіть без «uszkodzony»)",
+   "Максимальна комплектація: Webasto, BOSE, HUD, адаптивний круїз, шкіра, підігрів керма й задніх сидінь, фаркоп"
+  ],
+  "cons": [
+   "Додатковий техогляд 28.10.2025 з позначкою «uczestniczył w wypadku lub narusza wym. ochr. środowiska» — причина невідома (може бути й вихлоп/DPF)",
+   "48 900 — вище бюджету"
+  ],
+  "sum": "Дуже хороша рестайлова CX-5 з чистою закордонною історією; одне питання — додатковий техогляд при реєстрації. Якщо причина дрібна (вихлоп) — рівень 9+.",
+  "status": "active",
+  "added": "2026-12-16",
+  "log": [
+   [
+    "16.12",
+    "c",
+    "historiapojazdu: Німеччина 10.06.2016, у PL з 06.10.2025 (Piotr, фіз. особа); 20.10.2025 техогляд 152 078 км, 28.10.2025 ДОД. техогляд «wypadek lub środowisko» 152 091 км; 10.11.2026 157 401 км; CARFAX/autoDNA все чисто; DE пробіг рівний"
+   ]
+  ],
+  "key": [
+   "w",
+   "Дод. техогляд при реєстрації — спитати причину"
+  ],
+  "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVzZjJid2FjdWMxMjMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.8tlHQ-4z_enSmBoVJsfaauchB8-nHTG1m7sOHyqhmU4/image"
  }
 ]
