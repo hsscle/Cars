@@ -11419,5 +11419,63 @@
    "4 архівні фото в autoDNA — можуть бути зі старого оголошення, а можуть з аукціону"
   ],
   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjF6Y3JubG1oMHpodDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.72XebJjNy5OHad03IZGzNSOWWjTgoUa2gB6L2IuuWMA/image"
+ },
+ {
+  "n": "Mazda 6 Signature",
+  "url": "https://www.otomoto.pl/osobowe/oferta/mazda-6-ID6IkAh9.html",
+  "eng": "2.5 SKYACTIV-G бензин (в оголошенні 194 к.с.; за VIN, схоже, 2.5 Turbo)",
+  "fuel": "Бензин",
+  "gb": "Класичний",
+  "year": 2018,
+  "km": 110000,
+  "price": 43000,
+  "city": "Wrocław",
+  "dist": 190,
+  "score": 7.0,
+  "pot": 8.3,
+  "seller": "Перекуп-імпортер PAN AMERICA (94 оголошення)",
+  "origin": "США",
+  "color": "біла",
+  "cat": "car",
+  "sv": 2,
+  "fc": 9.0,
+  "eq": [
+   "scr",
+   "nav",
+   "cam",
+   "aa",
+   "lth",
+   "hs",
+   "hw",
+   "led",
+   "acc",
+   "pdc"
+  ],
+  "note": "VIN JM1GL1XY2J1308533 (з autoDNA користувача). Signature — топ США: шкіра Nappa, люк, CarPlay/AA, адаптивний круїз, сліпі зони, підігрів керма. 8-й знак VIN «Y» і версія Signature 2018 — у США це 2.5 Turbo (227–250 к.с.), а не 194. «Перший власник, ASO» у машини зі США від імпортера — шаблон.",
+  "ask": "bidfax/аукціон по VIN; чи це справді 2.5 Turbo; чи зареєстрована в PL; ціна «під ключ»",
+  "pros": [
+   "2018, рестайл III покоління, 110 тис.",
+   "Топова Signature: шкіра, люк, CarPlay/Android Auto, адаптивний круїз, сліпі зони, камера",
+   "Класичний 6-ступ. автомат"
+  ],
+  "cons": [
+   "США від імпортера: історія невідома, можлива аварія — треба bidfax",
+   "Схоже, 2.5 Turbo (не 194 к.с.) — US турбо дорожче й примхливіше за атмосферний 2.5",
+   "Оголошення шаблонне, «перший власник/ASO» для США не перевірити"
+  ],
+  "sum": "Багата свіжа Mazda 6, але US-імпорт від перекупа і, найімовірніше, турбо. Без чистого bidfax не варто.",
+  "status": "active",
+  "added": "2026-12-17",
+  "log": [
+   [
+    "17.12",
+    "c",
+    "autoDNA безкошт.: 24 записи, історія 0, архівних фото 0, не крадена, VIN коректний"
+   ]
+  ],
+  "key": [
+   "w",
+   "США + імпортер: потрібен bidfax по VIN"
+  ]
  }
 ]
